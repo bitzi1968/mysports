@@ -362,12 +362,33 @@ def slug(name):
 
 
 def zeitraum(name):
-    """Datumsbereich einer früheren Saison: Winter 1.10.–30.4., Sommer 1.5.–30.9."""
+    """Großzügiges Suchfenster für eine frühere Saison (inkl. Nachbarsaison), damit jede Mannschaft
+    vollständig drin ist. Welche Mannschaft zu welcher Saison gehört, entscheidet saison_von()."""
     m = re.match(r"(Winter|Sommer)\s+(\d{4})", name)
     if not m:
         raise SystemExit(f"Saisonname nicht verstanden: {name}")
     j = int(m[2])
-    return ("01.10.%d" % j, "30.04.%d" % (j + 1)) if m[1] == "Winter" else ("01.05.%d" % j, "30.09.%d" % j)
+    return ("01.09.%d" % j, "31.10.%d" % (j + 1)) if m[1] == "Winter" else ("01.09.%d" % (j - 1), "31.10.%d" % j)
+
+
+def saison_von(erstes_datum):
+    """Saison einer Mannschaft nach ihrem ersten Spiel: April-September Sommer, sonst Winter."""
+    j, mo = int(erstes_datum[:4]), int(erstes_datum[5:7])
+    if 4 <= mo <= 9:
+        return f"Sommer {j}"
+    return f"Winter {j}/{j + 1}" if mo >= 10 else f"Winter {j - 1}/{j}"
+
+
+def nur_saison(name, teams, spiele):
+    erstes = {}
+    for sp in spiele:
+        for i in sp["mannschaften"]:
+            erstes.setdefault(i, sp["datum"])
+    behalten = {i for i, d in erstes.items() if saison_von(d) == name}
+    spiele = [sp for sp in spiele if any(i in behalten for i in sp["mannschaften"])]
+    for sp in spiele:
+        sp["mannschaften"] = [i for i in sp["mannschaften"] if i in behalten]
+    return [t for t in teams if t["id"] in behalten], spiele
 
 
 def speichern(name, teams, spiele, aktuell):
@@ -430,6 +451,7 @@ def main():
                 print(f"{name}: keine Begegnungen gefunden", file=sys.stderr)
                 continue
             t, sp = zusammenfuehren([], sp)
+            t, sp = nur_saison(name, t, sp)
             speichern(name, t, sp, False)
     verzeichnis_schreiben(aktuell)
 

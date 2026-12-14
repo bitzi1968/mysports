@@ -7,10 +7,10 @@ Aufruf:  python3 scraper/abruf.py            (holt live von nuLiga)
 """
 import json
 import re
+import subprocess
 import sys
 import time
 import urllib.parse
-import urllib.request
 from datetime import datetime, timezone
 from html.parser import HTMLParser
 from pathlib import Path
@@ -18,7 +18,6 @@ from pathlib import Path
 WURZEL = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((WURZEL / "config" / "verein.json").read_text(encoding="utf-8"))
 ZIEL = WURZEL / "data" / "spiele.json"
-USER_AGENT = "Mozilla/5.0 (compatible; privater-ergebnisdienst/1.0; geringe Abruffrequenz)"
 
 
 # ---------------------------------------------------------------- HTML -> Tabellen
@@ -318,17 +317,16 @@ def zusammenfuehren(teams, spiele):
 # ---------------------------------------------------------------- Abruf
 
 def holen(seite):
+    """Holt eine nuLiga-Seite mit curl. Hinweis: nuLiga (Akamai) weist Browser-Kennungen
+    und Python-urllib von Rechenzentren ab, schlichtes curl wird angenommen."""
     url = f"{CONFIG['basis']}/{seite}?club={CONFIG['club']}"
-    req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept-Language": "de-DE,de;q=0.9"})
     for versuch in range(3):
-        try:
-            with urllib.request.urlopen(req, timeout=60) as r:
-                roh = r.read()
-                cs = r.headers.get_content_charset() or "utf-8"
-                return roh.decode(cs, errors="replace")
-        except Exception as e:
-            print(f"Abruf {seite} fehlgeschlagen ({e}), Versuch {versuch + 1}", file=sys.stderr)
-            time.sleep(10 * (versuch + 1))
+        r = subprocess.run(["curl", "-sS", "--fail", "--max-time", "60", "-H", "Accept-Language: de-DE,de;q=0.9", url],
+                           capture_output=True)
+        if r.returncode == 0 and r.stdout:
+            return r.stdout.decode("utf-8", errors="replace")
+        print(f"Abruf {seite} fehlgeschlagen ({r.stderr.decode(errors='replace').strip()}), Versuch {versuch + 1}", file=sys.stderr)
+        time.sleep(10 * (versuch + 1))
     raise SystemExit(f"nuLiga nicht erreichbar: {seite}")
 
 

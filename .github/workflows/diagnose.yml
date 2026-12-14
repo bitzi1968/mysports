@@ -6,15 +6,10 @@ jobs:
     steps:
       - run: |
           B="https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa"
-          for s in clubMeetings clubTeams; do
-            echo "=== $s"; curl -s "$B/$s?club=17902" > /tmp/$s.html
-            python3 - "$s" <<'PY'
-          import re,sys
-          h=open(f"/tmp/{sys.argv[1]}.html",encoding="utf-8",errors="replace").read()
-          for m in re.finditer(r"<form.*?</form>", h, re.S):
-              f=m.group(0)
-              f=re.sub(r"<option[^>]*>[^<]*</option>\s*", lambda o: o.group(0) if 'eason' in f[:0] or True else "", f)
-              print(re.sub(r"\s+"," ",f)[:3000]); print("---")
-          for m in re.finditer(r'href="([^"]*(?:season|Season|saison)[^"]*)"', h): print("LINK", m.group(1))
-          PY
-          done
+          t() { echo "=== $1"; curl -s "$B/$1" > /tmp/x.html; grep -c "teamPortrait" /tmp/x.html; grep -o '[0-9][0-9]\.[0-9][0-9]\.20[0-9][0-9]' /tmp/x.html | sort -t. -k3,3 -k2,2 -k1,1 | sed -n '1p;$p'; grep -o '<h2>[^<]*</h2>' /tmp/x.html | head -3; sleep 2; }
+          t "clubMeetings?club=17902&searchType=1&searchTimeRangeFrom=01.10.2025&searchTimeRangeTo=30.04.2026&selectedTeamId=WONoSelectionString"
+          t "clubMeetings?club=17902&searchType=1&searchTimeRangeFrom=01.05.2026&searchTimeRangeTo=30.09.2026&selectedTeamId=WONoSelectionString"
+          t "clubMeetings?club=17902&searchType=0&searchTimeRange=13-18763&selectedTeamId=WONoSelectionString"
+          t "clubTeams?club=17902&seasonName=Winter+2025%2F2026"
+          t "clubTeams?club=17902&seasonName=Sommer+2026"
+          curl -s "$B/clubTeams?club=17902" | grep -o 'href="[^"]*club=17902[^"]*"' | sort -u | head -30

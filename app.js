@@ -1,5 +1,6 @@
 /* dabei. – Ergebnisdienst, Schritt 1 (Tennis, Klipper THC)
-   Liest data/spiele.json (vom GitHub-Actions-Abruf erzeugt) und config/auswahl.json. */
+   Liest data/saisons.json + data/saison/*.json (vom GitHub-Actions-Abruf erzeugt) und config/auswahl.json.
+   Die Mannschaftsauswahl speichert Namen (z. B. "Herren 60"), damit sie für alle Saisons gilt. */
 "use strict";
 
 // GitHub-Projekt aus der Pages-Adresse ableiten (bitzi1968.github.io/mysports)
@@ -11,7 +12,7 @@ const REPO = (() => {
 const WORKFLOW = "abruf.yml";
 const SPEICHER = { auswahl: "dabei.auswahl", token: "dabei.token", ansicht: "dabei.ansicht" };
 
-const zustand = { daten: null, auswahl: null, ansicht: location.hash.slice(1) || "wochenende" };
+const zustand = { daten: null, saisons: [], saison: null, auswahl: null, mehr: {}, ansicht: location.hash.slice(1) || "wochenende" };
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
@@ -25,21 +26,37 @@ async function json(pfad) {
 
 async function laden() {
   try {
-    zustand.daten = await json("data/spiele.json");
+    const v = await json("data/saisons.json");
+    zustand.saisons = v.saisons || [];
+    if (!zustand.saison || !zustand.saisons.some((x) => x.name === zustand.saison)) zustand.saison = v.aktuell;
+    const eintrag = zustand.saisons.find((x) => x.name === zustand.saison);
+    zustand.daten = await json(eintrag.datei);
   } catch (e) {
     zustand.daten = null;
   }
-  const lokal = localStorage.getItem(SPEICHER.auswahl);
-  if (lokal) {
-    zustand.auswahl = new Set(JSON.parse(lokal));
-  } else {
-    try {
-      const a = await json("config/auswahl.json");
-      zustand.auswahl = new Set(a.mannschaften || []);
-    } catch { zustand.auswahl = new Set(); }
+  if (!zustand.auswahl) {
+    const lokal = localStorage.getItem(SPEICHER.auswahl);
+    let liste = [];
+    if (lokal) liste = JSON.parse(lokal);
+    else { try { liste = (await json("config/auswahl.json")).mannschaften || []; } catch {} }
+    // Umstellung: früher wurden nuLiga-Team-IDs gespeichert, jetzt Namen
+    if (liste.some((x) => /^\d+$/.test(x)) && zustand.daten) {
+      liste = liste.map((x) => (/^\d+$/.test(x) ? zustand.daten.mannschaften.find((m) => m.id === x)?.name : x)).filter(Boolean);
+      localStorage.setItem(SPEICHER.auswahl, JSON.stringify(liste));
+    }
+    zustand.auswahl = new Set(liste);
   }
+  saisonAuswahl();
   zeigen();
 }
+
+function saisonAuswahl() {
+  const sel = $("#saison");
+  sel.innerHTML = zustand.saisons.map((x) => `<option value="${esc(x.name)}" ${x.name === zustand.saison ? "selected" : ""}>${esc(x.name)}${x.aktuell ? " (aktuell)" : ""}</option>`).join("");
+  sel.hidden = !zustand.saisons.length;
+}
+
+const istAktuell = () => !!zustand.daten?.aktuell;
 
 // ------------------------------------------------------------ Hilfen
 
@@ -66,8 +83,9 @@ function wochenende() {
 }
 
 const mannschaftNach = (id) => zustand.daten?.mannschaften.find((m) => m.id === id);
+const gewaehlt = (id) => zustand.auswahl.has(mannschaftNach(id)?.name);
 const gespielt = (s) => !!s.matchpunkte || (!!s.status?.trim() && s.datum < isoTag(heute()));
-const meineSpiele = () => (zustand.daten?.spiele || []).filter((s) => s.mannschaften.some((id) => zustand.auswahl.has(id)));
+const meineSpiele = () => (zustand.daten?.spiele || []).filter((s) => s.mannschaften.some(gewaehlt));
 
 // Sicht einer eigenen Mannschaft auf ein Spiel
 function sicht(s, teamId) {
@@ -112,7 +130,7 @@ function spielZeile(s, teamId, { mitTeam = false, mitDatum = false } = {}) {
 // Für Listen über alle Mannschaften: ein Eintrag je (Spiel, eigene ausgewählte Mannschaft)
 function eintraege(spiele) {
   const out = [];
-  for (const s of spiele) for (const id of s.mannschaften) if (zustand.auswahl.has(id)) out.push({ s, id });
+  for (const s of spiele) for (const id of s.mannschaften) if (gewaehlt(id)) out.push({ s, id });
   return out;
 }
 
@@ -130,7 +148,7 @@ const zurAuswahl = `<br><button class="knopf" data-geh="mannschaften">Mannschaft
 
 // Jedes Spiel einmal, aus Sicht der ersten ausgewählten eigenen Mannschaft
 function einmal(spiele) {
-  return spiele.map((s) => ({ s, id: s.mannschaften.find((i) => zustand.auswahl.has(i)) }));
+  return spiele.map((s) => ({ s, id: s.mannschaften.find(gewaehlt) }));
 }
 
 // Zeile wie bei nuLiga: Datum/Uhrzeit, Heim – Gast, Ergebnis
@@ -150,31 +168,46 @@ function paarung({ s, id }) {
     ${ergebnis ? `<div class="rechts">${ergebnis}</div>` : ""}</${tag}>`;
 }
 
+// Liste mit "Mehr anzeigen"
+function liste(schluessel, eintr, anfang) {
+  const alle = zustand.mehr[schluessel];
+  const sicht = alle ? eintr : eintr.slice(0, anfang);
+  let html = `<div class="karte">${sicht.map(paarung).join("")}`;
+  if (eintr.length > anfang) html += `<button class="mehr" data-mehr="${schluessel}">${alle ? "Weniger anzeigen" : `Mehr anzeigen (${eintr.length - anfang} weitere)`}</button>`;
+  return html + `</div>`;
+}
+
 // ------------------------------------------------------------ Ansichten
 
 const ANSICHTEN = {
   wochenende() {
-    const [sa, so] = wochenende();
     if (!zustand.auswahl.size) return `<h2 class="titel">Übersicht</h2>` + leer("Noch keine Mannschaften", "Wähle zuerst aus, welche Teams dich interessieren.", zurAuswahl);
     const meine = einmal(meineSpiele());
-    const h = isoTag(heute());
-    const we = meine.filter((x) => x.s.datum === sa || x.s.datum === so);
-    let html = `<section class="woe"><div class="woe-titel">Dieses Wochenende</div>`;
-    html += we.length ? we.map(paarung).join("")
-      : `<div class="woe-frei"><span class="dat">${esc(kurzDatum(sa))} – ${esc(kurzDatum(so))}</span> spielfrei</div>`;
-    html += `</section>`;
-    const naechste = meine.filter((x) => x.s.datum > so && !gespielt(x.s)).slice(0, 12);
-    if (naechste.length) html += `<h3 class="tag">Nächste Spiele</h3><div class="karte">${naechste.map(paarung).join("")}</div>`;
-    const letzte = meine.filter((x) => gespielt(x.s) && x.s.datum < sa).reverse().slice(0, 10);
-    if (letzte.length) html += `<h3 class="tag">Letzte Ergebnisse</h3><div class="karte">${letzte.map(paarung).join("")}</div>
-      <div class="zeile-knoepfe"><button class="knopf zweit" data-geh="ergebnisse">Alle Ergebnisse nach Mannschaft</button></div>`;
+    let html = "";
+    let [sa, so] = wochenende();
+    if (istAktuell()) {
+      const we = meine.filter((x) => x.s.datum === sa || x.s.datum === so);
+      html += `<section class="woe"><div class="woe-titel">Dieses Wochenende</div>`;
+      html += we.length ? we.map(paarung).join("")
+        : `<div class="woe-frei"><span class="dat">${esc(kurzDatum(sa))} – ${esc(kurzDatum(so))}</span> spielfrei</div>`;
+      html += `</section>`;
+      const naechste = meine.filter((x) => x.s.datum > so && !gespielt(x.s));
+      if (naechste.length) html += `<h3 class="tag">Nächste Spiele bis Saisonende</h3>` + liste("naechste", naechste, 8);
+    } else {
+      html += `<h2 class="titel">${esc(zustand.saison)}</h2><p class="untertitel">Abgeschlossene Saison, alle Ergebnisse deiner Mannschaften.</p>`;
+      sa = "9999";
+    }
+    const letzte = meine.filter((x) => (gespielt(x.s) || x.s.status) && x.s.datum < sa).reverse();
+    if (letzte.length) html += `<h3 class="tag">${istAktuell() ? "Letzte Ergebnisse" : "Ergebnisse"}</h3>` + liste("letzte", letzte, istAktuell() ? 8 : 20);
+    else if (!istAktuell()) html += leer("Keine Spiele", "Deine Mannschaften haben in dieser Saison nicht gespielt.");
+    if (letzte.length) html += `<div class="zeile-knoepfe"><button class="knopf zweit" data-geh="ergebnisse">Ergebnisse nach Mannschaft</button></div>`;
     return html;
   },
 
   ergebnisse() {
     let html = `<h2 class="titel">Ergebnisse</h2><p class="untertitel">Neueste zuerst. Tippen öffnet den Spielbericht.</p>`;
     if (!zustand.auswahl.size) return html + leer("Noch keine Mannschaften", "", zurAuswahl);
-    const teams = (zustand.daten?.mannschaften || []).filter((m) => zustand.auswahl.has(m.id));
+    const teams = (zustand.daten?.mannschaften || []).filter((m) => zustand.auswahl.has(m.name));
     for (const m of teams) {
       const sp = zustand.daten.spiele.filter((s) => s.mannschaften.includes(m.id) && gespielt(s)).reverse();
       const info = [m.rang ? `Platz ${m.rang}` : "", m.punkte ? `${m.punkte} Punkte` : ""].filter(Boolean).join(" · ");
@@ -191,7 +224,7 @@ const ANSICHTEN = {
     if (!zustand.auswahl.size) return html + leer("Noch keine Mannschaften", "", zurAuswahl);
     const h = isoTag(heute());
     const e = eintraege(meineSpiele().filter((s) => s.datum >= h && !gespielt(s)));
-    if (!e.length) return html + leer("Keine Spiele mehr", "In dieser Saison stehen keine weiteren Spiele an.");
+    if (!e.length) return html + leer("Keine Spiele mehr", istAktuell() ? "In dieser Saison stehen keine weiteren Spiele an." : `${esc(zustand.saison)} ist abgeschlossen. Oben kannst du die aktuelle Saison wählen.`);
     return html + nachTag(e, { mitTeam: true });
   },
 
@@ -203,7 +236,7 @@ const ANSICHTEN = {
     let bereich = null;
     for (const m of d.mannschaften) {
       if (m.bereich && m.bereich !== bereich) { bereich = m.bereich; html += `<div class="bereich">${esc(bereich)}</div>`; }
-      html += `<label><input type="checkbox" value="${esc(m.id)}" ${zustand.auswahl.has(m.id) ? "checked" : ""}>
+      html += `<label><input type="checkbox" value="${esc(m.name)}" ${zustand.auswahl.has(m.name) ? "checked" : ""}>
         <div><div class="name">${esc(m.name)}</div><div class="gruppe">${esc(m.gruppe)}${m.ligaKurz && m.ligaKurz !== m.gruppe ? " · " + esc(m.ligaKurz) : ""}</div></div></label>`;
     }
     html += `</div><div class="zeile-knoepfe"><button class="knopf" id="speichern">Im Projekt speichern</button></div>`;
@@ -265,8 +298,8 @@ async function auswahlSpeichern() {
   if (!localStorage.getItem(SPEICHER.token)) return melden("Auf diesem Gerät gespeichert. Fürs Projekt fehlt der GitHub-Schlüssel (Einstellungen).", 5000);
   try {
     const alt = await gh("/contents/config/auswahl.json");
-    const inhalt = JSON.stringify({ hinweis: "Ausgewählte Mannschaften (nuLiga-Team-IDs). Wird von der Web-App gespeichert und später für Push genutzt.",
-      mannschaften: ids, namen: ids.map(teamName) }, null, 2) + "\n";
+    const inhalt = JSON.stringify({ hinweis: "Ausgewählte Mannschaften (Namen wie bei nuLiga, gelten für alle Saisons). Wird von der Web-App gespeichert und später für Push genutzt.",
+      mannschaften: ids }, null, 2) + "\n";
     await gh("/contents/config/auswahl.json", { method: "PUT", body: JSON.stringify({
       message: "Mannschaftsauswahl aus der App", sha: alt.sha,
       content: btoa(String.fromCharCode(...new TextEncoder().encode(inhalt))) }) });
@@ -276,7 +309,7 @@ async function auswahlSpeichern() {
 
 async function aktualisieren() {
   const knopf = $("#neu"); knopf.classList.add("dreht");
-  const vorher = zustand.daten?.stand;
+  const vorher = zustand.saisons.find((x) => x.aktuell)?.stand;
   try {
     if (!localStorage.getItem(SPEICHER.token)) {
       await laden();
@@ -287,7 +320,10 @@ async function aktualisieren() {
     melden("Abruf bei nuLiga gestartet, dauert etwa 1–2 Minuten …", 120000);
     for (let i = 0; i < 16; i++) {           // bis zu 4 Minuten warten
       await new Promise((r) => setTimeout(r, 15000));
-      try { const neu = await json("data/spiele.json"); if (neu.stand !== vorher) { zustand.daten = neu; zeigen(); melden("Aktuell."); return; } } catch {}
+      try {
+        const v = await json("data/saisons.json"), akt = v.saisons.find((x) => x.aktuell);
+        if (akt && akt.stand !== vorher) { zustand.saison = v.aktuell; await laden(); melden("Aktuell."); return; }
+      } catch {}
     }
     melden("Der Abruf braucht länger. Später nochmal tippen.", 5000);
   } catch (e) {
@@ -302,12 +338,13 @@ document.querySelector(".leiste").addEventListener("click", (e) => {
   wechseln(b.dataset.ansicht);
 });
 function wechseln(ansicht, verlauf = true) {
-  zustand.ansicht = ansicht; localStorage.setItem(SPEICHER.ansicht, ansicht);
+  zustand.ansicht = ansicht; zustand.mehr = {};
   if (verlauf) history.pushState({ ansicht }, "", "#" + ansicht);
   zeigen(); window.scrollTo(0, 0);
 }
 window.addEventListener("popstate", (e) => wechseln(e.state?.ansicht || "wochenende", false));
 $("#neu").addEventListener("click", aktualisieren);
+$("#saison").addEventListener("change", (e) => { zustand.saison = e.target.value; zustand.mehr = {}; laden(); });
 $("#zurueck").addEventListener("click", () => wechseln("wochenende"));
 $("#home").addEventListener("click", (e) => { e.preventDefault(); wechseln("wochenende"); });
 $("#inhalt").addEventListener("change", (e) => {
@@ -318,6 +355,7 @@ $("#inhalt").addEventListener("change", (e) => {
 $("#inhalt").addEventListener("click", (e) => {
   const t = e.target.closest("button"); if (!t) return;
   if (t.dataset.geh) wechseln(t.dataset.geh);
+  else if (t.dataset.mehr) { zustand.mehr[t.dataset.mehr] = !zustand.mehr[t.dataset.mehr]; zeigen(); }
   else if (t.id === "speichern") auswahlSpeichern();
   else if (t.id === "token-sichern") {
     const v = $("#token").value.trim();

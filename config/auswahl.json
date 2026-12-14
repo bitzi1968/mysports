@@ -1,23 +1,6 @@
 {
-  "hinweis": "Ausgewählte Mannschaften (nuLiga-Team-IDs). Wird von der Web-App gespeichert und später für Push genutzt.",
+  "hinweis": "Ausgewählte Mannschaften (Namen wie bei nuLiga, gelten für alle Saisons). Wird von der Web-App gespeichert und später für Push genutzt.",
   "mannschaften": [
-    "3724125",
-    "3733098",
-    "3733543",
-    "3733628",
-    "3733626",
-    "3733387",
-    "3733176",
-    "3733524",
-    "3733071",
-    "3733338",
-    "3733083",
-    "3733060",
-    "3785772",
-    "3733152",
-    "3790045"
-  ],
-  "namen": [
     "Herren",
     "Herren 60",
     "Damen",

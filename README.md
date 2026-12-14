@@ -10,7 +10,8 @@ Tennis-Mannschaften von Klipper THC (nuLiga Hamburger Tennis-Verband).
 |---|---|
 | Abruf von nuLiga (Vereinsseiten *Mannschaften* und *Begegnungen*) | `scraper/abruf.py` (nur Python-Standardbibliothek) |
 | Zeitplan: Sa + So 21:00, Do 07:00 Hamburger Zeit, plus manuell | `.github/workflows/abruf.yml` |
-| Ergebnisse und Spielplan | `data/spiele.json` (wird vom Abruf geschrieben) |
+| Ergebnisse und Spielplan je Saison | `data/saison/*.json`, Verzeichnis `data/saisons.json` (vom Abruf geschrieben) |
+| Frühere Saisons (einmalig geholt) | `config/saisons.json` |
 | Mannschaftsauswahl | `config/auswahl.json` (wird von der App gespeichert) |
 | Verein / Quelle | `config/verein.json` |
 | Web-App (GitHub Pages) | `index.html`, `app.js`, `style.css`, `manifest.webmanifest` |

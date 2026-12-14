@@ -1,0 +1,13 @@
+{
+ "aktuell": "Winter 2026/2027",
+ "saisons": [
+  {
+   "name": "Winter 2026/2027",
+   "datei": "data/saison/winter-2026-2027.json",
+   "aktuell": true,
+   "stand": "2026-12-14T17:30:54+00:00",
+   "beginn": "2026-11-07",
+   "spiele": 90
+  }
+ ]
+}

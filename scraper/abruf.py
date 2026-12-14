@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Abruf-Dienst: liest die nuLiga-Vereinsseiten (Mannschaften + Begegnungen)
-und schreibt data/spiele.json. Nur Python-Standardbibliothek.
+Nur Python-Standardbibliothek.
 
+Schreibt data/saison/<saison>.json und data/saisons.json (Verzeichnis).
 Aufruf:  python3 scraper/abruf.py            (holt live von nuLiga)
          python3 scraper/abruf.py --lokal DIR (liest clubTeams.html / clubMeetings.html aus DIR)
 """
@@ -17,7 +18,7 @@ from pathlib import Path
 
 WURZEL = Path(__file__).resolve().parent.parent
 CONFIG = json.loads((WURZEL / "config" / "verein.json").read_text(encoding="utf-8"))
-ZIEL = WURZEL / "data" / "spiele.json"
+SAISON_DIR = WURZEL / "data" / "saison"
 
 
 # ---------------------------------------------------------------- HTML -> Tabellen
@@ -290,6 +291,29 @@ def parse_begegnungen(html):
 
 # ---------------------------------------------------------------- Zusammenführen
 
+def name_aus_liga(liga, vereinsteam):
+    """Leitet den Mannschaftsnamen aus dem Liga-Kürzel ab, z. B. 'M50 KL VI' + 'Klipper THC II' -> 'Herren 50 II'.
+    Gebraucht für frühere Saisons, für die nuLiga keine Gruppeneinteilung mehr zeigt."""
+    suffix = vereinsteam[len(CONFIG["vereinsname"]):].strip()
+    k = liga.replace(" ", "")
+    m = re.match(r"^([HMWDX])(\d{2})", k)
+    if m:
+        art, alter = m[1], int(m[2])
+        if art == "X":
+            basis = "Mixed" + (f" {alter}" if alter else "")
+        elif alter == 0:
+            basis = "Herren" if art in "HM" else "Damen"
+        elif alter <= 18:
+            basis = (f"Junioren U{alter}" if art in "HM" else f"Juniorinnen U{alter}")
+        else:
+            basis = ("Herren " if art in "HM" else "Damen ") + str(alter)
+    else:
+        m = re.match(r"^(\d{1,2})([A-Z])", k)
+        farbe = {"G": "Green Court", "O": "Orange", "R": "Red"}
+        basis = f"U{m[1]} {farbe.get(m[2], '')}".strip() if m else liga
+    return f"{basis} {suffix}".strip()
+
+
 def zusammenfuehren(teams, spiele):
     nach_id = {t["id"]: t for t in teams if t["id"]}
     for s in spiele:
@@ -298,70 +322,116 @@ def zusammenfuehren(teams, spiele):
             m = s[seite]
             if not m["eigen"]:
                 continue
-            key = m["id"]
-            if not key or key not in nach_id:
-                # Mannschaft fehlt in der Gruppeneinteilung (z. B. zurückgezogen): aus Begegnung anlegen
-                key = key or "x-" + re.sub(r"\W+", "-", f"{s['liga']}-{m['name']}").strip("-").lower()
-                if key not in nach_id:
-                    suffix = m["name"][len(CONFIG["vereinsname"]):].strip()
-                    t = {"id": key, "name": f"{s['liga']} {suffix}".strip(), "format": None,
-                         "gruppe": s["liga"], "bereich": "", "rang": "", "punkte": "",
-                         "link": None, "tabelle": None}
-                    teams.append(t)
-                    nach_id[key] = t
-                m["id"] = key
+            key = m["id"] or "x-" + re.sub(r"\W+", "-", f"{s['liga']}-{m['name']}").strip("-").lower()
+            if key not in nach_id:
+                # Mannschaft fehlt in der Gruppeneinteilung (frühere Saison oder zurückgezogen)
+                t = {"id": key, "name": name_aus_liga(s["liga"], m["name"]), "format": None,
+                     "gruppe": s["liga"], "bereich": "", "rang": "", "punkte": "", "link": None, "tabelle": None}
+                teams.append(t)
+                nach_id[key] = t
+            m["id"] = key
             s["mannschaften"].append(key)
             nach_id[key].setdefault("ligaKurz", s["liga"])
     for t in teams:
         t["anzahlSpiele"] = sum(1 for s in spiele if t["id"] in s["mannschaften"])
+    # Mannschaften aus der Gruppeneinteilung in nuLiga-Reihenfolge, abgeleitete danach alphabetisch
+    teams[:] = [t for t in teams if t["bereich"]] + sorted((t for t in teams if not t["bereich"]), key=lambda t: t["name"])
     spiele.sort(key=lambda s: (s["datum"], s["zeit"]))
     return teams, spiele
 
 
 # ---------------------------------------------------------------- Abruf
 
-def holen(seite):
+def holen(seite, **params):
     """Holt eine nuLiga-Seite mit curl. Hinweis: nuLiga (Akamai) weist Browser-Kennungen
     und Python-urllib von Rechenzentren ab, schlichtes curl wird angenommen."""
-    url = f"{CONFIG['basis']}/{seite}?club={CONFIG['club']}"
+    url = f"{CONFIG['basis']}/{seite}?" + urllib.parse.urlencode({"club": CONFIG["club"], **params})
     for versuch in range(3):
         r = subprocess.run(["curl", "-sS", "--fail", "--max-time", "60", "-H", "Accept-Language: de-DE,de;q=0.9", url],
                            capture_output=True)
         if r.returncode == 0 and r.stdout:
+            time.sleep(3)  # schonend: Pause nach jeder Seite
             return r.stdout.decode("utf-8", errors="replace")
         print(f"Abruf {seite} fehlgeschlagen ({r.stderr.decode(errors='replace').strip()}), Versuch {versuch + 1}", file=sys.stderr)
         time.sleep(10 * (versuch + 1))
     raise SystemExit(f"nuLiga nicht erreichbar: {seite}")
 
 
+def slug(name):
+    return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
+
+
+def zeitraum(name):
+    """Datumsbereich einer früheren Saison: Winter 1.10.–30.4., Sommer 1.5.–30.9."""
+    m = re.match(r"(Winter|Sommer)\s+(\d{4})", name)
+    if not m:
+        raise SystemExit(f"Saisonname nicht verstanden: {name}")
+    j = int(m[2])
+    return ("01.10.%d" % j, "30.04.%d" % (j + 1)) if m[1] == "Winter" else ("01.05.%d" % j, "30.09.%d" % j)
+
+
+def speichern(name, teams, spiele, aktuell):
+    daten = {
+        "stand": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+        "saison": name,
+        "aktuell": aktuell,
+        "verein": {"name": CONFIG["anzeigename"], "sportart": CONFIG["sportart"], "club": CONFIG["club"],
+                   "quelle": f"{CONFIG['basis']}/clubMeetings?club={CONFIG['club']}"},
+        "mannschaften": teams,
+        "spiele": spiele,
+    }
+    datei = SAISON_DIR / f"{slug(name)}.json"
+    datei.parent.mkdir(parents=True, exist_ok=True)
+    datei.write_text(json.dumps(daten, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    print(f"{name}: {len(teams)} Mannschaften, {len(spiele)} Begegnungen -> {datei.relative_to(WURZEL)}")
+
+
+def verzeichnis_schreiben(aktuell):
+    eintraege = []
+    for f in SAISON_DIR.glob("*.json"):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        von = min((s["datum"] for s in d["spiele"]), default="")
+        eintraege.append({"name": d["saison"], "datei": f"data/saison/{f.name}", "aktuell": d["saison"] == aktuell,
+                          "stand": d["stand"], "beginn": von, "spiele": len(d["spiele"])})
+    eintraege.sort(key=lambda e: e["beginn"], reverse=True)
+    (WURZEL / "data" / "saisons.json").write_text(
+        json.dumps({"aktuell": aktuell, "saisons": eintraege}, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
 def main():
+    """Aktuelle Saison immer abrufen (2 Seiten). Frühere Saisons aus config/saisons.json
+    nur einmal abrufen, solange ihre Datei fehlt (1 Seite je Saison)."""
     if len(sys.argv) > 2 and sys.argv[1] == "--lokal":
         d = Path(sys.argv[2])
         teams_html = (d / "clubTeams.html").read_text(encoding="utf-8", errors="replace")
         meet_html = (d / "clubMeetings.html").read_text(encoding="utf-8", errors="replace")
     else:
         teams_html = holen("clubTeams")
-        time.sleep(3)  # schonend: zwei Seiten, mit Pause
         meet_html = holen("clubMeetings")
 
     teams = parse_mannschaften(teams_html)
     spiele, ausgewaehlt = parse_begegnungen(meet_html)
     if not spiele:
         raise SystemExit("Keine Begegnungen erkannt. Seitenaufbau geändert? Alte Daten bleiben erhalten.")
+    aktuell = next((x for x in ausgewaehlt if re.search(r"(Winter|Sommer)\s+\d{4}", x)), "aktuell")
     teams, spiele = zusammenfuehren(teams, spiele)
-    saison = next((x for x in ausgewaehlt if re.search(r"(Winter|Sommer)\s+\d{4}", x)), "")
+    speichern(aktuell, teams, spiele, True)
 
-    daten = {
-        "stand": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-        "saison": saison,
-        "verein": {"name": CONFIG["anzeigename"], "sportart": CONFIG["sportart"], "club": CONFIG["club"],
-                   "quelle": f"{CONFIG['basis']}/clubMeetings?club={CONFIG['club']}"},
-        "mannschaften": teams,
-        "spiele": spiele,
-    }
-    ZIEL.parent.mkdir(parents=True, exist_ok=True)
-    ZIEL.write_text(json.dumps(daten, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
-    print(f"{len(teams)} Mannschaften, {len(spiele)} Begegnungen, Saison '{saison}' -> {ZIEL.relative_to(WURZEL)}")
+    if "--lokal" not in sys.argv:
+        frueher = json.loads((WURZEL / "config" / "saisons.json").read_text(encoding="utf-8")).get("fruehere", [])
+        for name in frueher:
+            if name == aktuell or (SAISON_DIR / f"{slug(name)}.json").exists():
+                continue
+            von, bis = zeitraum(name)
+            html = holen("clubMeetings", searchType="1", searchTimeRangeFrom=von, searchTimeRangeTo=bis,
+                         selectedTeamId="WONoSelectionString")
+            sp, _ = parse_begegnungen(html)
+            if not sp:
+                print(f"{name}: keine Begegnungen gefunden", file=sys.stderr)
+                continue
+            t, sp = zusammenfuehren([], sp)
+            speichern(name, t, sp, False)
+    verzeichnis_schreiben(aktuell)
 
 
 if __name__ == "__main__":

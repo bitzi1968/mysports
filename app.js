@@ -11,7 +11,7 @@ const REPO = (() => {
 const WORKFLOW = "abruf.yml";
 const SPEICHER = { auswahl: "dabei.auswahl", token: "dabei.token", ansicht: "dabei.ansicht" };
 
-const zustand = { daten: null, auswahl: null, ansicht: localStorage.getItem(SPEICHER.ansicht) || "wochenende" };
+const zustand = { daten: null, auswahl: null, ansicht: location.hash.slice(1) || "wochenende" };
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
@@ -128,20 +128,47 @@ function nachTag(eintr, darstellung) {
 function leer(titel, text, knopf = "") { return `<div class="leer"><strong>${esc(titel)}</strong>${text}${knopf}</div>`; }
 const zurAuswahl = `<br><button class="knopf" data-geh="mannschaften">Mannschaften auswählen</button>`;
 
+// Jedes Spiel einmal, aus Sicht der ersten ausgewählten eigenen Mannschaft
+function einmal(spiele) {
+  return spiele.map((s) => ({ s, id: s.mannschaften.find((i) => zustand.auswahl.has(i)) }));
+}
+
+// Zeile wie bei nuLiga: Datum/Uhrzeit, Heim – Gast, Ergebnis
+function paarung({ s, id }) {
+  const v = sicht(s, id);
+  const ergebnis = s.matchpunkte ? `<div class="mp ${v.klasse}">${esc(s.matchpunkte)}</div><div class="detail">${esc(s.saetze)}${s.spiele ? " · " + esc(s.spiele) : ""}</div>`
+    : s.status ? `<div class="status">${esc(s.status)}</div>` : "";
+  const info = [teamName(id), s.halle ? `Halle: ${s.halle}` : ""].filter(Boolean).join(" · ");
+  const route = !s.bericht && !v.heim && v.die.adresse
+    ? ` · <a href="https://maps.apple.com/?daddr=${encodeURIComponent(v.die.adresse)}" target="_blank" rel="noopener">Route</a>` : "";
+  const tag = s.bericht ? "a" : "div";
+  const href = s.bericht ? ` href="${esc(s.bericht)}" target="_blank" rel="noopener"` : "";
+  return `<${tag} class="paar"${href}>
+    <div class="wann"><div class="dat">${esc(kurzDatum(s.datum))}</div><div class="zeit">${esc(s.zeit)}</div></div>
+    <div class="links"><div class="teams"><span class="${s.heim.eigen ? "eigen" : ""}">${esc(s.heim.name)}</span> – <span class="${s.gast.eigen ? "eigen" : ""}">${esc(s.gast.name)}</span></div>
+    <div class="meta">${esc(info)}${tag === "div" ? route : ""}</div></div>
+    ${ergebnis ? `<div class="rechts">${ergebnis}</div>` : ""}</${tag}>`;
+}
+
 // ------------------------------------------------------------ Ansichten
 
 const ANSICHTEN = {
   wochenende() {
     const [sa, so] = wochenende();
-    const e = eintraege(meineSpiele().filter((s) => s.datum === sa || s.datum === so));
-    let html = `<h2 class="titel">Dieses Wochenende</h2><p class="untertitel">${esc(kurzDatum(sa))} – ${esc(kurzDatum(so))}</p>`;
-    if (!zustand.auswahl.size) return html + leer("Noch keine Mannschaften", "Wähle zuerst aus, welche Teams dich interessieren.", zurAuswahl);
-    if (!e.length) {
-      const naechst = eintraege(meineSpiele().filter((s) => s.datum > so && !gespielt(s)))[0];
-      const hinweis = naechst ? `Nächstes Spiel: ${esc(langDatum(naechst.s.datum))}, ${esc(teamName(naechst.id))}.` : "Keine weiteren Spiele in dieser Saison.";
-      return html + leer("Spielfrei", hinweis);
-    }
-    return html + nachTag(e, { mitTeam: true });
+    if (!zustand.auswahl.size) return `<h2 class="titel">Übersicht</h2>` + leer("Noch keine Mannschaften", "Wähle zuerst aus, welche Teams dich interessieren.", zurAuswahl);
+    const meine = einmal(meineSpiele());
+    const h = isoTag(heute());
+    const we = meine.filter((x) => x.s.datum === sa || x.s.datum === so);
+    let html = `<section class="woe"><div class="woe-titel">Dieses Wochenende</div>`;
+    html += we.length ? we.map(paarung).join("")
+      : `<div class="woe-frei"><span class="dat">${esc(kurzDatum(sa))} – ${esc(kurzDatum(so))}</span> spielfrei</div>`;
+    html += `</section>`;
+    const naechste = meine.filter((x) => x.s.datum > so && !gespielt(x.s)).slice(0, 12);
+    if (naechste.length) html += `<h3 class="tag">Nächste Spiele</h3><div class="karte">${naechste.map(paarung).join("")}</div>`;
+    const letzte = meine.filter((x) => gespielt(x.s) && x.s.datum < sa).reverse().slice(0, 10);
+    if (letzte.length) html += `<h3 class="tag">Letzte Ergebnisse</h3><div class="karte">${letzte.map(paarung).join("")}</div>
+      <div class="zeile-knoepfe"><button class="knopf zweit" data-geh="ergebnisse">Alle Ergebnisse nach Mannschaft</button></div>`;
+    return html;
   },
 
   ergebnisse() {
@@ -208,8 +235,10 @@ function zeigen() {
   } else if (!zustand.auswahl.size && d && zustand.ansicht !== "mannschaften") {
     zustand.ansicht = "mannschaften"; return zeigen();
   } else {
+    if (!ANSICHTEN[zustand.ansicht]) zustand.ansicht = "wochenende";
     $("#inhalt").innerHTML = ANSICHTEN[zustand.ansicht]();
   }
+  $("#zurueck").hidden = zustand.ansicht === "wochenende";
   document.querySelectorAll(".leiste button").forEach((b) => b.setAttribute("aria-selected", b.dataset.ansicht === zustand.ansicht));
 }
 
@@ -270,10 +299,17 @@ async function aktualisieren() {
 
 document.querySelector(".leiste").addEventListener("click", (e) => {
   const b = e.target.closest("button"); if (!b) return;
-  zustand.ansicht = b.dataset.ansicht; localStorage.setItem(SPEICHER.ansicht, zustand.ansicht);
-  zeigen(); window.scrollTo(0, 0);
+  wechseln(b.dataset.ansicht);
 });
+function wechseln(ansicht, verlauf = true) {
+  zustand.ansicht = ansicht; localStorage.setItem(SPEICHER.ansicht, ansicht);
+  if (verlauf) history.pushState({ ansicht }, "", "#" + ansicht);
+  zeigen(); window.scrollTo(0, 0);
+}
+window.addEventListener("popstate", (e) => wechseln(e.state?.ansicht || "wochenende", false));
 $("#neu").addEventListener("click", aktualisieren);
+$("#zurueck").addEventListener("click", () => wechseln("wochenende"));
+$("#home").addEventListener("click", (e) => { e.preventDefault(); wechseln("wochenende"); });
 $("#inhalt").addEventListener("change", (e) => {
   if (e.target.type !== "checkbox") return;
   e.target.checked ? zustand.auswahl.add(e.target.value) : zustand.auswahl.delete(e.target.value);
@@ -281,7 +317,7 @@ $("#inhalt").addEventListener("change", (e) => {
 });
 $("#inhalt").addEventListener("click", (e) => {
   const t = e.target.closest("button"); if (!t) return;
-  if (t.dataset.geh) { zustand.ansicht = t.dataset.geh; zeigen(); }
+  if (t.dataset.geh) wechseln(t.dataset.geh);
   else if (t.id === "speichern") auswahlSpeichern();
   else if (t.id === "token-sichern") {
     const v = $("#token").value.trim();

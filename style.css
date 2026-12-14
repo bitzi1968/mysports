@@ -30,6 +30,7 @@
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
+html, body { overflow-x: hidden; max-width: 100%; }
 body {
   margin: 0;
   font: 16px/1.4 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
@@ -109,7 +110,7 @@ h3.tag { font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; col
 .zeile-knoepfe { display: flex; gap: 10px; flex-wrap: wrap; margin: 6px 2px 14px; }
 .zeile-knoepfe .knopf { margin-top: 0; }
 .einstellungen { padding: 12px 14px; font-size: 14px; color: var(--leise); }
-.einstellungen input[type=password] { width: 100%; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--linie); background: var(--grund); color: var(--text); font: inherit; margin: 6px 0; }
+.einstellungen input[type=password] { width: 100%; font-size: 16px !important; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--linie); background: var(--grund); color: var(--text); font: inherit; margin: 6px 0; }
 details summary { cursor: pointer; padding: 12px 14px; font-weight: 600; }
 
 .leiste {
@@ -131,3 +132,29 @@ details summary { cursor: pointer; padding: 12px 14px; font-weight: 600; }
   max-width: calc(100% - 32px); box-shadow: 0 6px 24px rgba(0,0,0,.18);
 }
 a { color: var(--akzent); }
+
+.kopf-links { display: flex; align-items: center; gap: 4px; min-width: 0; }
+.marke a { color: inherit; text-decoration: none; }
+.zurueck { border: 0; background: none; color: var(--akzent); padding: 4px 2px 0 0; margin-left: -6px; display: grid; place-items: center; cursor: pointer; }
+.zurueck[hidden] { display: none; }
+
+/* Startseite */
+.woe { background: var(--akzent-hell); border-radius: var(--radius); padding: 12px 0 4px; margin: 12px 0 6px;
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--akzent) 30%, transparent); }
+.woe-titel { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; font-weight: 700; color: var(--akzent); padding: 0 14px 6px; }
+.woe-frei { padding: 4px 14px 10px; font-size: 16px; }
+.woe-frei .dat { font-weight: 700; margin-right: 6px; }
+.woe .paar { border-top-color: color-mix(in srgb, var(--akzent) 22%, transparent); }
+.paar { display: flex; gap: 12px; padding: 10px 14px; border-top: 1px solid var(--linie); align-items: center; text-decoration: none; color: inherit; }
+.karte > .paar:first-child, .woe-titel + .paar { border-top: 0; }
+.paar .wann { width: 58px; flex-shrink: 0; }
+.paar .dat { font-weight: 700; font-size: 15px; white-space: nowrap; }
+.paar .zeit { font-size: 13px; color: var(--leise); font-variant-numeric: tabular-nums; }
+.paar .links { flex: 1; min-width: 0; }
+.paar .teams { font-size: 15px; line-height: 1.3; overflow-wrap: anywhere; }
+.paar .teams .eigen { font-weight: 700; }
+.paar .meta { font-size: 12.5px; color: var(--leise); margin-top: 2px; }
+.paar .rechts { text-align: right; flex-shrink: 0; }
+.paar .mp { font-size: 18px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.paar .mp.sieg { color: var(--sieg); } .paar .mp.niederlage { color: var(--niederlage); } .paar .mp.remis { color: var(--remis); }
+.paar .detail { font-size: 11.5px; color: var(--leise); font-variant-numeric: tabular-nums; white-space: nowrap; }

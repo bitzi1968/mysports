@@ -1,0 +1,52 @@
+name: nuLiga-Abruf
+
+# GitHub rechnet in UTC. Damit der Abruf immer um 21:00 bzw. 07:00 Hamburger Zeit läuft,
+# gibt es je einen Eintrag für Winterzeit (MEZ) und Sommerzeit (MESZ); der falsche wird übersprungen.
+on:
+  schedule:
+    - cron: "0 20 * * 6,0"   # Sa+So 21:00 MEZ
+    - cron: "0 19 * * 6,0"   # Sa+So 21:00 MESZ
+    - cron: "0 6 * * 4"      # Do 07:00 MEZ
+    - cron: "0 5 * * 4"      # Do 07:00 MESZ
+  workflow_dispatch: {}      # manueller Start (Knopf in der App oder auf GitHub)
+
+permissions:
+  contents: write
+
+concurrency:
+  group: nuliga-abruf
+  cancel-in-progress: false
+
+jobs:
+  abruf:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Zeitzone prüfen
+        id: zeit
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "laufen=ja" >> "$GITHUB_OUTPUT"; exit 0; fi
+          versatz=$(TZ=Europe/Berlin date +%z)
+          case "${{ github.event.schedule }}" in
+            "0 20 * * 6,0"|"0 6 * * 4") soll="+0100" ;;
+            *) soll="+0200" ;;
+          esac
+          if [ "$versatz" = "$soll" ]; then echo "laufen=ja" >> "$GITHUB_OUTPUT"; else echo "laufen=nein" >> "$GITHUB_OUTPUT"; echo "Anderer Zeitplan-Eintrag ist zuständig."; fi
+
+      - uses: actions/checkout@v4
+        if: steps.zeit.outputs.laufen == 'ja'
+
+      - name: nuLiga abrufen
+        if: steps.zeit.outputs.laufen == 'ja'
+        run: python3 scraper/abruf.py
+
+      - name: Daten speichern
+        if: steps.zeit.outputs.laufen == 'ja'
+        run: |
+          git config user.name "nuLiga-Abruf"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/spiele.json
+          if git diff --cached --quiet; then echo "Keine Änderung."; exit 0; fi
+          git commit -m "Daten: nuLiga-Abruf $(TZ=Europe/Berlin date '+%d.%m.%Y %H:%M')"
+          for i in 1 2 3; do git pull --rebase --quiet && git push && exit 0; sleep 5; done
+          exit 1

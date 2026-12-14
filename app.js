@@ -66,7 +66,7 @@ function wochenende() {
 }
 
 const mannschaftNach = (id) => zustand.daten?.mannschaften.find((m) => m.id === id);
-const gespielt = (s) => !!s.matchpunkte || (!!s.status && s.datum < isoTag(heute()));
+const gespielt = (s) => !!s.matchpunkte || (!!s.status?.trim() && s.datum < isoTag(heute()));
 const meineSpiele = () => (zustand.daten?.spiele || []).filter((s) => s.mannschaften.some((id) => zustand.auswahl.has(id)));
 
 // Sicht einer eigenen Mannschaft auf ein Spiel
@@ -96,16 +96,16 @@ function spielZeile(s, teamId, { mitTeam = false, mitDatum = false } = {}) {
   let rechts;
   if (v.mp) {
     rechts = `<div class="mp ${v.klasse}">${esc(v.mp)}</div><div class="detail">${esc(v.saetze || "")}${v.spiele ? " · " + esc(v.spiele) : ""}</div>`;
-  } else if (s.status) {
+  } else if (s.status?.trim()) {
     rechts = `<div class="status">${esc(s.status)}</div>`;
   } else {
     rechts = `<div class="uhr">${esc(s.zeit || "–")}</div>`;
   }
-  const meta = [v.mp || s.status ? wann : (mitDatum ? kurzDatum(s.datum) : ""), s.halle ? `Halle: ${s.halle}` : ""].filter(Boolean).join(" · ");
+  const meta = [v.mp || s.status?.trim() ? wann : (mitDatum ? kurzDatum(s.datum) : ""), s.halle ? `Halle: ${s.halle}` : ""].filter(Boolean).join(" · ");
   const tag = s.bericht ? "a" : "div";
   const href = s.bericht ? ` href="${esc(s.bericht)}" target="_blank" rel="noopener"` : "";
   return `<${tag} class="spiel"${href}>
-    <div class="links">${team}<div class="gegner">${ha}${esc(v.die.name)}</div><div class="meta">${esc(meta)}${!s.bericht && !v.heim && v.die.route ? ` · <a href="${esc(v.die.route)}" target="_blank" rel="noopener">Route</a>` : ""}</div></div>
+    <div class="links">${team}<div class="gegner">${ha}${esc(v.die.name)}</div><div class="meta">${esc(meta)}${!s.bericht && !v.heim && v.die.adresse ? `${meta ? " · " : ""}<a href="https://maps.apple.com/?daddr=${encodeURIComponent(v.die.adresse)}" target="_blank" rel="noopener">Route</a>` : ""}</div></div>
     <div class="rechts">${rechts}</div></${tag}>`;
 }
 

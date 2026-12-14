@@ -196,8 +196,10 @@ def mannschaft(zelle):
     name = norm(re.sub(r"\[[^\]]*\]", "", zelle["text"]))   # "[Routenplan]" entfernen
     eigen = name.startswith(CONFIG["vereinsname"])
     route = next((l for l in zelle["links"] if "teamPortrait" not in l and not l.startswith("#")), None)
-    return {"name": name, "id": param(link, "team") if link else None, "eigen": eigen,
-            "route": absolut(route) if route else None}
+    adresse = None
+    if route and param(route, "tostreet"):
+        adresse = f"{param(route, 'tostreet')}, {param(route, 'toplz') or ''} {param(route, 'tocity') or ''}".strip()
+    return {"name": name, "id": param(link, "team") if link else None, "eigen": eigen, "adresse": adresse}
 
 
 def parse_begegnungen(html):
@@ -229,7 +231,7 @@ def parse_begegnungen(html):
                         erste = j if erste is None else min(erste, j)
             if "heim" not in pos or "gast" not in pos:
                 continue
-            datumstext = " ".join(texte[: erste or 0])
+            datumstext = norm(" ".join(texte[: erste or 0]))
             dm = DATUM_RE.search(datumstext)
             zm = ZEIT_RE.search(datumstext)
             if dm:

@@ -193,9 +193,11 @@ def spaltenart(k):
 
 def mannschaft(zelle):
     link = next((l for l in zelle["links"] if "teamPortrait" in l), None)
-    name = norm(zelle["text"])
+    name = norm(re.sub(r"\[[^\]]*\]", "", zelle["text"]))   # "[Routenplan]" entfernen
     eigen = name.startswith(CONFIG["vereinsname"])
-    return {"name": name, "id": param(link, "team") if link else None, "eigen": eigen}
+    route = next((l for l in zelle["links"] if "teamPortrait" not in l and not l.startswith("#")), None)
+    return {"name": name, "id": param(link, "team") if link else None, "eigen": eigen,
+            "route": absolut(route) if route else None}
 
 
 def parse_begegnungen(html):
@@ -271,7 +273,7 @@ def parse_begegnungen(html):
                 "id": (param(bericht, "meeting") if bericht else None),
                 "datum": letztes_datum,
                 "zeit": letzte_zeit,
-                "halle": text("halle"),
+                "halle": re.sub(r"^Halle:\s*", "", text("halle")),
                 "liga": text("liga"),
                 "heim": heim,
                 "gast": gast,

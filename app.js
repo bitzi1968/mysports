@@ -105,7 +105,7 @@ function spielZeile(s, teamId, { mitTeam = false, mitDatum = false } = {}) {
   const tag = s.bericht ? "a" : "div";
   const href = s.bericht ? ` href="${esc(s.bericht)}" target="_blank" rel="noopener"` : "";
   return `<${tag} class="spiel"${href}>
-    <div class="links">${team}<div class="gegner">${ha}${esc(v.die.name)}</div><div class="meta">${esc(meta)}</div></div>
+    <div class="links">${team}<div class="gegner">${ha}${esc(v.die.name)}</div><div class="meta">${esc(meta)}${!s.bericht && !v.heim && v.die.route ? ` · <a href="${esc(v.die.route)}" target="_blank" rel="noopener">Route</a>` : ""}</div></div>
     <div class="rechts">${rechts}</div></${tag}>`;
 }
 

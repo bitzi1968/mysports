@@ -1,0 +1,2511 @@
+{
+ "stand": "2026-12-14T17:27:10+00:00",
+ "saison": "Winter 2026/2027",
+ "verein": {
+  "name": "Klipper THC Hamburg",
+  "sportart": "Tennis",
+  "club": "17902",
+  "quelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/clubMeetings?club=17902"
+ },
+ "mannschaften": [
+  {
+   "id": "3724125",
+   "name": "Herren",
+   "format": "4er",
+   "gruppe": "Herren Regionalliga Nord-Ost",
+   "bereich": "Regional- und Nordliga Winter 2026/2027",
+   "rang": "4",
+   "punkte": "0:0",
+   "link": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?targetFed=TNO&team=3724125&championship=RLNO+Winter+2026%2F27",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?targetFed=TNO&championship=RLNO+Winter+2026%2F27&group=4",
+   "ligaKurz": "H00RLNO",
+   "anzahlSpiele": 6
+  },
+  {
+   "id": "3733098",
+   "name": "Herren 60",
+   "format": "4er",
+   "gruppe": "Herren 60 Nordliga 2",
+   "bereich": "Regional- und Nordliga Winter 2026/2027",
+   "rang": "3",
+   "punkte": "4:2",
+   "link": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?targetFed=TNO&team=3733098&championship=RLNO+Winter+2026%2F27",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?targetFed=TNO&championship=RLNO+Winter+2026%2F27&group=31",
+   "ligaKurz": "H60NL",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3733543",
+   "name": "Damen",
+   "format": "4er",
+   "gruppe": "Damen Klasse III Gr. 005",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "3",
+   "punkte": "0:0",
+   "link": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733543&championship=HAM+Winter+26%2F27",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=5",
+   "ligaKurz": "W00 KL III",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3733628",
+   "name": "Damen 40",
+   "format": "4er",
+   "gruppe": "Damen 40 Klasse III Gr. 023",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "4",
+   "punkte": "0:0",
+   "link": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733628&championship=HAM+Winter+26%2F27",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=23",
+   "ligaKurz": "W40 KL III",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3733626",
+   "name": "Damen 40 II",
+   "format": "4er",
+   "gruppe": "Damen 40 Klasse VII Gr. 033",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "1",
+   "punkte": "2:0",
+   "link": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733626&championship=HAM+Winter+26%2F27",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=33",
+   "ligaKurz": "W40 KL VII",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3733387",
+   "name": "Damen 50",
+   "format": "4er",
+   "gruppe": "Damen 50 Hamburg Liga Gr. 034",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "1",
+   "punkte": "6:0",
+   "link": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733387&championship=HAM+Winter+26%2F27",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=34",
+   "ligaKurz": "W50 HL",
+   "anzahlSpiele": 7
+  },
+  {
+   "id": "3733176",
+   "name": "Damen 50 II",
+   "format": "4er",
+   "gruppe": "Damen 50 Klasse III Gr. 038",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "1",
+   "punkte": "4:0",
+   "link": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733176&championship=HAM+Winter+26%2F27",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=38",
+   "ligaKurz": "W50 KL III",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3733524",
+   "name": "Herren II",
+   "format": "4er",
+   "gruppe": "Herren Klasse II Gr. 048",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "4",
+   "punkte": "0:0",
+   "link": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733524&championship=HAM+Winter+26%2F27",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=48",
+   "ligaKurz": "M00 KL II",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3733071",
+   "name": "Herren III",
+   "format": "4er",
+   "gruppe": "Herren Klasse VI Gr. 058",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "4",
+   "punkte": "0:0",
+   "link": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733071&championship=HAM+Winter+26%2F27",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=58",
+   "ligaKurz": "M00 KL VI",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3733338",
+   "name": "Herren 40",
+   "format": "4er",
+   "gruppe": "Herren 40 Klasse III Gr. 078",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "2",
+   "punkte": "2:2",
+   "link": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733338&championship=HAM+Winter+26%2F27",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=78",
+   "ligaKurz": "M40 KL III",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3733083",
+   "name": "Herren 40 II",
+   "format": "4er",
+   "gruppe": "Herren 40 Klasse VI Gr. 085",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "5",
+   "punkte": "0:2",
+   "link": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733083&championship=HAM+Winter+26%2F27",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=85",
+   "ligaKurz": "M40 KL VI",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3733060",
+   "name": "Herren 50",
+   "format": "4er",
+   "gruppe": "Herren 50 Klasse III Gr. 096",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "6",
+   "punkte": "1:5",
+   "link": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733060&championship=HAM+Winter+26%2F27",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=96",
+   "ligaKurz": "M50 KL III",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3785772",
+   "name": "Herren 50 II",
+   "format": "4er",
+   "gruppe": "Herren 50 Klasse VI Gr. 105",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "3",
+   "punkte": "1:1",
+   "link": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3785772&championship=HAM+Winter+26%2F27",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=105",
+   "ligaKurz": "M50 KL VI",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3733152",
+   "name": "Herren 55",
+   "format": "4er",
+   "gruppe": "Herren 55 Hamburg Liga Gr. 106",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "2",
+   "punkte": "2:0",
+   "link": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733152&championship=HAM+Winter+26%2F27",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=106",
+   "ligaKurz": "M55 HL",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3790045",
+   "name": "Herren 60 II",
+   "format": "4er",
+   "gruppe": "Herren 60 Klasse II Gr. 112",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "6",
+   "punkte": "0:4",
+   "link": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3790045&championship=HAM+Winter+26%2F27",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=112",
+   "ligaKurz": "M60 KL II",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3775051",
+   "name": "Juniorinnen U15",
+   "format": "4er",
+   "gruppe": "Juniorinnen U15 Klasse II Gr. 122",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "2",
+   "punkte": "2:0",
+   "link": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3775051&championship=HAM+Winter+26%2F27",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=122",
+   "ligaKurz": "W15 KL II",
+   "anzahlSpiele": 3
+  },
+  {
+   "id": "3733462",
+   "name": "Junioren U12",
+   "format": "4er",
+   "gruppe": "Junioren U12 Klasse III Gr. 126",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "2",
+   "punkte": "4:0",
+   "link": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733462&championship=HAM+Winter+26%2F27",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=126",
+   "ligaKurz": "M12 KL III",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3733516",
+   "name": "Junioren U15",
+   "format": "4er",
+   "gruppe": "Junioren U15 Klasse II Gr. 128",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "6",
+   "punkte": "0:0",
+   "link": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733516&championship=HAM+Winter+26%2F27",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=128",
+   "ligaKurz": "M15 KL II",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3733394",
+   "name": "U10 Green Court",
+   "format": "4er",
+   "gruppe": "U10 Green Court Klasse II Gr. 133",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "4",
+   "punkte": "2:2",
+   "link": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733394&championship=HAM+Winter+26%2F27",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=133",
+   "ligaKurz": "10G KL II",
+   "anzahlSpiele": 6
+  }
+ ],
+ "spiele": [
+  {
+   "id": null,
+   "datum": "2026-11-07",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M15 KL II",
+   "heim": {
+    "name": "THC Altona-Bahrenfeld [Routenplan]",
+    "id": "3733312",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733516",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "zurückgezogen",
+   "bericht": null,
+   "mannschaften": [
+    "3733516"
+   ]
+  },
+  {
+   "id": "12939146",
+   "datum": "2026-11-07",
+   "zeit": "14:00",
+   "halle": "Sand",
+   "liga": "H60NL",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733098",
+    "eigen": true
+   },
+   "gast": {
+    "name": "Harburger Turnerbund",
+    "id": "3724126",
+    "eigen": false
+   },
+   "matchpunkte": "2:4",
+   "saetze": "4:9",
+   "spiele": "43:64",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12939146&federation=TNO&championship=RLNO+Winter+2026%2F27",
+   "mannschaften": [
+    "3733098"
+   ]
+  },
+  {
+   "id": "13056485",
+   "datum": "2026-11-08",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M50 KL III",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733060",
+    "eigen": true
+   },
+   "gast": {
+    "name": "THC von Horn und Hamm",
+    "id": "3733016",
+    "eigen": false
+   },
+   "matchpunkte": "3:3",
+   "saetze": "8:6",
+   "spiele": "58:44",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056485&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733060"
+   ]
+  },
+  {
+   "id": "13055995",
+   "datum": "2026-11-14",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M40 KL III",
+   "heim": {
+    "name": "SV Grün-Weiß Harburg [Routenplan]",
+    "id": "3733444",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733338",
+    "eigen": true
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:1",
+   "spiele": "70:39",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13055995&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733338"
+   ]
+  },
+  {
+   "id": "13056320",
+   "datum": "2026-11-14",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M50 KL VI",
+   "heim": {
+    "name": "Klipper THC II",
+    "id": "3785772",
+    "eigen": true
+   },
+   "gast": {
+    "name": "SV Blankenese II",
+    "id": "3774151",
+    "eigen": false
+   },
+   "matchpunkte": "3:3",
+   "saetze": "6:8",
+   "spiele": "52:57",
+   "status": "  ",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056320&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3785772"
+   ]
+  },
+  {
+   "id": "13055476",
+   "datum": "2026-11-14",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W50 HL",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733387",
+    "eigen": true
+   },
+   "gast": {
+    "name": "SC Condor II",
+    "id": "3733297",
+    "eigen": false
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:2",
+   "spiele": "69:25",
+   "status": "  ",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13055476&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733387"
+   ]
+  },
+  {
+   "id": "13055428",
+   "datum": "2026-11-15",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "W50 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC III [Routenplan]",
+    "id": "3733324",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC II",
+    "id": "3733176",
+    "eigen": true
+   },
+   "matchpunkte": "2:4",
+   "saetze": "4:8",
+   "spiele": "43:59",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13055428&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733176"
+   ]
+  },
+  {
+   "id": "13056303",
+   "datum": "2026-11-15",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M60 KL II",
+   "heim": {
+    "name": "Rahlstedter HTC [Routenplan]",
+    "id": "3733018",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC II",
+    "id": "3790045",
+    "eigen": true
+   },
+   "matchpunkte": "5:1",
+   "saetze": "10:2",
+   "spiele": "70:35",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056303&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3790045"
+   ]
+  },
+  {
+   "id": "13056792",
+   "datum": "2026-11-15",
+   "zeit": "14:00",
+   "halle": "Halle: Traglufthalle (Sandplatz)",
+   "liga": "M12 KL III",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733462",
+    "eigen": true
+   },
+   "gast": {
+    "name": "Harvestehuder THC II",
+    "id": "3776032",
+    "eigen": false
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:0",
+   "spiele": "72:24",
+   "status": "  ",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056792&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733462"
+   ]
+  },
+  {
+   "id": "13056775",
+   "datum": "2026-11-21",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "W15 KL II",
+   "heim": {
+    "name": "Walddörfer THC [Routenplan]",
+    "id": "3733041",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3775051",
+    "eigen": true
+   },
+   "matchpunkte": "2:4",
+   "saetze": "5:8",
+   "spiele": "34:52",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056775&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3775051"
+   ]
+  },
+  {
+   "id": "13055455",
+   "datum": "2026-11-21",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W40 KL VII",
+   "heim": {
+    "name": "SV Halstenbek-Rellingen III [Routenplan]",
+    "id": "3733047",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC II",
+    "id": "3733626",
+    "eigen": true
+   },
+   "matchpunkte": "1:5",
+   "saetze": "3:10",
+   "spiele": "42:65",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13055455&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733626"
+   ]
+  },
+  {
+   "id": "12939194",
+   "datum": "2026-11-21",
+   "zeit": "14:00",
+   "halle": "Sand",
+   "liga": "H60NL",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733098",
+    "eigen": true
+   },
+   "gast": {
+    "name": "TV Süd Bremen e.V.",
+    "id": "3724033",
+    "eigen": false
+   },
+   "matchpunkte": "5:1",
+   "saetze": "11:3",
+   "spiele": "66:46",
+   "status": "  ",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12939194&federation=TNO&championship=RLNO+Winter+2026%2F27",
+   "mannschaften": [
+    "3733098"
+   ]
+  },
+  {
+   "id": "13055585",
+   "datum": "2026-11-21",
+   "zeit": "18:00",
+   "halle": "",
+   "liga": "W50 HL",
+   "heim": {
+    "name": "TC Langenbektal II [Routenplan]",
+    "id": "3733032",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733387",
+    "eigen": true
+   },
+   "matchpunkte": "0:6",
+   "saetze": "1:12",
+   "spiele": "21:73",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13055585&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733387"
+   ]
+  },
+  {
+   "id": "13056156",
+   "datum": "2026-11-22",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M40 KL III",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733338",
+    "eigen": true
+   },
+   "gast": {
+    "name": "THK Rissen II",
+    "id": "3733013",
+    "eigen": false
+   },
+   "matchpunkte": "5:1",
+   "saetze": "10:3",
+   "spiele": "62:42",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056156&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733338"
+   ]
+  },
+  {
+   "id": "13056642",
+   "datum": "2026-11-22",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "10G KL II",
+   "heim": {
+    "name": "TTK Sachsenwald II [Routenplan]",
+    "id": "3775093",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733394",
+    "eigen": true
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:0",
+   "spiele": "74:39",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056642&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733394"
+   ]
+  },
+  {
+   "id": "13056429",
+   "datum": "2026-11-28",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M50 KL III",
+   "heim": {
+    "name": "THK Rissen [Routenplan]",
+    "id": "3732992",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733060",
+    "eigen": true
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:0",
+   "spiele": "73:19",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056429&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733060"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2026-11-28",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M15 KL II",
+   "heim": {
+    "name": "Niendorfer TSV [Routenplan]",
+    "id": "3732996",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733516",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "zurückgezogen",
+   "bericht": null,
+   "mannschaften": [
+    "3733516"
+   ]
+  },
+  {
+   "id": "13056021",
+   "datum": "2026-11-29",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M40 KL VI",
+   "heim": {
+    "name": "Klipper THC II",
+    "id": "3733083",
+    "eigen": true
+   },
+   "gast": {
+    "name": "TSG Bergedorf",
+    "id": "3733310",
+    "eigen": false
+   },
+   "matchpunkte": "1:5",
+   "saetze": "3:10",
+   "spiele": "44:66",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056021&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733083"
+   ]
+  },
+  {
+   "id": "13056452",
+   "datum": "2026-12-05",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M60 KL II",
+   "heim": {
+    "name": "Klipper THC II",
+    "id": "3790045",
+    "eigen": true
+   },
+   "gast": {
+    "name": "TGBW",
+    "id": "3733410",
+    "eigen": false
+   },
+   "matchpunkte": "2:4",
+   "saetze": "5:8",
+   "spiele": "46:58",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056452&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3790045"
+   ]
+  },
+  {
+   "id": "13056446",
+   "datum": "2026-12-05",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M55 HL",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733152",
+    "eigen": true
+   },
+   "gast": {
+    "name": "Eimsbütteler TV",
+    "id": "3733463",
+    "eigen": false
+   },
+   "matchpunkte": "5:1",
+   "saetze": "10:3",
+   "spiele": "66:48",
+   "status": "  ",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056446&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733152"
+   ]
+  },
+  {
+   "id": "13055484",
+   "datum": "2026-12-05",
+   "zeit": "17:00",
+   "halle": "",
+   "liga": "W50 KL III",
+   "heim": {
+    "name": "Harvestehuder THC [Routenplan]",
+    "id": "3733642",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC II",
+    "id": "3733176",
+    "eigen": true
+   },
+   "matchpunkte": "0:6",
+   "saetze": "1:12",
+   "spiele": "25:67",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13055484&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733176"
+   ]
+  },
+  {
+   "id": "13056335",
+   "datum": "2026-12-06",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M50 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC II [Routenplan]",
+    "id": "3733107",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733060",
+    "eigen": true
+   },
+   "matchpunkte": "4:2",
+   "saetze": "9:5",
+   "spiele": "66:47",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056335&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733060"
+   ]
+  },
+  {
+   "id": "13056635",
+   "datum": "2026-12-06",
+   "zeit": "14:00",
+   "halle": "Halle: Traglufthalle (Sandplatz)",
+   "liga": "10G KL II",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733394",
+    "eigen": true
+   },
+   "gast": {
+    "name": "Großflottbeker THGC II",
+    "id": "3733050",
+    "eigen": false
+   },
+   "matchpunkte": "4:2",
+   "saetze": "8:4",
+   "spiele": "48:47",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056635&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733394"
+   ]
+  },
+  {
+   "id": "12939225",
+   "datum": "2026-12-12",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "H60NL",
+   "heim": {
+    "name": "TV Bad Bramstedt [Routenplan]",
+    "id": "3723968",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733098",
+    "eigen": true
+   },
+   "matchpunkte": "2:4",
+   "saetze": "5:9",
+   "spiele": "53:65",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12939225&federation=TNO&championship=RLNO+Winter+2026%2F27",
+   "mannschaften": [
+    "3733098"
+   ]
+  },
+  {
+   "id": "13055640",
+   "datum": "2026-12-12",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W50 HL",
+   "heim": {
+    "name": "TuS Berne [Routenplan]",
+    "id": "3733108",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733387",
+    "eigen": true
+   },
+   "matchpunkte": "0:6",
+   "saetze": "0:12",
+   "spiele": "30:74",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13055640&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733387"
+   ]
+  },
+  {
+   "id": "13056640",
+   "datum": "2026-12-13",
+   "zeit": "14:00",
+   "halle": "Halle: Traglufthalle (Sandplatz)",
+   "liga": "M12 KL III",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733462",
+    "eigen": true
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3768320",
+    "eigen": false
+   },
+   "matchpunkte": "4:2",
+   "saetze": "9:4",
+   "spiele": "64:44",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056640&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733462"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2026-12-19",
+   "zeit": "16:00",
+   "halle": "",
+   "liga": "M12 KL III",
+   "heim": {
+    "name": "Der Club an der Alster [Routenplan]",
+    "id": "3767341",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733462",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733462"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-09",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M60 KL II",
+   "heim": {
+    "name": "Klipper THC II",
+    "id": "3790045",
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Blau-Weiß Lohbrügge",
+    "id": "3733474",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3790045"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-09",
+   "zeit": "15:00",
+   "halle": "",
+   "liga": "W40 KL VII",
+   "heim": {
+    "name": "TGBW V [Routenplan]",
+    "id": "3733511",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC II",
+    "id": "3733626",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733626"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-10",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "W50 KL III",
+   "heim": {
+    "name": "Klipper THC II",
+    "id": "3733176",
+    "eigen": true
+   },
+   "gast": {
+    "name": "SV Wilhelmsburg",
+    "id": "3733240",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733176"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-10",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M00 KL II",
+   "heim": {
+    "name": "Der Club an der Alster III [Routenplan]",
+    "id": "3733386",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC II",
+    "id": "3733524",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733524"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-10",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M15 KL II",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733516",
+    "eigen": true
+   },
+   "gast": {
+    "name": "TGBW II",
+    "id": "3733121",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "zurückgezogen",
+   "bericht": null,
+   "mannschaften": [
+    "3733516"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-16",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "H00RLNO",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3724125",
+    "eigen": true
+   },
+   "gast": {
+    "name": "Der Club an der Alster",
+    "id": "3723983",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3724125"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-17",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "W00 KL III",
+   "heim": {
+    "name": "TG Elbe Bille [Routenplan]",
+    "id": "3733307",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733543",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733543"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-17",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M00 KL VI",
+   "heim": {
+    "name": "Klipper THC III",
+    "id": "3733071",
+    "eigen": true
+   },
+   "gast": {
+    "name": "Harburger SC",
+    "id": "3732990",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "  ",
+   "bericht": null,
+   "mannschaften": [
+    "3733071"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-23",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W40 KL III",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733628",
+    "eigen": true
+   },
+   "gast": {
+    "name": "THC von Horn und Hamm II",
+    "id": "3733437",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733628"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-23",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M00 KL VI",
+   "heim": {
+    "name": "Uhlenhorster HC VI [Routenplan]",
+    "id": "3733348",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC III",
+    "id": "3733071",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "  ",
+   "bericht": null,
+   "mannschaften": [
+    "3733071"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-23",
+   "zeit": "14:00",
+   "halle": "Sand",
+   "liga": "H60NL",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733098",
+    "eigen": true
+   },
+   "gast": {
+    "name": "Eimsbütteler TV",
+    "id": "3733330",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "  ",
+   "bericht": null,
+   "mannschaften": [
+    "3733098"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-24",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "W50 KL III",
+   "heim": {
+    "name": "Klipper THC II",
+    "id": "3733176",
+    "eigen": true
+   },
+   "gast": {
+    "name": "SV St. Georg",
+    "id": "3733621",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733176"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-24",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "H00RLNO",
+   "heim": {
+    "name": "Harvestehuder THC [Routenplan]",
+    "id": "3724012",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3724125",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3724125"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-30",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "H00RLNO",
+   "heim": {
+    "name": "Oldenburger TeV [Routenplan]",
+    "id": "3723926",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3724125",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3724125"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-30",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W40 KL VII",
+   "heim": {
+    "name": "Klipper THC II",
+    "id": "3733626",
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Groß Borstel",
+    "id": "3733635",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733626"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-31",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "10G KL II",
+   "heim": {
+    "name": "Großflottbeker THGC IV [Routenplan]",
+    "id": "3767618",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733394",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733394"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-31",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M40 KL III",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733338",
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Blankenese",
+    "id": "3733588",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "  ",
+   "bericht": null,
+   "mannschaften": [
+    "3733338"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-31",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M60 KL II",
+   "heim": {
+    "name": "Farmsener TV [Routenplan]",
+    "id": "3733510",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC II",
+    "id": "3790045",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "  ",
+   "bericht": null,
+   "mannschaften": [
+    "3790045"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-06",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M15 KL II",
+   "heim": {
+    "name": "Harvestehuder THC [Routenplan]",
+    "id": "3733572",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733516",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "zurückgezogen",
+   "bericht": null,
+   "mannschaften": [
+    "3733516"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-06",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "H00RLNO",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3724125",
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Alfeld",
+    "id": "3724004",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "  ",
+   "bericht": null,
+   "mannschaften": [
+    "3724125"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-06",
+   "zeit": "15:00",
+   "halle": "",
+   "liga": "W40 KL III",
+   "heim": {
+    "name": "TGBW II [Routenplan]",
+    "id": "3733561",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733628",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733628"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-06",
+   "zeit": "16:00",
+   "halle": "",
+   "liga": "M55 HL",
+   "heim": {
+    "name": "TSV Sasel [Routenplan]",
+    "id": "3723973",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733152",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733152"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-07",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "W00 KL III",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733543",
+    "eigen": true
+   },
+   "gast": {
+    "name": "TuS Finkenwerder",
+    "id": "3733244",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733543"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-07",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M40 KL VI",
+   "heim": {
+    "name": "SC Alstertal-Langenhorn [Routenplan]",
+    "id": "3733233",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC II",
+    "id": "3733083",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "  ",
+   "bericht": null,
+   "mannschaften": [
+    "3733083"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-07",
+   "zeit": "14:00",
+   "halle": "Halle: Traglufthalle (Sandplatz)",
+   "liga": "W15 KL II",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3775051",
+    "eigen": true
+   },
+   "gast": {
+    "name": "SC Sperber",
+    "id": "3733185",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3775051"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-07",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M50 KL III",
+   "heim": {
+    "name": "Walddörfer THC [Routenplan]",
+    "id": "3733092",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733060",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "  ",
+   "bericht": null,
+   "mannschaften": [
+    "3733060"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-07",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M40 KL III",
+   "heim": {
+    "name": "THC am Forsthof [Routenplan]",
+    "id": "3733414",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733338",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "  ",
+   "bericht": null,
+   "mannschaften": [
+    "3733338"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-13",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "H00RLNO",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3724125",
+    "eigen": true
+   },
+   "gast": {
+    "name": "Suchsdorfer SV v. 1921",
+    "id": "3724024",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3724125"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-13",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W50 HL",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733387",
+    "eigen": true
+   },
+   "gast": {
+    "name": "Niendorfer TSV",
+    "id": "3790038",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "  ",
+   "bericht": null,
+   "mannschaften": [
+    "3733387"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-13",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M50 KL VI",
+   "heim": {
+    "name": "Harvestehuder THC III [Routenplan]",
+    "id": "3733269",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC II",
+    "id": "3785772",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "  ",
+   "bericht": null,
+   "mannschaften": [
+    "3785772"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-14",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M40 KL VI",
+   "heim": {
+    "name": "Klipper THC II",
+    "id": "3733083",
+    "eigen": true
+   },
+   "gast": {
+    "name": "Eimsbütteler TV II",
+    "id": "3733553",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733083"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-14",
+   "zeit": "10:00",
+   "halle": "",
+   "liga": "H60NL",
+   "heim": {
+    "name": "TSV DUWO 08 [Routenplan]",
+    "id": "3723903",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733098",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733098"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-14",
+   "zeit": "14:00",
+   "halle": "Halle: Traglufthalle (Sandplatz)",
+   "liga": "10G KL II",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733394",
+    "eigen": true
+   },
+   "gast": {
+    "name": "SC Alstertal-Langenhorn",
+    "id": "3733004",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733394"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-20",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "H00RLNO",
+   "heim": {
+    "name": "Großflottbeker THGC [Routenplan]",
+    "id": "3723906",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3724125",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3724125"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-20",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W40 KL III",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733628",
+    "eigen": true
+   },
+   "gast": {
+    "name": "Marienthaler THC",
+    "id": "3733473",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733628"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-20",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M12 KL III",
+   "heim": {
+    "name": "THK Rissen II [Routenplan]",
+    "id": "3775591",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733462",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "  ",
+   "bericht": null,
+   "mannschaften": [
+    "3733462"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-20",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W50 HL",
+   "heim": {
+    "name": "SV Halstenbek-Rellingen [Routenplan]",
+    "id": "3733478",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733387",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "  ",
+   "bericht": null,
+   "mannschaften": [
+    "3733387"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-20",
+   "zeit": "16:00",
+   "halle": "",
+   "liga": "M00 KL VI",
+   "heim": {
+    "name": "Winterhude-Eppendorfer TV [Routenplan]",
+    "id": "3733653",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC III",
+    "id": "3733071",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733071"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-21",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M00 KL II",
+   "heim": {
+    "name": "Klipper THC II",
+    "id": "3733524",
+    "eigen": true
+   },
+   "gast": {
+    "name": "SV Blankenese II",
+    "id": "3733147",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733524"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-27",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W00 KL III",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733543",
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Vier Jahreszeiten",
+    "id": "3733144",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733543"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-27",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M50 KL VI",
+   "heim": {
+    "name": "Klipper THC II",
+    "id": "3785772",
+    "eigen": true
+   },
+   "gast": {
+    "name": "SC Union 03 III",
+    "id": "3733293",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "  ",
+   "bericht": null,
+   "mannschaften": [
+    "3785772"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-28",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M55 HL",
+   "heim": {
+    "name": "TC Langenhorn [Routenplan]",
+    "id": "3733344",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733152",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733152"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-28",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M00 KL II",
+   "heim": {
+    "name": "Rahlstedter HTC [Routenplan]",
+    "id": "3733181",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC II",
+    "id": "3733524",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "  ",
+   "bericht": null,
+   "mannschaften": [
+    "3733524"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-03-20",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W50 HL",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733387",
+    "eigen": true
+   },
+   "gast": {
+    "name": "TSV Sasel",
+    "id": "3733640",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733387"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-03-20",
+   "zeit": "17:00",
+   "halle": "",
+   "liga": "M50 KL VI",
+   "heim": {
+    "name": "TC Racket Inn Hamburg [Routenplan]",
+    "id": "3733300",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC II",
+    "id": "3785772",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3785772"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-03-21",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M50 KL III",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733060",
+    "eigen": true
+   },
+   "gast": {
+    "name": "Walddörfer SV",
+    "id": "3733617",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733060"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-03-21",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M40 KL VI",
+   "heim": {
+    "name": "Uhlenhorster HC [Routenplan]",
+    "id": "3733537",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC II",
+    "id": "3733083",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733083"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-03-21",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M15 KL II",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733516",
+    "eigen": true
+   },
+   "gast": {
+    "name": "Eimsbütteler TV",
+    "id": "3733234",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "zurückgezogen",
+   "bericht": null,
+   "mannschaften": [
+    "3733516"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-03-21",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W50 KL III",
+   "heim": {
+    "name": "SC Poppenbüttel [Routenplan]",
+    "id": "3733329",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC II",
+    "id": "3733176",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "  ",
+   "bericht": null,
+   "mannschaften": [
+    "3733176"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-03",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M00 KL II",
+   "heim": {
+    "name": "Klipper THC II",
+    "id": "3733524",
+    "eigen": true
+   },
+   "gast": {
+    "name": "Harvestehuder THC III",
+    "id": "3733210",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "zurückgezogen",
+   "bericht": null,
+   "mannschaften": [
+    "3733524"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-03",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M50 KL VI",
+   "heim": {
+    "name": "Walddörfer SV II [Routenplan]",
+    "id": "3733365",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC II",
+    "id": "3785772",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "  ",
+   "bericht": null,
+   "mannschaften": [
+    "3785772"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-04",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "W40 KL VII",
+   "heim": {
+    "name": "Klipper THC II",
+    "id": "3733626",
+    "eigen": true
+   },
+   "gast": {
+    "name": "Hamburger SV",
+    "id": "3732971",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733626"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-04",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "W40 KL III",
+   "heim": {
+    "name": "TC Langenbektal [Routenplan]",
+    "id": "3733247",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733628",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733628"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-04",
+   "zeit": "14:00",
+   "halle": "Halle: Traglufthalle (Sandplatz)",
+   "liga": "M12 KL III",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733462",
+    "eigen": true
+   },
+   "gast": {
+    "name": "SC Union 03",
+    "id": "3733311",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733462"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-10",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M60 KL II",
+   "heim": {
+    "name": "Klipper THC II",
+    "id": "3790045",
+    "eigen": true
+   },
+   "gast": {
+    "name": "HTC Blumenau",
+    "id": "3733291",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3790045"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-10",
+   "zeit": "14:00",
+   "halle": "Halle: Klipper THC, Eckerkamp 38, 22391 Hamburg",
+   "liga": "10G KL II",
+   "heim": {
+    "name": "Harvestehuder THC [Routenplan]",
+    "id": "3772851",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733394",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "  ",
+   "bericht": null,
+   "mannschaften": [
+    "3733394"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-10",
+   "zeit": "16:00",
+   "halle": "",
+   "liga": "W50 HL",
+   "heim": {
+    "name": "Farmsener TV [Routenplan]",
+    "id": "3733645",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733387",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733387"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-11",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W15 KL II",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3775051",
+    "eigen": true
+   },
+   "gast": {
+    "name": "THC Altona-Bahrenfeld",
+    "id": "3773432",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3775051"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-11",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M55 HL",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733152",
+    "eigen": true
+   },
+   "gast": {
+    "name": "TGBW II",
+    "id": "3785556",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "  ",
+   "bericht": null,
+   "mannschaften": [
+    "3733152"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-17",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W00 KL III",
+   "heim": {
+    "name": "THC am Forsthof [Routenplan]",
+    "id": "3733149",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733543",
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733543"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-17",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M00 KL II",
+   "heim": {
+    "name": "Klipper THC II",
+    "id": "3733524",
+    "eigen": true
+   },
+   "gast": {
+    "name": "Niendorfer TSV II",
+    "id": "3733494",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "  ",
+   "bericht": null,
+   "mannschaften": [
+    "3733524"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-18",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M00 KL VI",
+   "heim": {
+    "name": "Klipper THC III",
+    "id": "3733071",
+    "eigen": true
+   },
+   "gast": {
+    "name": "SV St. Georg",
+    "id": "3733418",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733071"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-18",
+   "zeit": "14:00",
+   "halle": "Halle: Traglufthalle (Sandplatz)",
+   "liga": "10G KL II",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733394",
+    "eigen": true
+   },
+   "gast": {
+    "name": "Eimsbütteler TV",
+    "id": "3733400",
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733394"
+   ]
+  }
+ ]
+}

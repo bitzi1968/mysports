@@ -1,0 +1,20 @@
+name: diagnose
+on: workflow_dispatch
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          B="https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa"
+          for s in clubMeetings clubTeams; do
+            echo "=== $s"; curl -s "$B/$s?club=17902" > /tmp/$s.html
+            python3 - "$s" <<'PY'
+          import re,sys
+          h=open(f"/tmp/{sys.argv[1]}.html",encoding="utf-8",errors="replace").read()
+          for m in re.finditer(r"<form.*?</form>", h, re.S):
+              f=m.group(0)
+              f=re.sub(r"<option[^>]*>[^<]*</option>\s*", lambda o: o.group(0) if 'eason' in f[:0] or True else "", f)
+              print(re.sub(r"\s+"," ",f)[:3000]); print("---")
+          for m in re.finditer(r'href="([^"]*(?:season|Season|saison)[^"]*)"', h): print("LINK", m.group(1))
+          PY
+          done

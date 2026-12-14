@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-14T17:27:10+00:00",
+ "stand": "2026-12-14T17:28:52+00:00",
  "saison": "Winter 2026/2027",
  "verein": {
   "name": "Klipper THC Hamburg",
@@ -264,14 +264,16 @@
    "halle": "",
    "liga": "M15 KL II",
    "heim": {
-    "name": "THC Altona-Bahrenfeld [Routenplan]",
+    "name": "THC Altona-Bahrenfeld",
     "id": "3733312",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22607&tostreet=Blomkamp 156"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733516",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -291,12 +293,14 @@
    "heim": {
     "name": "Klipper THC",
     "id": "3733098",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "Harburger Turnerbund",
     "id": "3724126",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "2:4",
    "saetze": "4:9",
@@ -316,12 +320,14 @@
    "heim": {
     "name": "Klipper THC",
     "id": "3733060",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "THC von Horn und Hamm",
     "id": "3733016",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "3:3",
    "saetze": "8:6",
@@ -339,14 +345,16 @@
    "halle": "",
    "liga": "M40 KL III",
    "heim": {
-    "name": "SV Grün-Weiß Harburg [Routenplan]",
+    "name": "SV Grün-Weiß Harburg",
     "id": "3733444",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=21077&tostreet=Rosenkäferweg 2"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733338",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "6:0",
    "saetze": "12:1",
@@ -366,12 +374,14 @@
    "heim": {
     "name": "Klipper THC II",
     "id": "3785772",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "SV Blankenese II",
     "id": "3774151",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "3:3",
    "saetze": "6:8",
@@ -391,12 +401,14 @@
    "heim": {
     "name": "Klipper THC",
     "id": "3733387",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "SC Condor II",
     "id": "3733297",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "6:0",
    "saetze": "12:2",
@@ -414,14 +426,16 @@
    "halle": "",
    "liga": "W50 KL III",
    "heim": {
-    "name": "Uhlenhorster HC III [Routenplan]",
+    "name": "Uhlenhorster HC III",
     "id": "3733324",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22339&tostreet=Wesselblek 8"
    },
    "gast": {
     "name": "Klipper THC II",
     "id": "3733176",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "2:4",
    "saetze": "4:8",
@@ -439,14 +453,16 @@
    "halle": "",
    "liga": "M60 KL II",
    "heim": {
-    "name": "Rahlstedter HTC [Routenplan]",
+    "name": "Rahlstedter HTC",
     "id": "3733018",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22149&tostreet=Liliencronstraße 47"
    },
    "gast": {
     "name": "Klipper THC II",
     "id": "3790045",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "5:1",
    "saetze": "10:2",
@@ -461,17 +477,19 @@
    "id": "13056792",
    "datum": "2026-11-15",
    "zeit": "14:00",
-   "halle": "Halle: Traglufthalle (Sandplatz)",
+   "halle": "Traglufthalle (Sandplatz)",
    "liga": "M12 KL III",
    "heim": {
     "name": "Klipper THC",
     "id": "3733462",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "Harvestehuder THC II",
     "id": "3776032",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "6:0",
    "saetze": "12:0",
@@ -489,14 +507,16 @@
    "halle": "",
    "liga": "W15 KL II",
    "heim": {
-    "name": "Walddörfer THC [Routenplan]",
+    "name": "Walddörfer THC",
     "id": "3733041",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22359&tostreet=Farmsener Landstraße 19"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3775051",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "2:4",
    "saetze": "5:8",
@@ -514,14 +534,16 @@
    "halle": "",
    "liga": "W40 KL VII",
    "heim": {
-    "name": "SV Halstenbek-Rellingen III [Routenplan]",
+    "name": "SV Halstenbek-Rellingen III",
     "id": "3733047",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Halstenbek&tocountry=DEU&toplz=25469&tostreet=Thesdorfer Weg 20"
    },
    "gast": {
     "name": "Klipper THC II",
     "id": "3733626",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "1:5",
    "saetze": "3:10",
@@ -541,12 +563,14 @@
    "heim": {
     "name": "Klipper THC",
     "id": "3733098",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "TV Süd Bremen e.V.",
     "id": "3724033",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "5:1",
    "saetze": "11:3",
@@ -564,14 +588,16 @@
    "halle": "",
    "liga": "W50 HL",
    "heim": {
-    "name": "TC Langenbektal II [Routenplan]",
+    "name": "TC Langenbektal II",
     "id": "3733032",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=21077&tostreet=Am Frankenberg 60"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733387",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "0:6",
    "saetze": "1:12",
@@ -591,12 +617,14 @@
    "heim": {
     "name": "Klipper THC",
     "id": "3733338",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "THK Rissen II",
     "id": "3733013",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "5:1",
    "saetze": "10:3",
@@ -614,14 +642,16 @@
    "halle": "",
    "liga": "10G KL II",
    "heim": {
-    "name": "TTK Sachsenwald II [Routenplan]",
+    "name": "TTK Sachsenwald II",
     "id": "3775093",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Wohltorf&tocountry=DEU&toplz=21521&tostreet=Am Tonteich 33"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733394",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "6:0",
    "saetze": "12:0",
@@ -639,14 +669,16 @@
    "halle": "",
    "liga": "M50 KL III",
    "heim": {
-    "name": "THK Rissen [Routenplan]",
+    "name": "THK Rissen",
     "id": "3732992",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22559&tostreet=Marschweg 75"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733060",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "6:0",
    "saetze": "12:0",
@@ -664,14 +696,16 @@
    "halle": "",
    "liga": "M15 KL II",
    "heim": {
-    "name": "Niendorfer TSV [Routenplan]",
+    "name": "Niendorfer TSV",
     "id": "3732996",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22455&tostreet=Sachsenweg 78"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733516",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -691,12 +725,14 @@
    "heim": {
     "name": "Klipper THC II",
     "id": "3733083",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "TSG Bergedorf",
     "id": "3733310",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "1:5",
    "saetze": "3:10",
@@ -716,12 +752,14 @@
    "heim": {
     "name": "Klipper THC II",
     "id": "3790045",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "TGBW",
     "id": "3733410",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "2:4",
    "saetze": "5:8",
@@ -741,12 +779,14 @@
    "heim": {
     "name": "Klipper THC",
     "id": "3733152",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "Eimsbütteler TV",
     "id": "3733463",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "5:1",
    "saetze": "10:3",
@@ -764,14 +804,16 @@
    "halle": "",
    "liga": "W50 KL III",
    "heim": {
-    "name": "Harvestehuder THC [Routenplan]",
+    "name": "Harvestehuder THC",
     "id": "3733642",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22303 &tostreet=Barmbeker Straße 106 "
    },
    "gast": {
     "name": "Klipper THC II",
     "id": "3733176",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "0:6",
    "saetze": "1:12",
@@ -789,14 +831,16 @@
    "halle": "",
    "liga": "M50 KL III",
    "heim": {
-    "name": "Uhlenhorster HC II [Routenplan]",
+    "name": "Uhlenhorster HC II",
     "id": "3733107",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22339&tostreet=Wesselblek 8"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733060",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "4:2",
    "saetze": "9:5",
@@ -811,17 +855,19 @@
    "id": "13056635",
    "datum": "2026-12-06",
    "zeit": "14:00",
-   "halle": "Halle: Traglufthalle (Sandplatz)",
+   "halle": "Traglufthalle (Sandplatz)",
    "liga": "10G KL II",
    "heim": {
     "name": "Klipper THC",
     "id": "3733394",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "Großflottbeker THGC II",
     "id": "3733050",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "4:2",
    "saetze": "8:4",
@@ -839,14 +885,16 @@
    "halle": "",
    "liga": "H60NL",
    "heim": {
-    "name": "TV Bad Bramstedt [Routenplan]",
+    "name": "TV Bad Bramstedt",
     "id": "3723968",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Bad Bramstedt&tocountry=DEU&toplz=24576&tostreet=Ochsenweg 42"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733098",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "2:4",
    "saetze": "5:9",
@@ -864,14 +912,16 @@
    "halle": "",
    "liga": "W50 HL",
    "heim": {
-    "name": "TuS Berne [Routenplan]",
+    "name": "TuS Berne",
     "id": "3733108",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22393&tostreet=Alter Berner Weg 136"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733387",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "0:6",
    "saetze": "0:12",
@@ -886,17 +936,19 @@
    "id": "13056640",
    "datum": "2026-12-13",
    "zeit": "14:00",
-   "halle": "Halle: Traglufthalle (Sandplatz)",
+   "halle": "Traglufthalle (Sandplatz)",
    "liga": "M12 KL III",
    "heim": {
     "name": "Klipper THC",
     "id": "3733462",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "Uhlenhorster HC II",
     "id": "3768320",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "4:2",
    "saetze": "9:4",
@@ -914,14 +966,16 @@
    "halle": "",
    "liga": "M12 KL III",
    "heim": {
-    "name": "Der Club an der Alster [Routenplan]",
+    "name": "Der Club an der Alster",
     "id": "3767341",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=20149&tostreet=Hallerstr. 91"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733462",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -941,12 +995,14 @@
    "heim": {
     "name": "Klipper THC II",
     "id": "3790045",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "TC Blau-Weiß Lohbrügge",
     "id": "3733474",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -964,14 +1020,16 @@
    "halle": "",
    "liga": "W40 KL VII",
    "heim": {
-    "name": "TGBW V [Routenplan]",
+    "name": "TGBW V",
     "id": "3733511",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22395&tostreet=Stüffel 8"
    },
    "gast": {
     "name": "Klipper THC II",
     "id": "3733626",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -991,12 +1049,14 @@
    "heim": {
     "name": "Klipper THC II",
     "id": "3733176",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "SV Wilhelmsburg",
     "id": "3733240",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1014,14 +1074,16 @@
    "halle": "",
    "liga": "M00 KL II",
    "heim": {
-    "name": "Der Club an der Alster III [Routenplan]",
+    "name": "Der Club an der Alster III",
     "id": "3733386",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=20149&tostreet=Hallerstr. 91"
    },
    "gast": {
     "name": "Klipper THC II",
     "id": "3733524",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1041,12 +1103,14 @@
    "heim": {
     "name": "Klipper THC",
     "id": "3733516",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "TGBW II",
     "id": "3733121",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1066,12 +1130,14 @@
    "heim": {
     "name": "Klipper THC",
     "id": "3724125",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "Der Club an der Alster",
     "id": "3723983",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1089,14 +1155,16 @@
    "halle": "",
    "liga": "W00 KL III",
    "heim": {
-    "name": "TG Elbe Bille [Routenplan]",
+    "name": "TG Elbe Bille",
     "id": "3733307",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=21037&tostreet=Reitbrooker Hinterdeich 216"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733543",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1116,12 +1184,14 @@
    "heim": {
     "name": "Klipper THC III",
     "id": "3733071",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "Harburger SC",
     "id": "3732990",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1141,12 +1211,14 @@
    "heim": {
     "name": "Klipper THC",
     "id": "3733628",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "THC von Horn und Hamm II",
     "id": "3733437",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1164,14 +1236,16 @@
    "halle": "",
    "liga": "M00 KL VI",
    "heim": {
-    "name": "Uhlenhorster HC VI [Routenplan]",
+    "name": "Uhlenhorster HC VI",
     "id": "3733348",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22339&tostreet=Wesselblek 8"
    },
    "gast": {
     "name": "Klipper THC III",
     "id": "3733071",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1191,12 +1265,14 @@
    "heim": {
     "name": "Klipper THC",
     "id": "3733098",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "Eimsbütteler TV",
     "id": "3733330",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1216,12 +1292,14 @@
    "heim": {
     "name": "Klipper THC II",
     "id": "3733176",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "SV St. Georg",
     "id": "3733621",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1239,14 +1317,16 @@
    "halle": "",
    "liga": "H00RLNO",
    "heim": {
-    "name": "Harvestehuder THC [Routenplan]",
+    "name": "Harvestehuder THC",
     "id": "3724012",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22303 &tostreet=Barmbeker Straße 106 "
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3724125",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1264,14 +1344,16 @@
    "halle": "",
    "liga": "H00RLNO",
    "heim": {
-    "name": "Oldenburger TeV [Routenplan]",
+    "name": "Oldenburger TeV",
     "id": "3723926",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Oldenburg&tocountry=DEU&toplz=26127&tostreet=Johann-Justus-Weg 101"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3724125",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1291,12 +1373,14 @@
    "heim": {
     "name": "Klipper THC II",
     "id": "3733626",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "TC Groß Borstel",
     "id": "3733635",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1314,14 +1398,16 @@
    "halle": "",
    "liga": "10G KL II",
    "heim": {
-    "name": "Großflottbeker THGC IV [Routenplan]",
+    "name": "Großflottbeker THGC IV",
     "id": "3767618",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22605&tostreet=Otto-Ernst-Straße 32"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733394",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1341,12 +1427,14 @@
    "heim": {
     "name": "Klipper THC",
     "id": "3733338",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "TC Blankenese",
     "id": "3733588",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1364,14 +1452,16 @@
    "halle": "",
    "liga": "M60 KL II",
    "heim": {
-    "name": "Farmsener TV [Routenplan]",
+    "name": "Farmsener TV",
     "id": "3733510",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22159&tostreet=Tegelweg 91"
    },
    "gast": {
     "name": "Klipper THC II",
     "id": "3790045",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1389,14 +1479,16 @@
    "halle": "",
    "liga": "M15 KL II",
    "heim": {
-    "name": "Harvestehuder THC [Routenplan]",
+    "name": "Harvestehuder THC",
     "id": "3733572",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22303 &tostreet=Barmbeker Straße 106 "
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733516",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1416,12 +1508,14 @@
    "heim": {
     "name": "Klipper THC",
     "id": "3724125",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "TC Alfeld",
     "id": "3724004",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1439,14 +1533,16 @@
    "halle": "",
    "liga": "W40 KL III",
    "heim": {
-    "name": "TGBW II [Routenplan]",
+    "name": "TGBW II",
     "id": "3733561",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22395&tostreet=Stüffel 8"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733628",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1464,14 +1560,16 @@
    "halle": "",
    "liga": "M55 HL",
    "heim": {
-    "name": "TSV Sasel [Routenplan]",
+    "name": "TSV Sasel",
     "id": "3723973",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22395&tostreet=Schönsbergredder 1 (Anfahrt über Saselhörn 62)"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733152",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1491,12 +1589,14 @@
    "heim": {
     "name": "Klipper THC",
     "id": "3733543",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "TuS Finkenwerder",
     "id": "3733244",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1514,14 +1614,16 @@
    "halle": "",
    "liga": "M40 KL VI",
    "heim": {
-    "name": "SC Alstertal-Langenhorn [Routenplan]",
+    "name": "SC Alstertal-Langenhorn",
     "id": "3733233",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22419&tostreet=Beckermannweg 25"
    },
    "gast": {
     "name": "Klipper THC II",
     "id": "3733083",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1536,17 +1638,19 @@
    "id": null,
    "datum": "2027-02-07",
    "zeit": "14:00",
-   "halle": "Halle: Traglufthalle (Sandplatz)",
+   "halle": "Traglufthalle (Sandplatz)",
    "liga": "W15 KL II",
    "heim": {
     "name": "Klipper THC",
     "id": "3775051",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "SC Sperber",
     "id": "3733185",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1564,14 +1668,16 @@
    "halle": "",
    "liga": "M50 KL III",
    "heim": {
-    "name": "Walddörfer THC [Routenplan]",
+    "name": "Walddörfer THC",
     "id": "3733092",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22359&tostreet=Farmsener Landstraße 19"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733060",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1589,14 +1695,16 @@
    "halle": "",
    "liga": "M40 KL III",
    "heim": {
-    "name": "THC am Forsthof [Routenplan]",
+    "name": "THC am Forsthof",
     "id": "3733414",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22309&tostreet=Borchertring 42"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733338",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1616,12 +1724,14 @@
    "heim": {
     "name": "Klipper THC",
     "id": "3724125",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "Suchsdorfer SV v. 1921",
     "id": "3724024",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1641,12 +1751,14 @@
    "heim": {
     "name": "Klipper THC",
     "id": "3733387",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "Niendorfer TSV",
     "id": "3790038",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1664,14 +1776,16 @@
    "halle": "",
    "liga": "M50 KL VI",
    "heim": {
-    "name": "Harvestehuder THC III [Routenplan]",
+    "name": "Harvestehuder THC III",
     "id": "3733269",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22303 &tostreet=Barmbeker Straße 106 "
    },
    "gast": {
     "name": "Klipper THC II",
     "id": "3785772",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1691,12 +1805,14 @@
    "heim": {
     "name": "Klipper THC II",
     "id": "3733083",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "Eimsbütteler TV II",
     "id": "3733553",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1714,14 +1830,16 @@
    "halle": "",
    "liga": "H60NL",
    "heim": {
-    "name": "TSV DUWO 08 [Routenplan]",
+    "name": "TSV DUWO 08",
     "id": "3723903",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22397&tostreet=Sthamerstr. 30"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733098",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1736,17 +1854,19 @@
    "id": null,
    "datum": "2027-02-14",
    "zeit": "14:00",
-   "halle": "Halle: Traglufthalle (Sandplatz)",
+   "halle": "Traglufthalle (Sandplatz)",
    "liga": "10G KL II",
    "heim": {
     "name": "Klipper THC",
     "id": "3733394",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "SC Alstertal-Langenhorn",
     "id": "3733004",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1764,14 +1884,16 @@
    "halle": "",
    "liga": "H00RLNO",
    "heim": {
-    "name": "Großflottbeker THGC [Routenplan]",
+    "name": "Großflottbeker THGC",
     "id": "3723906",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22605&tostreet=Otto-Ernst-Straße 32"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3724125",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1791,12 +1913,14 @@
    "heim": {
     "name": "Klipper THC",
     "id": "3733628",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "Marienthaler THC",
     "id": "3733473",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1814,14 +1938,16 @@
    "halle": "",
    "liga": "M12 KL III",
    "heim": {
-    "name": "THK Rissen II [Routenplan]",
+    "name": "THK Rissen II",
     "id": "3775591",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22559&tostreet=Marschweg 75"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733462",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1839,14 +1965,16 @@
    "halle": "",
    "liga": "W50 HL",
    "heim": {
-    "name": "SV Halstenbek-Rellingen [Routenplan]",
+    "name": "SV Halstenbek-Rellingen",
     "id": "3733478",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Halstenbek&tocountry=DEU&toplz=25469&tostreet=Thesdorfer Weg 20"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733387",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1864,14 +1992,16 @@
    "halle": "",
    "liga": "M00 KL VI",
    "heim": {
-    "name": "Winterhude-Eppendorfer TV [Routenplan]",
+    "name": "Winterhude-Eppendorfer TV",
     "id": "3733653",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=20251&tostreet=Erikastraße 196"
    },
    "gast": {
     "name": "Klipper THC III",
     "id": "3733071",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1891,12 +2021,14 @@
    "heim": {
     "name": "Klipper THC II",
     "id": "3733524",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "SV Blankenese II",
     "id": "3733147",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1916,12 +2048,14 @@
    "heim": {
     "name": "Klipper THC",
     "id": "3733543",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "TC Vier Jahreszeiten",
     "id": "3733144",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1941,12 +2075,14 @@
    "heim": {
     "name": "Klipper THC II",
     "id": "3785772",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "SC Union 03 III",
     "id": "3733293",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1964,14 +2100,16 @@
    "halle": "",
    "liga": "M55 HL",
    "heim": {
-    "name": "TC Langenhorn [Routenplan]",
+    "name": "TC Langenhorn",
     "id": "3733344",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22415&tostreet=Beim Schäferhof 29"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733152",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -1989,14 +2127,16 @@
    "halle": "",
    "liga": "M00 KL II",
    "heim": {
-    "name": "Rahlstedter HTC [Routenplan]",
+    "name": "Rahlstedter HTC",
     "id": "3733181",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22149&tostreet=Liliencronstraße 47"
    },
    "gast": {
     "name": "Klipper THC II",
     "id": "3733524",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -2016,12 +2156,14 @@
    "heim": {
     "name": "Klipper THC",
     "id": "3733387",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "TSV Sasel",
     "id": "3733640",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -2039,14 +2181,16 @@
    "halle": "",
    "liga": "M50 KL VI",
    "heim": {
-    "name": "TC Racket Inn Hamburg [Routenplan]",
+    "name": "TC Racket Inn Hamburg",
     "id": "3733300",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22457&tostreet=Königskinderweg 200"
    },
    "gast": {
     "name": "Klipper THC II",
     "id": "3785772",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -2066,12 +2210,14 @@
    "heim": {
     "name": "Klipper THC",
     "id": "3733060",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "Walddörfer SV",
     "id": "3733617",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -2089,14 +2235,16 @@
    "halle": "",
    "liga": "M40 KL VI",
    "heim": {
-    "name": "Uhlenhorster HC [Routenplan]",
+    "name": "Uhlenhorster HC",
     "id": "3733537",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22339&tostreet=Wesselblek 8"
    },
    "gast": {
     "name": "Klipper THC II",
     "id": "3733083",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -2116,12 +2264,14 @@
    "heim": {
     "name": "Klipper THC",
     "id": "3733516",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "Eimsbütteler TV",
     "id": "3733234",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -2139,14 +2289,16 @@
    "halle": "",
    "liga": "W50 KL III",
    "heim": {
-    "name": "SC Poppenbüttel [Routenplan]",
+    "name": "SC Poppenbüttel",
     "id": "3733329",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22399&tostreet=Kramer-Kray-Weg 1"
    },
    "gast": {
     "name": "Klipper THC II",
     "id": "3733176",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -2166,12 +2318,14 @@
    "heim": {
     "name": "Klipper THC II",
     "id": "3733524",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "Harvestehuder THC III",
     "id": "3733210",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -2189,14 +2343,16 @@
    "halle": "",
    "liga": "M50 KL VI",
    "heim": {
-    "name": "Walddörfer SV II [Routenplan]",
+    "name": "Walddörfer SV II",
     "id": "3733365",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22393&tostreet=Meiendorfer Mühlenweg 35 "
    },
    "gast": {
     "name": "Klipper THC II",
     "id": "3785772",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -2216,12 +2372,14 @@
    "heim": {
     "name": "Klipper THC II",
     "id": "3733626",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "Hamburger SV",
     "id": "3732971",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -2239,14 +2397,16 @@
    "halle": "",
    "liga": "W40 KL III",
    "heim": {
-    "name": "TC Langenbektal [Routenplan]",
+    "name": "TC Langenbektal",
     "id": "3733247",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=21077&tostreet=Am Frankenberg 60"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733628",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -2261,17 +2421,19 @@
    "id": null,
    "datum": "2027-04-04",
    "zeit": "14:00",
-   "halle": "Halle: Traglufthalle (Sandplatz)",
+   "halle": "Traglufthalle (Sandplatz)",
    "liga": "M12 KL III",
    "heim": {
     "name": "Klipper THC",
     "id": "3733462",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "SC Union 03",
     "id": "3733311",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -2291,12 +2453,14 @@
    "heim": {
     "name": "Klipper THC II",
     "id": "3790045",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "HTC Blumenau",
     "id": "3733291",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -2311,17 +2475,19 @@
    "id": null,
    "datum": "2027-04-10",
    "zeit": "14:00",
-   "halle": "Halle: Klipper THC, Eckerkamp 38, 22391 Hamburg",
+   "halle": "Klipper THC, Eckerkamp 38, 22391 Hamburg",
    "liga": "10G KL II",
    "heim": {
-    "name": "Harvestehuder THC [Routenplan]",
+    "name": "Harvestehuder THC",
     "id": "3772851",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22303 &tostreet=Barmbeker Straße 106 "
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733394",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -2339,14 +2505,16 @@
    "halle": "",
    "liga": "W50 HL",
    "heim": {
-    "name": "Farmsener TV [Routenplan]",
+    "name": "Farmsener TV",
     "id": "3733645",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22159&tostreet=Tegelweg 91"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733387",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -2366,12 +2534,14 @@
    "heim": {
     "name": "Klipper THC",
     "id": "3775051",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "THC Altona-Bahrenfeld",
     "id": "3773432",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -2391,12 +2561,14 @@
    "heim": {
     "name": "Klipper THC",
     "id": "3733152",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "TGBW II",
     "id": "3785556",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -2414,14 +2586,16 @@
    "halle": "",
    "liga": "W00 KL III",
    "heim": {
-    "name": "THC am Forsthof [Routenplan]",
+    "name": "THC am Forsthof",
     "id": "3733149",
-    "eigen": false
+    "eigen": false,
+    "route": "https://route.web.de/?fromcity=Hamburg&fromcountry=DEU&fromplz=22391&fromstreet=Eckerkamp 38&tocity=Hamburg&tocountry=DEU&toplz=22309&tostreet=Borchertring 42"
    },
    "gast": {
     "name": "Klipper THC",
     "id": "3733543",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -2441,12 +2615,14 @@
    "heim": {
     "name": "Klipper THC II",
     "id": "3733524",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "Niendorfer TSV II",
     "id": "3733494",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -2466,12 +2642,14 @@
    "heim": {
     "name": "Klipper THC III",
     "id": "3733071",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "SV St. Georg",
     "id": "3733418",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",
@@ -2486,17 +2664,19 @@
    "id": null,
    "datum": "2027-04-18",
    "zeit": "14:00",
-   "halle": "Halle: Traglufthalle (Sandplatz)",
+   "halle": "Traglufthalle (Sandplatz)",
    "liga": "10G KL II",
    "heim": {
     "name": "Klipper THC",
     "id": "3733394",
-    "eigen": true
+    "eigen": true,
+    "route": null
    },
    "gast": {
     "name": "Eimsbütteler TV",
     "id": "3733400",
-    "eigen": false
+    "eigen": false,
+    "route": null
    },
    "matchpunkte": "",
    "saetze": "",

@@ -261,7 +261,7 @@ function zeigen() {
   const d = zustand.daten;
   if (d?.stand) {
     const t = new Date(d.stand);
-    $("#stand").textContent = `Stand ${t.toLocaleDateString("de-DE", { weekday: "short", day: "numeric", month: "numeric" })}, ${t.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })} Uhr`;
+    $("#stand").textContent = `Stand ${t.toLocaleDateString("de-DE", { day: "numeric", month: "numeric" })}, ${t.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })} Uhr`;
   } else $("#stand").textContent = "Noch keine Daten";
   if (!d && zustand.ansicht !== "mannschaften") {
     $("#inhalt").innerHTML = leer("Noch keine Daten", "Der erste Abruf von nuLiga ist noch nicht gelaufen. Tippe oben auf Aktualisieren.");
@@ -344,7 +344,7 @@ function wechseln(ansicht, verlauf = true) {
 }
 window.addEventListener("popstate", (e) => wechseln(e.state?.ansicht || "wochenende", false));
 $("#neu").addEventListener("click", aktualisieren);
-$("#saison").addEventListener("change", (e) => { zustand.saison = e.target.value; zustand.mehr = {}; laden(); });
+$("#saison").addEventListener("change", async (e) => { zustand.saison = e.target.value; zustand.mehr = {}; await laden(); window.scrollTo(0, 0); });
 $("#zurueck").addEventListener("click", () => wechseln("wochenende"));
 $("#home").addEventListener("click", (e) => { e.preventDefault(); wechseln("wochenende"); });
 $("#inhalt").addEventListener("change", (e) => {

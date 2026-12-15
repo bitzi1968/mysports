@@ -1,10 +1,10 @@
 {
- "stand": "2026-12-15T11:48:47+00:00",
+ "stand": "2026-12-15T13:53:06+00:00",
  "saison": "Sommer 2027",
  "verein": {
   "id": "17839",
   "name": "Uhlenhorster Hockey - Club e.V.",
-  "basis": ""
+  "basis": "Uhlenhorster HC Hamburg"
  },
  "mannschaften": [
   {
@@ -60,9 +60,92 @@
    "id": "3844804",
    "name": "Herren 30",
    "format": null,
-   "ligaKurz": "",
-   "anzahlSpiele": 0
+   "ligaKurz": "BL He 30",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=DTB&region=DE&team=3844804&championship=BL+2027",
+   "anzahlSpiele": 3
   }
  ],
- "spiele": []
+ "spiele": [
+  {
+   "id": null,
+   "datum": "2027-05-15",
+   "zeit": "12:00",
+   "halle": "",
+   "liga": "BL He 30",
+   "heim": {
+    "name": "Gütersloher TC Rot-Weiß 1",
+    "id": "3844777",
+    "adresse": "Fröbelstr. 79, 33330 Gütersloh",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC Hamburg",
+    "id": "3844804",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3844804"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-05-15",
+   "zeit": "12:00",
+   "halle": "",
+   "liga": "BL He 30",
+   "heim": {
+    "name": "TC 80 Vibra-Stop Gummersbach 1",
+    "id": "3844791",
+    "adresse": "Hardtstr. 15b, 51643 Gummersbach",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC Hamburg",
+    "id": "3844804",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3844804"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-05-15",
+   "zeit": "12:00",
+   "halle": "",
+   "liga": "BL He 30",
+   "heim": {
+    "name": "Uhlenhorster HC Hamburg",
+    "id": "3844804",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "KölnerTHC Stadion RW 1",
+    "id": "3787731",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3844804"
+   ]
+  }
+ ]
 }

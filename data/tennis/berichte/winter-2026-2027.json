@@ -2903,5 +2903,304 @@
     "mp": "0:1"
    }
   ]
+ },
+ "12939164": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Förschner, Gottfried",
+      "id": null,
+      "lk": "7,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Teepe, Jörg (1, LK8,2)",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "5:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Horst, Patrick",
+      "id": null,
+      "lk": "4,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Kopplow, Christian",
+      "id": null,
+      "lk": "12,5"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Michael, Thorsten",
+      "id": null,
+      "lk": "7,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Ellerbrock, Martin",
+      "id": null,
+      "lk": "15,0"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Hilpert, Jörg",
+      "id": null,
+      "lk": "13,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Ullrich, Hartmut",
+      "id": null,
+      "lk": "14,0"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:0"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Förschner, Gottfried",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Horst, Patrick",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Teepe, Jörg (1)",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Kopplow, Christian",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Michael, Thorsten",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Hilpert, Jörg",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Ellerbrock, Martin (3)",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Ullrich, Hartmut",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12939218": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Teepe, Jörg",
+      "id": null,
+      "lk": "8,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Meixner, Jörg",
+      "id": null,
+      "lk": "11,9"
+     }
+    ],
+    "saetze": [
+     "7:5",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Ellerbrock, Martin",
+      "id": null,
+      "lk": "15,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Vogt, Henning",
+      "id": null,
+      "lk": "11,3"
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "7:5",
+     "10:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Ullrich, Hartmut",
+      "id": null,
+      "lk": "14,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Hildebrandt, Holger",
+      "id": null,
+      "lk": "13,3"
+     }
+    ],
+    "saetze": [
+     "3:6",
+     "0:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Sengpiel, Frank",
+      "id": null,
+      "lk": "19,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Dill, Dieter",
+      "id": null,
+      "lk": "14,7"
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "7:5",
+     "11:13"
+    ],
+    "mp": "0:1"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Teepe, Jörg",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Ellerbrock, Martin",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Meixner, Jörg",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Volkmer, Marius",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "6:4"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Ullrich, Hartmut",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Essert, Thomas",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Vogt, Henning",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Dill, Dieter",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "0:6"
+    ],
+    "mp": "0:1"
+   }
+  ]
  }
 }

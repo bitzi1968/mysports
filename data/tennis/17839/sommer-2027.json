@@ -1,0 +1,68 @@
+{
+ "stand": "2026-12-15T11:45:16+00:00",
+ "saison": "Sommer 2027",
+ "verein": {
+  "id": "17839",
+  "name": "Uhlenhorster Hockey - Club e.V.",
+  "basis": ""
+ },
+ "mannschaften": [
+  {
+   "id": "3789086",
+   "name": "Damen 50",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3789054",
+   "name": "Herren",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3788899",
+   "name": "Herren 40",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3788844",
+   "name": "Herren 50",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3788875",
+   "name": "Herren 60",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3846635",
+   "name": "Herren 65",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3788947",
+   "name": "Herren 70",
+   "format": "4er",
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3844804",
+   "name": "Herren 30",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  }
+ ],
+ "spiele": []
+}

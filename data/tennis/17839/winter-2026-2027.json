@@ -1,0 +1,4576 @@
+{
+ "stand": "2026-12-15T11:45:13+00:00",
+ "saison": "Winter 2026/2027",
+ "verein": {
+  "id": "17839",
+  "name": "Uhlenhorster Hockey - Club e.V.",
+  "basis": "Uhlenhorster HC"
+ },
+ "mannschaften": [
+  {
+   "id": "3772471",
+   "name": "Damen",
+   "format": "4er",
+   "ligaKurz": "W00 KL VI",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3772471&championship=HAM+Winter+26%2F27",
+   "gruppe": "Damen Klasse VI Gr. 013",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "3",
+   "punkte": "0:0",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=13",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3772552",
+   "name": "Damen II",
+   "format": "4er",
+   "ligaKurz": "W00 KL VI",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3772552&championship=HAM+Winter+26%2F27",
+   "gruppe": "Damen Klasse VI Gr. 012",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "4",
+   "punkte": "0:0",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=12",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3733675",
+   "name": "Damen 40",
+   "format": "4er",
+   "ligaKurz": "W40 KL II",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733675&championship=HAM+Winter+26%2F27",
+   "gruppe": "Damen 40 Klasse II Gr. 021",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "3",
+   "punkte": "1:1",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=21",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3733028",
+   "name": "Damen 40 II",
+   "format": "4er",
+   "ligaKurz": "W40 KL III",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733028&championship=HAM+Winter+26%2F27",
+   "gruppe": "Damen 40 Klasse III Gr. 024",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "6",
+   "punkte": "0:4",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=24",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3733053",
+   "name": "Damen 40 III",
+   "format": "4er",
+   "ligaKurz": "W40 KL VI",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733053&championship=HAM+Winter+26%2F27",
+   "gruppe": "Damen 40 Klasse VI Gr. 029",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "6",
+   "punkte": "0:0",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=29",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3723962",
+   "name": "Damen 50",
+   "format": "4er",
+   "ligaKurz": "D50RLNO",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?targetFed=TNO&team=3723962&championship=RLNO+Winter+2026%2F27",
+   "gruppe": "Damen 50 Regionalliga Nord-Ost",
+   "bereich": "Regional- und Nordliga Winter 2026/2027",
+   "rang": "4",
+   "punkte": "4:2",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?targetFed=TNO&championship=RLNO+Winter+2026%2F27&group=18",
+   "anzahlSpiele": 6
+  },
+  {
+   "id": "3733158",
+   "name": "Damen 50 II",
+   "format": "4er",
+   "ligaKurz": "W50 KL II",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733158&championship=HAM+Winter+26%2F27",
+   "gruppe": "Damen 50 Klasse II Gr. 036",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "2",
+   "punkte": "4:0",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=36",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3733324",
+   "name": "Damen 50 III",
+   "format": "4er",
+   "ligaKurz": "W50 KL III",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733324&championship=HAM+Winter+26%2F27",
+   "gruppe": "Damen 50 Klasse III Gr. 038",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "5",
+   "punkte": "0:2",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=38",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3723938",
+   "name": "Herren",
+   "format": "4er",
+   "ligaKurz": "H00NL",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?targetFed=TNO&team=3723938&championship=RLNO+Winter+2026%2F27",
+   "gruppe": "Herren Nordliga 2",
+   "bereich": "Regional- und Nordliga Winter 2026/2027",
+   "rang": "4",
+   "punkte": "0:0",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?targetFed=TNO&championship=RLNO+Winter+2026%2F27&group=6",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3733232",
+   "name": "Herren II",
+   "format": "4er",
+   "ligaKurz": "M00 HL",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733232&championship=HAM+Winter+26%2F27",
+   "gruppe": "Herren Hamburg Liga Gr. 047",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "6",
+   "punkte": "0:0",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=47",
+   "anzahlSpiele": 6
+  },
+  {
+   "id": "3733500",
+   "name": "Herren III",
+   "format": "4er",
+   "ligaKurz": "M00 HL",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733500&championship=HAM+Winter+26%2F27",
+   "gruppe": "Herren Hamburg Liga Gr. 047",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "4",
+   "punkte": "0:0",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=47",
+   "anzahlSpiele": 6
+  },
+  {
+   "id": "3733035",
+   "name": "Herren IV",
+   "format": "4er",
+   "ligaKurz": "M00 KL IV",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733035&championship=HAM+Winter+26%2F27",
+   "gruppe": "Herren Klasse IV Gr. 053",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "2",
+   "punkte": "0:0",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=53",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3733618",
+   "name": "Herren V",
+   "format": "4er",
+   "ligaKurz": "M00 KL VI",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733618&championship=HAM+Winter+26%2F27",
+   "gruppe": "Herren Klasse VI Gr. 057",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "5",
+   "punkte": "0:0",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=57",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3733348",
+   "name": "Herren VI",
+   "format": "4er",
+   "ligaKurz": "M00 KL VI",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733348&championship=HAM+Winter+26%2F27",
+   "gruppe": "Herren Klasse VI Gr. 058",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "2",
+   "punkte": "0:0",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=58",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3724127",
+   "name": "Herren 30",
+   "format": "4er",
+   "ligaKurz": "H30RLNO",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?targetFed=TNO&team=3724127&championship=RLNO+Winter+2026%2F27",
+   "gruppe": "Herren 30 Regionalliga Nord-Ost",
+   "bereich": "Regional- und Nordliga Winter 2026/2027",
+   "rang": "5",
+   "punkte": "3:3",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?targetFed=TNO&championship=RLNO+Winter+2026%2F27&group=10",
+   "anzahlSpiele": 6
+  },
+  {
+   "id": "3733538",
+   "name": "Herren 30 II",
+   "format": "4er",
+   "ligaKurz": "M30 KL II",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733538&championship=HAM+Winter+26%2F27",
+   "gruppe": "Herren 30 Klasse II Gr. 066",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "5",
+   "punkte": "0:2",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=66",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3733548",
+   "name": "Herren 30 III",
+   "format": "4er",
+   "ligaKurz": "M30 KL III",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733548&championship=HAM+Winter+26%2F27",
+   "gruppe": "Herren 30 Klasse III Gr. 069",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "2",
+   "punkte": "2:2",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=69",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3733537",
+   "name": "Herren 40",
+   "format": "4er",
+   "ligaKurz": "M40 KL VI",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733537&championship=HAM+Winter+26%2F27",
+   "gruppe": "Herren 40 Klasse VI Gr. 085",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "4",
+   "punkte": "1:5",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=85",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3723937",
+   "name": "Herren 50",
+   "format": "4er",
+   "ligaKurz": "H50RLNO",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?targetFed=TNO&team=3723937&championship=RLNO+Winter+2026%2F27",
+   "gruppe": "Herren 50 Regionalliga Nord-Ost",
+   "bereich": "Regional- und Nordliga Winter 2026/2027",
+   "rang": "5",
+   "punkte": "0:6",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?targetFed=TNO&championship=RLNO+Winter+2026%2F27&group=21",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3733107",
+   "name": "Herren 50 II",
+   "format": "4er",
+   "ligaKurz": "M50 KL III",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733107&championship=HAM+Winter+26%2F27",
+   "gruppe": "Herren 50 Klasse III Gr. 096",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "1",
+   "punkte": "6:0",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=96",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3733221",
+   "name": "Herren 50 III",
+   "format": "4er",
+   "ligaKurz": "M50 KL VI",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733221&championship=HAM+Winter+26%2F27",
+   "gruppe": "Herren 50 Klasse VI Gr. 103",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "4",
+   "punkte": "1:3",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=103",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3776131",
+   "name": "Herren 55",
+   "format": "4er",
+   "ligaKurz": "M55 KL III",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3776131&championship=HAM+Winter+26%2F27",
+   "gruppe": "Herren 55 Klasse III Gr. 109",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "3",
+   "punkte": "1:3",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=109",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3723952",
+   "name": "Herren 60",
+   "format": "4er",
+   "ligaKurz": "H60NL",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?targetFed=TNO&team=3723952&championship=RLNO+Winter+2026%2F27",
+   "gruppe": "Herren 60 Nordliga 1",
+   "bereich": "Regional- und Nordliga Winter 2026/2027",
+   "rang": "6",
+   "punkte": "1:3",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?targetFed=TNO&championship=RLNO+Winter+2026%2F27&group=30",
+   "anzahlSpiele": 6
+  },
+  {
+   "id": "3772511",
+   "name": "Herren 65",
+   "format": "4er",
+   "ligaKurz": "M65 HL",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3772511&championship=HAM+Winter+26%2F27",
+   "gruppe": "Herren 65 Hamburg Liga Gr. 115",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "1",
+   "punkte": "2:0",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=115",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3724028",
+   "name": "Herren 70",
+   "format": "4er",
+   "ligaKurz": "H70RLNO",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?targetFed=TNO&team=3724028&championship=RLNO+Winter+2026%2F27",
+   "gruppe": "Herren 70 Regionalliga Nord-Ost",
+   "bereich": "Regional- und Nordliga Winter 2026/2027",
+   "rang": "1",
+   "punkte": "4:2",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?targetFed=TNO&championship=RLNO+Winter+2026%2F27&group=35",
+   "anzahlSpiele": 6
+  },
+  {
+   "id": "3733558",
+   "name": "Junioren U12",
+   "format": "4er",
+   "ligaKurz": "M12 KL II",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733558&championship=HAM+Winter+26%2F27",
+   "gruppe": "Junioren U12 Klasse II Gr. 124",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "2",
+   "punkte": "2:0",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=124",
+   "anzahlSpiele": 6
+  },
+  {
+   "id": "3768320",
+   "name": "Junioren U12 II",
+   "format": "4er",
+   "ligaKurz": "M12 KL III",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3768320&championship=HAM+Winter+26%2F27",
+   "gruppe": "Junioren U12 Klasse III Gr. 126",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "3",
+   "punkte": "2:2",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=126",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3772472",
+   "name": "Junioren U12 III",
+   "format": "4er",
+   "ligaKurz": "M12 KL III",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3772472&championship=HAM+Winter+26%2F27",
+   "gruppe": "Junioren U12 Klasse III Gr. 125",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "6",
+   "punkte": "0:4",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=125",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3733284",
+   "name": "Junioren U15",
+   "format": "4er",
+   "ligaKurz": "M15 KL I",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733284&championship=HAM+Winter+26%2F27",
+   "gruppe": "Junioren U15 Klasse I Gr. 127",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "4",
+   "punkte": "0:0",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=127",
+   "anzahlSpiele": 6
+  },
+  {
+   "id": "3733066",
+   "name": "Junioren U15 II",
+   "format": "4er",
+   "ligaKurz": "M15 KL I",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733066&championship=HAM+Winter+26%2F27",
+   "gruppe": "Junioren U15 Klasse I Gr. 127",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "7",
+   "punkte": "0:2",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=127",
+   "anzahlSpiele": 6
+  },
+  {
+   "id": "3733631",
+   "name": "Junioren U15 III",
+   "format": "4er",
+   "ligaKurz": "M15 KL III",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?team=3733631&championship=HAM+Winter+26%2F27",
+   "gruppe": "Junioren U15 Klasse III Gr. 130",
+   "bereich": "HAM Winter 2026/2027",
+   "rang": "6",
+   "punkte": "0:4",
+   "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=130",
+   "anzahlSpiele": 5
+  }
+ ],
+ "spiele": [
+  {
+   "id": null,
+   "datum": "2026-11-07",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "H30RLNO",
+   "heim": {
+    "name": "Lehrter TC e.V.",
+    "id": "3724072",
+    "adresse": "vor dem Osterholze 11, 31275 Lehrte",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3724127",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "zurückgezogen",
+   "bericht": null,
+   "mannschaften": [
+    "3724127"
+   ]
+  },
+  {
+   "id": "12938817",
+   "datum": "2026-11-07",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "D50RLNO",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3723962",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TuS Aumühle-Wohltorf",
+    "id": "3723942",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "4:2",
+   "saetze": "9:6",
+   "spiele": "58:54",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12938817&federation=TNO&championship=RLNO+Winter+2026%2F27",
+   "mannschaften": [
+    "3723962"
+   ]
+  },
+  {
+   "id": "13056386",
+   "datum": "2026-11-07",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M55 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3776131",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Marienthaler THC",
+    "id": "3733375",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "3:3",
+   "saetze": "7:6",
+   "spiele": "53:52",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056386&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3776131"
+   ]
+  },
+  {
+   "id": "13056620",
+   "datum": "2026-11-07",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M15 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733631",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SC Union 03",
+    "id": "3733565",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "1:5",
+   "saetze": "3:11",
+   "spiele": "48:76",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056620&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733631"
+   ]
+  },
+  {
+   "id": "13056373",
+   "datum": "2026-11-08",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M50 KL III",
+   "heim": {
+    "name": "Walddörfer SV",
+    "id": "3733617",
+    "adresse": "Meiendorfer Mühlenweg 35 , 22393 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733107",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "1:5",
+   "saetze": "5:11",
+   "spiele": "49:67",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056373&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733107"
+   ]
+  },
+  {
+   "id": "13056462",
+   "datum": "2026-11-08",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M50 KL VI",
+   "heim": {
+    "name": "TG Heimfeld II",
+    "id": "3768014",
+    "adresse": "Am Waldschlößchen 1, 21075 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733221",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "4:2",
+   "saetze": "9:6",
+   "spiele": "65:49",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056462&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733221"
+   ]
+  },
+  {
+   "id": "12939172",
+   "datum": "2026-11-08",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "H70RLNO",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3724028",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Hildesheimer TV",
+    "id": "3724099",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "5:1",
+   "saetze": "10:2",
+   "spiele": "61:35",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12939172&federation=TNO&championship=RLNO+Winter+2026%2F27",
+   "mannschaften": [
+    "3724028"
+   ]
+  },
+  {
+   "id": "12939142",
+   "datum": "2026-11-14",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "H70RLNO",
+   "heim": {
+    "name": "Schenefelder TC",
+    "id": "3723957",
+    "adresse": "Holtkamp 102, 22869 Schenefeld",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3724028",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "4:2",
+   "saetze": "8:6",
+   "spiele": "48:56",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12939142&federation=TNO&championship=RLNO+Winter+2026%2F27",
+   "mannschaften": [
+    "3724028"
+   ]
+  },
+  {
+   "id": "12938977",
+   "datum": "2026-11-14",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "H50RLNO",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3723937",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Osnabrücker TC",
+    "id": "3724076",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "1:5",
+   "saetze": "2:10",
+   "spiele": "43:72",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12938977&federation=TNO&championship=RLNO+Winter+2026%2F27",
+   "mannschaften": [
+    "3723937"
+   ]
+  },
+  {
+   "id": "13055515",
+   "datum": "2026-11-14",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W50 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733158",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Vier Jahreszeiten",
+    "id": "3733141",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "5:1",
+   "saetze": "11:3",
+   "spiele": "68:30",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13055515&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733158"
+   ]
+  },
+  {
+   "id": "12938901",
+   "datum": "2026-11-14",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "H30RLNO",
+   "heim": {
+    "name": "TTK Sachsenwald",
+    "id": "3724082",
+    "adresse": "Am Tonteich 33, 21521 Wohltorf",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3724127",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:0",
+   "spiele": "72:14",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12938901&federation=TNO&championship=RLNO+Winter+2026%2F27",
+   "mannschaften": [
+    "3724127"
+   ]
+  },
+  {
+   "id": "13056547",
+   "datum": "2026-11-14",
+   "zeit": "15:00",
+   "halle": "",
+   "liga": "M55 KL III",
+   "heim": {
+    "name": "TC Vier Jahreszeiten",
+    "id": "3733271",
+    "adresse": "Windmühlenweg 55, 22607 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3776131",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "4:2",
+   "saetze": "8:5",
+   "spiele": "62:44",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056547&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3776131"
+   ]
+  },
+  {
+   "id": "13056741",
+   "datum": "2026-11-15",
+   "zeit": "12:00",
+   "halle": "",
+   "liga": "M12 KL III",
+   "heim": {
+    "name": "THK Rissen II",
+    "id": "3775591",
+    "adresse": "Marschweg 75, 22559 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3768320",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "2:4",
+   "saetze": "5:9",
+   "spiele": "39:57",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056741&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3768320"
+   ]
+  },
+  {
+   "id": "13055278",
+   "datum": "2026-11-15",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "W40 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733028",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SV GW Eimsbüttel",
+    "id": "3733172",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "1:5",
+   "saetze": "2:10",
+   "spiele": "38:71",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13055278&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733028"
+   ]
+  },
+  {
+   "id": "13055428",
+   "datum": "2026-11-15",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "W50 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733324",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Klipper THC II",
+    "id": "3733176",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "2:4",
+   "saetze": "4:8",
+   "spiele": "43:59",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13055428&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733324"
+   ]
+  },
+  {
+   "id": "12938751",
+   "datum": "2026-11-15",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "D50RLNO",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3723962",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Langenbektal",
+    "id": "3724130",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "5:1",
+   "saetze": "11:2",
+   "spiele": "69:26",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12938751&federation=TNO&championship=RLNO+Winter+2026%2F27",
+   "mannschaften": [
+    "3723962"
+   ]
+  },
+  {
+   "id": "12938968",
+   "datum": "2026-11-21",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "H50RLNO",
+   "heim": {
+    "name": "TSV DUWO 08",
+    "id": "3724021",
+    "adresse": "Sthamerstr. 30, 22397 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3723937",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "5:1",
+   "saetze": "10:3",
+   "spiele": "59:35",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12938968&federation=TNO&championship=RLNO+Winter+2026%2F27",
+   "mannschaften": [
+    "3723937"
+   ]
+  },
+  {
+   "id": "13056531",
+   "datum": "2026-11-21",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M65 HL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3772511",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SC Condor",
+    "id": "3733625",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "5:1",
+   "saetze": "10:2",
+   "spiele": "64:33",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056531&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3772511"
+   ]
+  },
+  {
+   "id": "13056782",
+   "datum": "2026-11-21",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M12 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3733558",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Großflottbeker THGC II",
+    "id": "3733178",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:0",
+   "spiele": "72:13",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056782&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733558"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2026-11-21",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "H70RLNO",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3724028",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TSC Göttingen",
+    "id": "3724032",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "zurückgezogen",
+   "bericht": null,
+   "mannschaften": [
+    "3724028"
+   ]
+  },
+  {
+   "id": "13056616",
+   "datum": "2026-11-22",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M12 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3772472",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Walddörfer THC",
+    "id": "3785771",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "2:4",
+   "saetze": "6:9",
+   "spiele": "50:63",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056616&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3772472"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2026-11-22",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W40 KL VI",
+   "heim": {
+    "name": "SC Alstertal-Langenhorn",
+    "id": "3733436",
+    "adresse": "Beckermannweg 25, 22419 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733053",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "zurückgezogen",
+   "bericht": null,
+   "mannschaften": [
+    "3733053"
+   ]
+  },
+  {
+   "id": "13055337",
+   "datum": "2026-11-28",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W40 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3733675",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SV Blankenese II",
+    "id": "3733668",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "3:3",
+   "saetze": "6:8",
+   "spiele": "57:67",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13055337&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733675"
+   ]
+  },
+  {
+   "id": "12938927",
+   "datum": "2026-11-28",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "H30RLNO",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3724127",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SC Victoria Hamburg",
+    "id": "3724092",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "5:1",
+   "saetze": "10:4",
+   "spiele": "64:43",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12938927&federation=TNO&championship=RLNO+Winter+2026%2F27",
+   "mannschaften": [
+    "3724127"
+   ]
+  },
+  {
+   "id": "13056112",
+   "datum": "2026-11-29",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M40 KL VI",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3733537",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SC Alstertal-Langenhorn",
+    "id": "3733233",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "3:3",
+   "saetze": "6:6",
+   "spiele": "49:56",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056112&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733537"
+   ]
+  },
+  {
+   "id": "13056641",
+   "datum": "2026-11-29",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M15 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733631",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TSV DUWO 08 II",
+    "id": "3773771",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "1:5",
+   "saetze": "3:10",
+   "spiele": "46:77",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056641&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733631"
+   ]
+  },
+  {
+   "id": "13056780",
+   "datum": "2026-12-05",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M12 KL III",
+   "heim": {
+    "name": "THC Altona-Bahrenfeld",
+    "id": "3773431",
+    "adresse": "Blomkamp 156, 22607 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3772472",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "4:2",
+   "saetze": "9:4",
+   "spiele": "63:21",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056780&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3772472"
+   ]
+  },
+  {
+   "id": "12939164",
+   "datum": "2026-12-05",
+   "zeit": "11:00",
+   "halle": "",
+   "liga": "H60NL",
+   "heim": {
+    "name": "Hamburger SV",
+    "id": "3782518",
+    "adresse": "Ulzburger Straße 94, 22850 Norderstedt",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3723952",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:0",
+   "spiele": "72:6",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12939164&federation=TNO&championship=RLNO+Winter+2026%2F27",
+   "mannschaften": [
+    "3723952"
+   ]
+  },
+  {
+   "id": "12939081",
+   "datum": "2026-12-05",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "H50RLNO",
+   "heim": {
+    "name": "TC Alsterquelle",
+    "id": "3724122",
+    "adresse": "Wilstedter Str. 101, 24558 Henstedt-Ulzburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3723937",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "5:1",
+   "saetze": "10:2",
+   "spiele": "67:36",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12939081&federation=TNO&championship=RLNO+Winter+2026%2F27",
+   "mannschaften": [
+    "3723937"
+   ]
+  },
+  {
+   "id": "13055815",
+   "datum": "2026-12-05",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M30 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733538",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Niendorfer TSV",
+    "id": "3733680",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "1:5",
+   "saetze": "3:10",
+   "spiele": "42:62",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13055815&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733538"
+   ]
+  },
+  {
+   "id": "12938856",
+   "datum": "2026-12-05",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "H30RLNO",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3724127",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TG Hannover",
+    "id": "3723971",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "3:3",
+   "saetze": "7:6",
+   "spiele": "56:43",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12938856&federation=TNO&championship=RLNO+Winter+2026%2F27",
+   "mannschaften": [
+    "3724127"
+   ]
+  },
+  {
+   "id": "13055899",
+   "datum": "2026-12-05",
+   "zeit": "14:30",
+   "halle": "",
+   "liga": "M30 KL III",
+   "heim": {
+    "name": "TC Rolandsmühle",
+    "id": "3790043",
+    "adresse": "Bernadottestraße 55, 22763 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733548",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "5:1",
+   "saetze": "11:3",
+   "spiele": "69:42",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13055899&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733548"
+   ]
+  },
+  {
+   "id": "13056694",
+   "datum": "2026-12-05",
+   "zeit": "15:00",
+   "halle": "",
+   "liga": "M15 KL I",
+   "heim": {
+    "name": "TC Vier Jahreszeiten",
+    "id": "3733088",
+    "adresse": "Windmühlenweg 55, 22607 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733066",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:0",
+   "spiele": "73:11",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056694&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733066"
+   ]
+  },
+  {
+   "id": "12938894",
+   "datum": "2026-12-05",
+   "zeit": "15:00",
+   "halle": "",
+   "liga": "D50RLNO",
+   "heim": {
+    "name": "DTV Hannover",
+    "id": "3723915",
+    "adresse": "Theodor-Heuss-Platz 6, 30175 Hannover",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3723962",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "5:1",
+   "saetze": "11:3",
+   "spiele": "71:35",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12938894&federation=TNO&championship=RLNO+Winter+2026%2F27",
+   "mannschaften": [
+    "3723962"
+   ]
+  },
+  {
+   "id": "13056103",
+   "datum": "2026-12-05",
+   "zeit": "18:00",
+   "halle": "",
+   "liga": "M40 KL VI",
+   "heim": {
+    "name": "Eimsbütteler TV II",
+    "id": "3733553",
+    "adresse": "Lokstedter Steindamm 77, 22529 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3733537",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:1",
+   "spiele": "69:24",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056103&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733537"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2026-12-06",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "W40 KL VI",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733053",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SV Este 06/70",
+    "id": "3733589",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "zurückgezogen",
+   "bericht": null,
+   "mannschaften": [
+    "3733053"
+   ]
+  },
+  {
+   "id": "13055567",
+   "datum": "2026-12-06",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "W50 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733158",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Othmarscher TC",
+    "id": "3733623",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "5:1",
+   "saetze": "10:2",
+   "spiele": "67:33",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13055567&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733158"
+   ]
+  },
+  {
+   "id": "13056335",
+   "datum": "2026-12-06",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M50 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733107",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3733060",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "4:2",
+   "saetze": "9:5",
+   "spiele": "66:47",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056335&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733107"
+   ]
+  },
+  {
+   "id": "13055281",
+   "datum": "2026-12-12",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W40 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733028",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "THC Altona-Bahrenfeld",
+    "id": "3733021",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "0:6",
+   "saetze": "2:12",
+   "spiele": "32:71",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13055281&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733028"
+   ]
+  },
+  {
+   "id": "13056290",
+   "datum": "2026-12-12",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M50 KL VI",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733221",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TSG Bergedorf II",
+    "id": "3733212",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "3:3",
+   "saetze": "6:8",
+   "spiele": "38:56",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056290&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733221"
+   ]
+  },
+  {
+   "id": "12939107",
+   "datum": "2026-12-12",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "H70RLNO",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3724028",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Barsbüttel",
+    "id": "3782516",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:1",
+   "spiele": "72:30",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12939107&federation=TNO&championship=RLNO+Winter+2026%2F27",
+   "mannschaften": [
+    "3724028"
+   ]
+  },
+  {
+   "id": "13056545",
+   "datum": "2026-12-12",
+   "zeit": "16:00",
+   "halle": "",
+   "liga": "M50 KL III",
+   "heim": {
+    "name": "THC von Horn und Hamm",
+    "id": "3733016",
+    "adresse": "Saarlandstr. 69, 22303 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733107",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "1:5",
+   "saetze": "4:11",
+   "spiele": "44:64",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056545&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733107"
+   ]
+  },
+  {
+   "id": "13056070",
+   "datum": "2026-12-13",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M40 KL VI",
+   "heim": {
+    "name": "TSG Bergedorf",
+    "id": "3733310",
+    "adresse": "Am Petersilienberg 19, 21465 Wentorf",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3733537",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "5:1",
+   "saetze": "10:2",
+   "spiele": "66:37",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056070&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733537"
+   ]
+  },
+  {
+   "id": "13055873",
+   "datum": "2026-12-13",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M30 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733548",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TG Elbe Bille",
+    "id": "3733100",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:1",
+   "spiele": "71:36",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13055873&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3733548"
+   ]
+  },
+  {
+   "id": "12939218",
+   "datum": "2026-12-13",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "H60NL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3723952",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TG Uesen",
+    "id": "3744150",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "3:3",
+   "saetze": "7:7",
+   "spiele": "49:62",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12939218&federation=TNO&championship=RLNO+Winter+2026%2F27",
+   "mannschaften": [
+    "3723952"
+   ]
+  },
+  {
+   "id": "13056640",
+   "datum": "2026-12-13",
+   "zeit": "14:00",
+   "halle": "Traglufthalle (Sandplatz)",
+   "liga": "M12 KL III",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3733462",
+    "adresse": "Eckerkamp 38, 22391 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3768320",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "4:2",
+   "saetze": "9:4",
+   "spiele": "64:44",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056640&federation=HAM&championship=HAM+Winter+26%2F27",
+   "mannschaften": [
+    "3768320"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2026-12-19",
+   "zeit": "16:00",
+   "halle": "",
+   "liga": "M12 KL II",
+   "heim": {
+    "name": "THC von Horn und Hamm",
+    "id": "3733422",
+    "adresse": "Saarlandstr. 69, 22303 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3733558",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733558"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-09",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M15 KL III",
+   "heim": {
+    "name": "TC Wedel",
+    "id": "3733256",
+    "adresse": "Klintkamp 6, 22880 Wedel",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733631",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733631"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-09",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M30 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733538",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Marienthaler THC II",
+    "id": "3733681",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733538"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-09",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M55 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3776131",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Niendorfer TSV II",
+    "id": "3733317",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3776131"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-09",
+   "zeit": "15:00",
+   "halle": "",
+   "liga": "M15 KL I",
+   "heim": {
+    "name": "TC Vier Jahreszeiten",
+    "id": "3733088",
+    "adresse": "Windmühlenweg 55, 22607 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3733284",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733284"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-10",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "W50 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733324",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SC Poppenbüttel",
+    "id": "3733329",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733324"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-16",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W00 KL VI",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3772552",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Hamburger SV III",
+    "id": "3733388",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "zurückgezogen",
+   "bericht": null,
+   "mannschaften": [
+    "3772552"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-16",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "H60NL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3723952",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Meldorf",
+    "id": "3724039",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3723952"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-16",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M00 HL",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733500",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TSV DUWO 08",
+    "id": "3733530",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733500"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-16",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W40 KL VI",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733053",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Harburger SC",
+    "id": "3733255",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "zurückgezogen",
+   "bericht": null,
+   "mannschaften": [
+    "3733053"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-16",
+   "zeit": "15:00",
+   "halle": "",
+   "liga": "M12 KL II",
+   "heim": {
+    "name": "TC Vier Jahreszeiten",
+    "id": "3733195",
+    "adresse": "Windmühlenweg 55, 22607 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3733558",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733558"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-16",
+   "zeit": "18:00",
+   "halle": "",
+   "liga": "M00 KL VI",
+   "heim": {
+    "name": "SC Victoria Hamburg III",
+    "id": "3733213",
+    "adresse": "Lokstedter Steindamm 72, 22529 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC V",
+    "id": "3733618",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733618"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-17",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M00 HL",
+   "heim": {
+    "name": "Harvestehuder THC II",
+    "id": "3733587",
+    "adresse": "Barmbeker Straße 106 , 22303  Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733232",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733232"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-17",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M00 KL VI",
+   "heim": {
+    "name": "Uhlenhorster HC VI",
+    "id": "3733348",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Winterhude-Eppendorfer TV",
+    "id": "3733653",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733348"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-17",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "H00NL",
+   "heim": {
+    "name": "SV Blankenese",
+    "id": "3724027",
+    "adresse": "Eichengrund 25, 22589 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3723938",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3723938"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-17",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W50 KL III",
+   "heim": {
+    "name": "SV St. Georg",
+    "id": "3733621",
+    "adresse": "Hammer Steindamm 130 und Saarlandstr. 69, 20535 und 22303 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733324",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733324"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-23",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M12 KL III",
+   "heim": {
+    "name": "SC Union 03 II",
+    "id": "3768503",
+    "adresse": "Waidmannstraße 17, 22769 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3772472",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3772472"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-23",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "H60NL",
+   "heim": {
+    "name": "Harvestehuder THC",
+    "id": "3724095",
+    "adresse": "Barmbeker Straße 106 , 22303  Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3723952",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3723952"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-23",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "H00NL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3723938",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Oldenburger TeV II",
+    "id": "3724107",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3723938"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-23",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M00 KL VI",
+   "heim": {
+    "name": "Uhlenhorster HC VI",
+    "id": "3733348",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Klipper THC III",
+    "id": "3733071",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733348"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-23",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M15 KL I",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3733284",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Großflottbeker THGC",
+    "id": "3733475",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733284"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-23",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M65 HL",
+   "heim": {
+    "name": "Buxtehuder TC RW",
+    "id": "3733352",
+    "adresse": "An der Rennbahn 2, 21614 Buxtehude",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3772511",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3772511"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-23",
+   "zeit": "15:00",
+   "halle": "",
+   "liga": "W50 KL II",
+   "heim": {
+    "name": "TV Ostende",
+    "id": "3733445",
+    "adresse": "Hulbepark 21, 21029 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733158",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733158"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-23",
+   "zeit": "15:00",
+   "halle": "",
+   "liga": "D50RLNO",
+   "heim": {
+    "name": "SC Condor",
+    "id": "3724038",
+    "adresse": "Berner Heerweg 199, 22159 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3723962",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3723962"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-24",
+   "zeit": "12:00",
+   "halle": "",
+   "liga": "M15 KL III",
+   "heim": {
+    "name": "THC von Horn und Hamm",
+    "id": "3733022",
+    "adresse": "Saarlandstr. 69, 22303 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733631",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733631"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-24",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M00 KL VI",
+   "heim": {
+    "name": "Uhlenhorster HC V",
+    "id": "3733618",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SV Grün-Weiß Harburg",
+    "id": "3733582",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733618"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-24",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M50 KL VI",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733221",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Hamburger Polo Club",
+    "id": "3733190",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733221"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-24",
+   "zeit": "13:00",
+   "halle": "TC Lilienthal",
+   "liga": "H70RLNO",
+   "heim": {
+    "name": "TC Falkenberg",
+    "id": "3723929",
+    "adresse": "Mühlendeich 44, 28865 Lilienthal",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3724028",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3724028"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-30",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M12 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3768320",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Harvestehuder THC II",
+    "id": "3776032",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3768320"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-30",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "H50RLNO",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3723937",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SC Victoria Hamburg",
+    "id": "3723964",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3723937"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-30",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M30 KL II",
+   "heim": {
+    "name": "SC Victoria Hamburg III",
+    "id": "3733292",
+    "adresse": "Lokstedter Steindamm 72, 22529 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733538",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733538"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-30",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "D50RLNO",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3723962",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Großensee-Trittau",
+    "id": "3723927",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3723962"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-30",
+   "zeit": "15:00",
+   "halle": "",
+   "liga": "W40 KL VI",
+   "heim": {
+    "name": "SC Poppenbüttel II",
+    "id": "3733273",
+    "adresse": "Kramer-Kray-Weg 1, 22399 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733053",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "zurückgezogen",
+   "bericht": null,
+   "mannschaften": [
+    "3733053"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-30",
+   "zeit": "16:00",
+   "halle": "",
+   "liga": "W40 KL III",
+   "heim": {
+    "name": "Winterhude-Eppendorfer TV",
+    "id": "3733085",
+    "adresse": "Erikastraße 196, 20251 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733028",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733028"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-31",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "W40 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3733675",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "THC von Horn und Hamm",
+    "id": "3733598",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733675"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-31",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M50 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733107",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "THK Rissen",
+    "id": "3732992",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733107"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-31",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "H30RLNO",
+   "heim": {
+    "name": "Harvestehuder THC",
+    "id": "3724000",
+    "adresse": "Barmbeker Straße 106 , 22303  Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3724127",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3724127"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-01-31",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M00 KL IV",
+   "heim": {
+    "name": "SC Victoria Hamburg II",
+    "id": "3733321",
+    "adresse": "Lokstedter Steindamm 72, 22529 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC IV",
+    "id": "3733035",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733035"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-06",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "W00 KL VI",
+   "heim": {
+    "name": "SC Union 03 II",
+    "id": "3772088",
+    "adresse": "Waidmannstraße 17, 22769 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3772471",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3772471"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-06",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M00 KL IV",
+   "heim": {
+    "name": "Hamburger SV",
+    "id": "3733037",
+    "adresse": "Ulzburger Straße 94, 22850 Norderstedt",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC IV",
+    "id": "3733035",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733035"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-06",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M30 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733548",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Langenhorn II",
+    "id": "3733342",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733548"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-06",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "H00NL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3723938",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Großflottbeker THGC II",
+    "id": "3733647",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3723938"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-06",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M12 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3772472",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SC Alstertal-Langenhorn",
+    "id": "3733514",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3772472"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-06",
+   "zeit": "15:00",
+   "halle": "",
+   "liga": "M00 KL VI",
+   "heim": {
+    "name": "SC Poppenbüttel",
+    "id": "3733452",
+    "adresse": "Kramer-Kray-Weg 1, 22399 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC V",
+    "id": "3733618",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733618"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-06",
+   "zeit": "15:00",
+   "halle": "",
+   "liga": "D50RLNO",
+   "heim": {
+    "name": "HTC Blumenau",
+    "id": "3724061",
+    "adresse": "Wendlohstieg 10, 22459 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3723962",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3723962"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-06",
+   "zeit": "16:00",
+   "halle": "",
+   "liga": "M00 HL",
+   "heim": {
+    "name": "TTK Sachsenwald",
+    "id": "3733367",
+    "adresse": "Am Tonteich 33, 21521 Wohltorf",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733500",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733500"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-07",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M55 KL III",
+   "heim": {
+    "name": "Großflottbeker THGC II",
+    "id": "3733555",
+    "adresse": "Otto-Ernst-Straße 32, 22605 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3776131",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3776131"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-07",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M15 KL I",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3733284",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SC Victoria Hamburg",
+    "id": "3733129",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733284"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-07",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "H60NL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3723952",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "VfL Löningen",
+    "id": "3723979",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3723952"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-13",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M00 KL VI",
+   "heim": {
+    "name": "Harburger SC",
+    "id": "3732990",
+    "adresse": "Hölscherweg 3, 21077 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC VI",
+    "id": "3733348",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733348"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-13",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W40 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733028",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TGBW III",
+    "id": "3733660",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733028"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-13",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M12 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3733558",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Hamburger Polo Club",
+    "id": "3732998",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733558"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-13",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "H30RLNO",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3724127",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Harvestehuder THC II",
+    "id": "3724001",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3724127"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-13",
+   "zeit": "16:00",
+   "halle": "",
+   "liga": "M30 KL III",
+   "heim": {
+    "name": "Winterhude-Eppendorfer TV II",
+    "id": "3733413",
+    "adresse": "Erikastraße 196, 20251 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733548",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733548"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-13",
+   "zeit": "16:00",
+   "halle": "",
+   "liga": "M00 HL",
+   "heim": {
+    "name": "TTK Sachsenwald",
+    "id": "3733367",
+    "adresse": "Am Tonteich 33, 21521 Wohltorf",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733232",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733232"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-13",
+   "zeit": "18:00",
+   "halle": "",
+   "liga": "M00 HL",
+   "heim": {
+    "name": "Harvestehuder THC II",
+    "id": "3733587",
+    "adresse": "Barmbeker Straße 106 , 22303  Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733500",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733500"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-14",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "H00NL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3723938",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Club z. Vahr e.V.",
+    "id": "3723935",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3723938"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-14",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M12 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3768320",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SC Union 03",
+    "id": "3733311",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3768320"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-20",
+   "zeit": "13:00",
+   "halle": "Harburger SC",
+   "liga": "H50RLNO",
+   "heim": {
+    "name": "TC Langenbektal",
+    "id": "3723910",
+    "adresse": "Am Frankenberg 60, 21077 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3723937",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3723937"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-20",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W00 KL VI",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3772471",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Rahlstedter HTC III",
+    "id": "3776091",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3772471"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-20",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M00 HL",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733500",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Vier Jahreszeiten",
+    "id": "3733286",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733500"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-20",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M15 KL I",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733066",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "THK Rissen",
+    "id": "3733401",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733066"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-20",
+   "zeit": "15:00",
+   "halle": "",
+   "liga": "W00 KL VI",
+   "heim": {
+    "name": "SC Condor II",
+    "id": "3733512",
+    "adresse": "Berner Heerweg 199, 22159 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3772552",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3772552"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-20",
+   "zeit": "16:00",
+   "halle": "",
+   "liga": "M00 KL VI",
+   "heim": {
+    "name": "SV St. Georg",
+    "id": "3733418",
+    "adresse": "Hammer Steindamm 130 und Saarlandstr. 69, 20535 und 22303 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC VI",
+    "id": "3733348",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733348"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-21",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M00 KL IV",
+   "heim": {
+    "name": "TSV Sasel",
+    "id": "3733398",
+    "adresse": "Schönsbergredder 1 (Anfahrt über Saselhörn 62), 22395 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC IV",
+    "id": "3733035",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733035"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-21",
+   "zeit": "12:00",
+   "halle": "",
+   "liga": "W50 KL II",
+   "heim": {
+    "name": "Eimsbütteler TV II",
+    "id": "3790033",
+    "adresse": "Lokstedter Steindamm 77, 22529 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733158",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733158"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-21",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M15 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733631",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SC Alstertal-Langenhorn",
+    "id": "3732995",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733631"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-21",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M00 HL",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733232",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Großflottbeker THGC III",
+    "id": "3733672",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733232"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-21",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W50 KL III",
+   "heim": {
+    "name": "SV Wilhelmsburg",
+    "id": "3733240",
+    "adresse": "Karl-Arnold-Ring 15a, 21109 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733324",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733324"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-27",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "H70RLNO",
+   "heim": {
+    "name": "TK Mölln v. 1897",
+    "id": "3724116",
+    "adresse": "Wolliner Weg 3, 23879 Mölln",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3724028",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3724028"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-27",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M00 HL",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733500",
+    "adresse": "Wesselblek 8, 22339 Hamburg",
+    "eigen": true
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733232",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733500",
+    "3733232"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-27",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W00 KL VI",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3772552",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SV Halstenbek-Rellingen",
+    "id": "3733693",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3772552"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-27",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W00 KL VI",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3772471",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Harburger Turnerbund III",
+    "id": "3733279",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3772471"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-27",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "H60NL",
+   "heim": {
+    "name": "TCH Groß Grönau",
+    "id": "3731121",
+    "adresse": "Am Torfmoor 20, 23627 Gr. Grönau",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3723952",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3723952"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-28",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M15 KL I",
+   "heim": {
+    "name": "Großflottbeker THGC",
+    "id": "3733475",
+    "adresse": "Otto-Ernst-Straße 32, 22605 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733066",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733066"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-28",
+   "zeit": "12:00",
+   "halle": "",
+   "liga": "H00NL",
+   "heim": {
+    "name": "Suchsdorfer SV v. 1921 II",
+    "id": "3724098",
+    "adresse": "Alter Steenbeker Weg 24, 24107 Kiel",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3723938",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3723938"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-28",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M15 KL I",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3733284",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TTK Sachsenwald",
+    "id": "3733132",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733284"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-02-28",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M65 HL",
+   "heim": {
+    "name": "THC am Forsthof",
+    "id": "3733027",
+    "adresse": "Borchertring 42, 22309 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3772511",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3772511"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-03-20",
+   "zeit": "14:00",
+   "halle": "Halle Uhlenhorster HC",
+   "liga": "W40 KL II",
+   "heim": {
+    "name": "TTK Sachsenwald",
+    "id": "3733051",
+    "adresse": "Am Tonteich 33, 21521 Wohltorf",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3733675",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733675"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-03-20",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M65 HL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3772511",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Schenefelder TC",
+    "id": "3733251",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3772511"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-03-20",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M00 HL",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733232",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TSV DUWO 08",
+    "id": "3733530",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733232"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-03-21",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M30 KL II",
+   "heim": {
+    "name": "SC Alstertal-Langenhorn",
+    "id": "3733646",
+    "adresse": "Beckermannweg 25, 22419 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733538",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733538"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-03-21",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M40 KL VI",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3733537",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Klipper THC II",
+    "id": "3733083",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733537"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-03-21",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M15 KL I",
+   "heim": {
+    "name": "TTK Sachsenwald",
+    "id": "3733132",
+    "adresse": "Am Tonteich 33, 21521 Wohltorf",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733066",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733066"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-03",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M00 KL IV",
+   "heim": {
+    "name": "Uhlenhorster HC IV",
+    "id": "3733035",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Eimsbütteler TV III",
+    "id": "3733175",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733035"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-03",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M00 KL VI",
+   "heim": {
+    "name": "Uhlenhorster HC V",
+    "id": "3733618",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "HNT Hamburg",
+    "id": "3733564",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733618"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-03",
+   "zeit": "15:00",
+   "halle": "",
+   "liga": "W40 KL II",
+   "heim": {
+    "name": "TC Vier Jahreszeiten",
+    "id": "3733669",
+    "adresse": "Windmühlenweg 55, 22607 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3733675",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733675"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-03",
+   "zeit": "15:00",
+   "halle": "",
+   "liga": "W40 KL III",
+   "heim": {
+    "name": "SC Poppenbüttel",
+    "id": "3733180",
+    "adresse": "Kramer-Kray-Weg 1, 22399 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733028",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733028"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-04",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "W40 KL VI",
+   "heim": {
+    "name": "Rahlstedter HTC III",
+    "id": "3733266",
+    "adresse": "Liliencronstraße 47, 22149 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733053",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "zurückgezogen",
+   "bericht": null,
+   "mannschaften": [
+    "3733053"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-04",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M50 KL III",
+   "heim": {
+    "name": "Walddörfer THC",
+    "id": "3733092",
+    "adresse": "Farmsener Landstraße 19, 22359 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733107",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733107"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-04",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M12 KL II",
+   "heim": {
+    "name": "TGBW",
+    "id": "3733421",
+    "adresse": "Stüffel 8, 22395 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3733558",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733558"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-04",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M15 KL I",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733066",
+    "adresse": "Wesselblek 8, 22339 Hamburg",
+    "eigen": true
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3733284",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733066",
+    "3733284"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-04",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M30 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733538",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Langenhorn",
+    "id": "3733101",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733538"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-04",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M12 KL III",
+   "heim": {
+    "name": "Der Club an der Alster",
+    "id": "3767341",
+    "adresse": "Hallerstr. 91, 20149 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3768320",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3768320"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-10",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M12 KL III",
+   "heim": {
+    "name": "Harvestehuder THC",
+    "id": "3733496",
+    "adresse": "Barmbeker Straße 106 , 22303  Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3772472",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3772472"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-10",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M15 KL I",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733066",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SC Victoria Hamburg",
+    "id": "3733129",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733066"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-10",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W50 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733158",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "THC Altona-Bahrenfeld",
+    "id": "3733277",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733158"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-10",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M00 KL VI",
+   "heim": {
+    "name": "Uhlenhorster HC V",
+    "id": "3733618",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TSV Sasel II",
+    "id": "3733148",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733618"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-10",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M55 KL III",
+   "heim": {
+    "name": "THK Rissen",
+    "id": "3733659",
+    "adresse": "Marschweg 75, 22559 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3776131",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3776131"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-10",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M00 HL",
+   "heim": {
+    "name": "Großflottbeker THGC III",
+    "id": "3733672",
+    "adresse": "Otto-Ernst-Straße 32, 22605 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733500",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733500"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-10",
+   "zeit": "16:00",
+   "halle": "",
+   "liga": "M50 KL VI",
+   "heim": {
+    "name": "Winterhude-Eppendorfer TV II",
+    "id": "3733370",
+    "adresse": "Erikastraße 196, 20251 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733221",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733221"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-10",
+   "zeit": "17:00",
+   "halle": "",
+   "liga": "W50 KL III",
+   "heim": {
+    "name": "Harvestehuder THC",
+    "id": "3733642",
+    "adresse": "Barmbeker Straße 106 , 22303  Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3733324",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733324"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-11",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "W00 KL VI",
+   "heim": {
+    "name": "TSG Bergedorf II",
+    "id": "3733156",
+    "adresse": "Am Petersilienberg 19, 21465 Wentorf",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3772471",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3772471"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-11",
+   "zeit": "12:00",
+   "halle": "",
+   "liga": "M15 KL I",
+   "heim": {
+    "name": "THK Rissen",
+    "id": "3733401",
+    "adresse": "Marschweg 75, 22559 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3733284",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733284"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-11",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M00 KL IV",
+   "heim": {
+    "name": "Uhlenhorster HC IV",
+    "id": "3733035",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Groß Borstel",
+    "id": "3733130",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733035"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-17",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M00 HL",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3733232",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Vier Jahreszeiten",
+    "id": "3733286",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733232"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-17",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M12 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3733558",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "THK Rissen",
+    "id": "3733393",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3733558"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-04-17",
+   "zeit": "18:00",
+   "halle": "",
+   "liga": "W00 KL VI",
+   "heim": {
+    "name": "Marienthaler THC III",
+    "id": "3774152",
+    "adresse": "Bei den Tennisplätzen 65, 22119 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3772552",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3772552"
+   ]
+  }
+ ]
+}

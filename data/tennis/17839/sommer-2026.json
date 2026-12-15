@@ -1,0 +1,5123 @@
+{
+ "stand": "2026-12-15T11:45:22+00:00",
+ "saison": "Sommer 2026",
+ "verein": {
+  "id": "17839",
+  "name": "Uhlenhorster Hockey - Club e.V.",
+  "basis": "Uhlenhorster HC"
+ },
+ "mannschaften": [
+  {
+   "id": "3612149",
+   "name": "Herren 30 II",
+   "format": null,
+   "ligaKurz": "M30 HL",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3612149&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3613194",
+   "name": "Herren 40 II",
+   "format": null,
+   "ligaKurz": "M40 KL VI",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3613194&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3612109",
+   "name": "Damen 40",
+   "format": null,
+   "ligaKurz": "W40 KL II",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3612109&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3612695",
+   "name": "BK KL I",
+   "format": null,
+   "ligaKurz": "BK KL I",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3612695&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3612763",
+   "name": "Junioren U15 III",
+   "format": null,
+   "ligaKurz": "M15 KL IV",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3612763&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3612548",
+   "name": "Juniorinnen U18",
+   "format": null,
+   "ligaKurz": "W18 KL III",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3612548&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3612150",
+   "name": "Junioren U18",
+   "format": null,
+   "ligaKurz": "M18 KL I",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3612150&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 6
+  },
+  {
+   "id": "3641331",
+   "name": "Herren 65",
+   "format": null,
+   "ligaKurz": "M65 HL",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3641331&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 6
+  },
+  {
+   "id": "3613300",
+   "name": "Herren III",
+   "format": null,
+   "ligaKurz": "M00 KL IV",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3613300&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3527650",
+   "name": "Herren 60",
+   "format": null,
+   "ligaKurz": "M60NL",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=TNO&region=DE.NO&team=3527650&championship=RLNO+2026",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3527828",
+   "name": "Herren 40",
+   "format": null,
+   "ligaKurz": "M40RLNO",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=TNO&region=DE.NO&team=3527828&championship=RLNO+2026",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3527718",
+   "name": "Damen 50",
+   "format": null,
+   "ligaKurz": "W50NL",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=TNO&region=DE.NO&team=3527718&championship=RLNO+2026",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3527758",
+   "name": "Herren 50",
+   "format": null,
+   "ligaKurz": "M50NL",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=TNO&region=DE.NO&team=3527758&championship=RLNO+2026",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3612495",
+   "name": "PH00 KL II",
+   "format": null,
+   "ligaKurz": "PH00 KL II",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3612495&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3673491",
+   "name": "Damen 50 III",
+   "format": null,
+   "ligaKurz": "W50 KL IV",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3673491&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 3
+  },
+  {
+   "id": "3613155",
+   "name": "Herren 30 III",
+   "format": null,
+   "ligaKurz": "M30 KL IV",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3613155&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3642876",
+   "name": "PD00 KL V",
+   "format": null,
+   "ligaKurz": "PD00 KL V",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3642876&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3612716",
+   "name": "Damen 40 III",
+   "format": null,
+   "ligaKurz": "W40 KL VII",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3612716&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3613336",
+   "name": "Herren",
+   "format": null,
+   "ligaKurz": "M00NL",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=TNO&region=DE.NO&team=3613336&championship=RLNO+2026",
+   "anzahlSpiele": 6
+  },
+  {
+   "id": "3613314",
+   "name": "BM KL I",
+   "format": null,
+   "ligaKurz": "BM KL I",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3613314&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3612203",
+   "name": "Junioren U15 II",
+   "format": null,
+   "ligaKurz": "M15 KL II",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3612203&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3527889",
+   "name": "Herren 70",
+   "format": null,
+   "ligaKurz": "M70RLNO",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=TNO&region=DE.NO&team=3527889&championship=RLNO+2026",
+   "anzahlSpiele": 6
+  },
+  {
+   "id": "3612727",
+   "name": "Junioren U18 III",
+   "format": null,
+   "ligaKurz": "M18 KL V",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3612727&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3613204",
+   "name": "Junioren U18 IV",
+   "format": null,
+   "ligaKurz": "M18 KL V",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3613204&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3612842",
+   "name": "Herren 75",
+   "format": null,
+   "ligaKurz": "M75 HL",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3612842&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3613051",
+   "name": "Herren IV",
+   "format": null,
+   "ligaKurz": "M00 KL VI",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3613051&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3612472",
+   "name": "Herren 50 II",
+   "format": null,
+   "ligaKurz": "M50 KL IV",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3612472&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3612526",
+   "name": "PH50 KL II",
+   "format": null,
+   "ligaKurz": "PH50 KL II",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3612526&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3612053",
+   "name": "U10 Green Court",
+   "format": null,
+   "ligaKurz": "10G KL I",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3612053&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 7
+  },
+  {
+   "id": "3612579",
+   "name": "Junioren U12",
+   "format": null,
+   "ligaKurz": "M12 KL II",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3612579&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3641235",
+   "name": "PH60 KL III",
+   "format": null,
+   "ligaKurz": "PH60 KL III",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3641235&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3613075",
+   "name": "Damen 40 II",
+   "format": null,
+   "ligaKurz": "W40 KL V",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3613075&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3612598",
+   "name": "Damen 50 II",
+   "format": null,
+   "ligaKurz": "W50 KL III",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3612598&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3612217",
+   "name": "Juniorinnen U15",
+   "format": null,
+   "ligaKurz": "W15 KL III",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3612217&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3612530",
+   "name": "Junioren U15",
+   "format": null,
+   "ligaKurz": "M15 KL I",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3612530&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 5
+  },
+  {
+   "id": "3612733",
+   "name": "Herren II",
+   "format": null,
+   "ligaKurz": "M00 KL II",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3612733&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3642239",
+   "name": "Herren 55",
+   "format": null,
+   "ligaKurz": "M55 KL IV",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3642239&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 4
+  },
+  {
+   "id": "3612638",
+   "name": "Junioren U18 II",
+   "format": null,
+   "ligaKurz": "M18 KL III",
+   "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=HAM&region=DE.NO.HAM&team=3612638&championship=HAM+Sommer+2026",
+   "anzahlSpiele": 4
+  }
+ ],
+ "spiele": [
+  {
+   "id": "12599895",
+   "datum": "2026-04-25",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M30 HL",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612149",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Winterhude-Eppendorfer TV",
+    "id": "3612326",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "5:4",
+   "saetze": "13:10",
+   "spiele": "88:78",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599895&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612149"
+   ]
+  },
+  {
+   "id": "12600248",
+   "datum": "2026-04-25",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M40 KL VI",
+   "heim": {
+    "name": "TG Elbe Bille",
+    "id": "3612074",
+    "adresse": "Reitbrooker Hinterdeich 216, 21037 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3613194",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "7:2",
+   "saetze": "15:4",
+   "spiele": "98:64",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600248&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613194"
+   ]
+  },
+  {
+   "id": "12599602",
+   "datum": "2026-04-26",
+   "zeit": "12:00",
+   "halle": "",
+   "liga": "W40 KL II",
+   "heim": {
+    "name": "THK Rissen",
+    "id": "3612649",
+    "adresse": "Marschweg 75, 22559 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612109",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "6:3",
+   "saetze": "14:6",
+   "spiele": "91:56",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599602&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612109"
+   ]
+  },
+  {
+   "id": "12602081",
+   "datum": "2026-04-27",
+   "zeit": "15:30",
+   "halle": "",
+   "liga": "BK KL I",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612695",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "THC von Horn und Hamm",
+    "id": "3613109",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "18:2",
+   "saetze": "10:3",
+   "spiele": "70:50",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12602081&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612695"
+   ]
+  },
+  {
+   "id": "12601684",
+   "datum": "2026-04-28",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M15 KL IV",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3612763",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TSV Sasel II",
+    "id": "3612264",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "1:5",
+   "saetze": "3:10",
+   "spiele": "38:58",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601684&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612763"
+   ]
+  },
+  {
+   "id": "12601383",
+   "datum": "2026-04-29",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "W18 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612548",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Othmarscher TC",
+    "id": "3612456",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:0",
+   "spiele": "73:25",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601383&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612548"
+   ]
+  },
+  {
+   "id": "12601988",
+   "datum": "2026-04-29",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M18 KL I",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3612267",
+    "adresse": "Eckerkamp 38, 22391 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612150",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "0:6",
+   "saetze": "0:12",
+   "spiele": "19:74",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601988&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612150"
+   ]
+  },
+  {
+   "id": "12600586",
+   "datum": "2026-04-30",
+   "zeit": "10:30",
+   "halle": "",
+   "liga": "M65 HL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3641331",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Schenefelder TC",
+    "id": "3613235",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "5:1",
+   "saetze": "10:2",
+   "spiele": "68:25",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600586&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3641331"
+   ]
+  },
+  {
+   "id": "12599131",
+   "datum": "2026-05-01",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M00 KL IV",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3613300",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SV St. Georg",
+    "id": "3612194",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "9:0",
+   "saetze": "18:0",
+   "spiele": "110:31",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599131&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613300"
+   ]
+  },
+  {
+   "id": "12555597",
+   "datum": "2026-05-02",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M60NL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3527650",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Braunschweiger THC",
+    "id": "3527656",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "8:1",
+   "saetze": "16:4",
+   "spiele": "102:47",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12555597&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527650"
+   ]
+  },
+  {
+   "id": "12553830",
+   "datum": "2026-05-02",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M40RLNO",
+   "heim": {
+    "name": "SV Reinickendorf 1896",
+    "id": "3527620",
+    "adresse": "Finnentroper Weg 38 a , 13507 Berlin (Tegel)",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3527828",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "9:0",
+   "saetze": "18:3",
+   "spiele": "108:48",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12553830&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527828"
+   ]
+  },
+  {
+   "id": "12554175",
+   "datum": "2026-05-02",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "W50NL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3527718",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "1. Kieler HTC v. 1907",
+    "id": "3527859",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:3",
+   "saetze": "13:6",
+   "spiele": "97:55",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12554175&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527718"
+   ]
+  },
+  {
+   "id": "12554190",
+   "datum": "2026-05-02",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M50NL",
+   "heim": {
+    "name": "TC Alsterquelle",
+    "id": "3527897",
+    "adresse": "Wilstedter Str. 101, 24558 Henstedt-Ulzburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3527758",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "5:4",
+   "saetze": "11:9",
+   "spiele": "75:76",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12554190&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527758"
+   ]
+  },
+  {
+   "id": "12599430",
+   "datum": "2026-05-02",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "PH00 KL II",
+   "heim": {
+    "name": "TG Elbe Bille",
+    "id": "3613047",
+    "adresse": "Reitbrooker Hinterdeich 216, 21037 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612495",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "4:2",
+   "saetze": "8:4",
+   "spiele": "63:42",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599430&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612495"
+   ]
+  },
+  {
+   "id": "12599760",
+   "datum": "2026-05-02",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W50 KL IV",
+   "heim": {
+    "name": "THC von Horn und Hamm",
+    "id": "3612818",
+    "adresse": "Saarlandstr. 69, 22303 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3673491",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "7:2",
+   "saetze": "16:7",
+   "spiele": "104:73",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599760&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3673491"
+   ]
+  },
+  {
+   "id": "12600016",
+   "datum": "2026-05-02",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M30 KL IV",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3613155",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TGBW",
+    "id": "3612285",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "4:5",
+   "saetze": "11:11",
+   "spiele": "82:84",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600016&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613155"
+   ]
+  },
+  {
+   "id": "12599199",
+   "datum": "2026-05-03",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "PD00 KL V",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3642876",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "THC am Forsthof",
+    "id": "3641193",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "2:4",
+   "saetze": "4:9",
+   "spiele": "31:63",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599199&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3642876"
+   ]
+  },
+  {
+   "id": "12599742",
+   "datum": "2026-05-03",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "W40 KL VII",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3612716",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Walddörfer THC II",
+    "id": "3612011",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "9:0",
+   "saetze": "18:0",
+   "spiele": "109:33",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599742&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612716"
+   ]
+  },
+  {
+   "id": "12553947",
+   "datum": "2026-05-03",
+   "zeit": "11:00",
+   "halle": "",
+   "liga": "M00NL",
+   "heim": {
+    "name": "SV Blankenese",
+    "id": "3527870",
+    "adresse": "Eichengrund 25, 22589 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3613336",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "3:6",
+   "saetze": "7:13",
+   "spiele": "69:95",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12553947&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3613336"
+   ]
+  },
+  {
+   "id": "12602173",
+   "datum": "2026-05-04",
+   "zeit": "15:30",
+   "halle": "",
+   "liga": "BM KL I",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3613314",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Winterhude-Eppendorfer TV",
+    "id": "3612158",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "8:12",
+   "saetze": "0:12",
+   "spiele": "40:74",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12602173&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613314"
+   ]
+  },
+  {
+   "id": "12602032",
+   "datum": "2026-05-04",
+   "zeit": "15:30",
+   "halle": "",
+   "liga": "BK KL I",
+   "heim": {
+    "name": "Klipper THC",
+    "id": "3612429",
+    "adresse": "Eckerkamp 38, 22391 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612695",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "18:2",
+   "saetze": "10:4",
+   "spiele": "80:63",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12602032&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612695"
+   ]
+  },
+  {
+   "id": "12601609",
+   "datum": "2026-05-05",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M15 KL II",
+   "heim": {
+    "name": "Harvestehuder THC",
+    "id": "3613337",
+    "adresse": "Barmbeker Straße 106 , 22303  Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612203",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:1",
+   "spiele": "71:31",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601609&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612203"
+   ]
+  },
+  {
+   "id": "12554350",
+   "datum": "2026-05-06",
+   "zeit": "11:00",
+   "halle": "",
+   "liga": "M70RLNO",
+   "heim": {
+    "name": "TC Frohnau",
+    "id": "3527822",
+    "adresse": "Schönfließer Str. 11a, 13465 Berlin-Frohnau",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3527889",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "2:4",
+   "saetze": "5:8",
+   "spiele": "52:59",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12554350&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527889"
+   ]
+  },
+  {
+   "id": "12601936",
+   "datum": "2026-05-06",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M18 KL V",
+   "heim": {
+    "name": "TSV Sasel",
+    "id": "3641720",
+    "adresse": "Schönsbergredder 1 (Anfahrt über Saselhörn 62), 22395 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3612727",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "4:2",
+   "saetze": "8:5",
+   "spiele": "61:39",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601936&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612727"
+   ]
+  },
+  {
+   "id": "12601982",
+   "datum": "2026-05-06",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M18 KL V",
+   "heim": {
+    "name": "Der Club an der Alster III",
+    "id": "3641576",
+    "adresse": "Hallerstr. 91, 20149 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC IV",
+    "id": "3613204",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "3:3",
+   "saetze": "6:6",
+   "spiele": "51:43",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601982&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613204"
+   ]
+  },
+  {
+   "id": "12600863",
+   "datum": "2026-05-07",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M75 HL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612842",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Farmsener TV",
+    "id": "3612151",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "3:3",
+   "saetze": "6:6",
+   "spiele": "51:56",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600863&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612842"
+   ]
+  },
+  {
+   "id": "12555609",
+   "datum": "2026-05-09",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M60NL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3527650",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TV Uetersen",
+    "id": "3587296",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "0:9",
+   "saetze": "0:18",
+   "spiele": "0:108",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12555609&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527650"
+   ]
+  },
+  {
+   "id": "12554065",
+   "datum": "2026-05-09",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M40RLNO",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3527828",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Jade TG Wilhelmshaven",
+    "id": "3527783",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "4:5",
+   "saetze": "8:11",
+   "spiele": "61:80",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12554065&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527828"
+   ]
+  },
+  {
+   "id": "12554121",
+   "datum": "2026-05-09",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "W50NL",
+   "heim": {
+    "name": "TC Großensee-Trittau",
+    "id": "3527594",
+    "adresse": "Seestr. 3, 22946 Großensee",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3527718",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "2:7",
+   "saetze": "6:14",
+   "spiele": "59:89",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12554121&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527718"
+   ]
+  },
+  {
+   "id": "12599355",
+   "datum": "2026-05-09",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M00 KL IV",
+   "heim": {
+    "name": "TC Rolandsmühle",
+    "id": "3612295",
+    "adresse": "Bernadottestraße 55, 22763 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3613300",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "2:7",
+   "saetze": "5:15",
+   "spiele": "69:91",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599355&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613300"
+   ]
+  },
+  {
+   "id": "12599408",
+   "datum": "2026-05-09",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M00 KL VI",
+   "heim": {
+    "name": "SV Lurup",
+    "id": "3612192",
+    "adresse": "Swatten Weg 132f, 22547 Hamburg   (über Eidelstedter Weg in 22869 Schenefeld)",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC IV",
+    "id": "3613051",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "0:9",
+   "saetze": "2:18",
+   "spiele": "44:107",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599408&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613051"
+   ]
+  },
+  {
+   "id": "12600264",
+   "datum": "2026-05-09",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M40 KL VI",
+   "heim": {
+    "name": "TC Vier Jahreszeiten II",
+    "id": "3613098",
+    "adresse": "Windmühlenweg 55, 22607 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3613194",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "6:3",
+   "saetze": "13:7",
+   "spiele": "88:71",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600264&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613194"
+   ]
+  },
+  {
+   "id": "12553972",
+   "datum": "2026-05-10",
+   "zeit": "11:00",
+   "halle": "",
+   "liga": "M00NL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3613336",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Heikendorfer TC v. 1965",
+    "id": "3586384",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "9:0",
+   "saetze": "18:0",
+   "spiele": "108:19",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12553972&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3613336"
+   ]
+  },
+  {
+   "id": "12600538",
+   "datum": "2026-05-10",
+   "zeit": "11:00",
+   "halle": "",
+   "liga": "M50 KL IV",
+   "heim": {
+    "name": "THK Rissen II",
+    "id": "3671308",
+    "adresse": "Marschweg 75, 22559 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612472",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "2:7",
+   "saetze": "5:15",
+   "spiele": "59:101",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600538&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612472"
+   ]
+  },
+  {
+   "id": "12601137",
+   "datum": "2026-05-10",
+   "zeit": "12:00",
+   "halle": "",
+   "liga": "PH50 KL II",
+   "heim": {
+    "name": "TC Langenhorn",
+    "id": "3612237",
+    "adresse": "Beim Schäferhof 29, 22415 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612526",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "5:1",
+   "saetze": "11:2",
+   "spiele": "72:33",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601137&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612526"
+   ]
+  },
+  {
+   "id": "12599311",
+   "datum": "2026-05-10",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "PD00 KL V",
+   "heim": {
+    "name": "SV Este 06/70",
+    "id": "3631651",
+    "adresse": "Arp-Schnitger-Stieg 37 c, 21129 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3642876",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:0",
+   "spiele": "72:12",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599311&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3642876"
+   ]
+  },
+  {
+   "id": "12553998",
+   "datum": "2026-05-17",
+   "zeit": "11:00",
+   "halle": "",
+   "liga": "M00NL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3613336",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "HTV Hannover",
+    "id": "3527806",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "9:0",
+   "saetze": "18:1",
+   "spiele": "110:56",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12553998&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3613336"
+   ]
+  },
+  {
+   "id": "12602189",
+   "datum": "2026-05-18",
+   "zeit": "15:30",
+   "halle": "",
+   "liga": "BM KL I",
+   "heim": {
+    "name": "TGBW",
+    "id": "3612591",
+    "adresse": "Stüffel 8, 22395 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3613314",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "15:5",
+   "saetze": "12:0",
+   "spiele": "74:32",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12602189&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613314"
+   ]
+  },
+  {
+   "id": "12601993",
+   "datum": "2026-05-20",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M18 KL I",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612150",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SC Victoria Hamburg",
+    "id": "3612273",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "4:2",
+   "saetze": "8:6",
+   "spiele": "61:56",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601993&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612150"
+   ]
+  },
+  {
+   "id": "12601895",
+   "datum": "2026-05-20",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M18 KL V",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3612727",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TTK Sachsenwald III",
+    "id": "3612474",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "1:5",
+   "saetze": "2:10",
+   "spiele": "50:73",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601895&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612727"
+   ]
+  },
+  {
+   "id": "12600577",
+   "datum": "2026-05-21",
+   "zeit": "10:00",
+   "halle": "",
+   "liga": "M65 HL",
+   "heim": {
+    "name": "Neugrabener TC",
+    "id": "3612509",
+    "adresse": "Geutensweg 25, 21149 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3641331",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "0:6",
+   "saetze": "1:12",
+   "spiele": "18:71",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600577&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3641331"
+   ]
+  },
+  {
+   "id": "12554277",
+   "datum": "2026-05-27",
+   "zeit": "11:00",
+   "halle": "",
+   "liga": "M70RLNO",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3527889",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TV BW Warnemünde",
+    "id": "3527853",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "5:1",
+   "saetze": "10:4",
+   "spiele": "61:34",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12554277&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527889"
+   ]
+  },
+  {
+   "id": "12601328",
+   "datum": "2026-05-27",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "W18 KL III",
+   "heim": {
+    "name": "TC Vier Jahreszeiten",
+    "id": "3611999",
+    "adresse": "Windmühlenweg 55, 22607 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612548",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "0:6",
+   "saetze": "0:12",
+   "spiele": "23:73",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601328&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612548"
+   ]
+  },
+  {
+   "id": "12600886",
+   "datum": "2026-05-28",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M75 HL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612842",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Blau-Weiß Lohbrügge",
+    "id": "3612639",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "2:4",
+   "saetze": "5:9",
+   "spiele": "42:64",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600886&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612842"
+   ]
+  },
+  {
+   "id": "12602258",
+   "datum": "2026-05-29",
+   "zeit": "15:30",
+   "halle": "",
+   "liga": "10G KL I",
+   "heim": {
+    "name": "SV Blankenese II",
+    "id": "3613304",
+    "adresse": "Eichengrund 25, 22589 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612053",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "0:6",
+   "saetze": "0:12",
+   "spiele": "34:72",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12602258&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612053"
+   ]
+  },
+  {
+   "id": "12601419",
+   "datum": "2026-05-30",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M12 KL II",
+   "heim": {
+    "name": "TTK Sachsenwald",
+    "id": "3612722",
+    "adresse": "Am Tonteich 33, 21521 Wohltorf",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612579",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:0",
+   "spiele": "73:21",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601419&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612579"
+   ]
+  },
+  {
+   "id": "12599763",
+   "datum": "2026-05-30",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "W50 KL IV",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3673491",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TSG Bergedorf",
+    "id": "3612654",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "7:2",
+   "saetze": "15:7",
+   "spiele": "90:73",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599763&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3673491"
+   ]
+  },
+  {
+   "id": "12555623",
+   "datum": "2026-05-30",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M60NL",
+   "heim": {
+    "name": "Hittfelder TC",
+    "id": "3595269",
+    "adresse": "Am Tennisplatz 7, 21218 Seevetal",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3527650",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "6:3",
+   "saetze": "14:8",
+   "spiele": "98:77",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12555623&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527650"
+   ]
+  },
+  {
+   "id": "12553814",
+   "datum": "2026-05-30",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M40RLNO",
+   "heim": {
+    "name": "TTK Sachsenwald",
+    "id": "3527555",
+    "adresse": "Am Tonteich 33, 21521 Wohltorf",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3527828",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "5:4",
+   "saetze": "11:8",
+   "spiele": "89:71",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12553814&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527828"
+   ]
+  },
+  {
+   "id": "12554171",
+   "datum": "2026-05-30",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "W50NL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3527718",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "HTV Hannover",
+    "id": "3527698",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "5:4",
+   "saetze": "11:9",
+   "spiele": "78:76",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12554171&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527718"
+   ]
+  },
+  {
+   "id": "12554130",
+   "datum": "2026-05-30",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M50NL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3527758",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Eutiner TC GW v. 1950",
+    "id": "3527810",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:3",
+   "saetze": "14:8",
+   "spiele": "99:79",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12554130&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527758"
+   ]
+  },
+  {
+   "id": "12600018",
+   "datum": "2026-05-30",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M30 KL IV",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3613155",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Walddörfer THC",
+    "id": "3612306",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "5:4",
+   "saetze": "10:8",
+   "spiele": "84:70",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600018&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613155"
+   ]
+  },
+  {
+   "id": "12601003",
+   "datum": "2026-05-30",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "PH60 KL III",
+   "heim": {
+    "name": "TSV Wandsetal",
+    "id": "3612090",
+    "adresse": "Walddörferstraße 247, 22047 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3641235",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:0",
+   "spiele": "75:39",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601003&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3641235"
+   ]
+  },
+  {
+   "id": "12599682",
+   "datum": "2026-05-31",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "W40 KL V",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3613075",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Winterhude-Eppendorfer TV II",
+    "id": "3613345",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "5:4",
+   "saetze": "10:9",
+   "spiele": "72:74",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599682&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613075"
+   ]
+  },
+  {
+   "id": "12601158",
+   "datum": "2026-05-31",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "PH50 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612526",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Hamburger Polo Club",
+    "id": "3612262",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "2:4",
+   "saetze": "5:8",
+   "spiele": "43:60",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601158&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612526"
+   ]
+  },
+  {
+   "id": "12599445",
+   "datum": "2026-05-31",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M00 KL VI",
+   "heim": {
+    "name": "HNT Hamburg",
+    "id": "3612575",
+    "adresse": "Cuxhavener Str. 253, 21149 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC IV",
+    "id": "3613051",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "0:9",
+   "saetze": "2:18",
+   "spiele": "41:105",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599445&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613051"
+   ]
+  },
+  {
+   "id": "12599799",
+   "datum": "2026-05-31",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "W40 KL VII",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3612716",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SV Halstenbek-Rellingen",
+    "id": "3641353",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "8:1",
+   "saetze": "17:2",
+   "spiele": "108:44",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599799&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612716"
+   ]
+  },
+  {
+   "id": "12553950",
+   "datum": "2026-05-31",
+   "zeit": "11:00",
+   "halle": "",
+   "liga": "M00NL",
+   "heim": {
+    "name": "Großflottbeker THGC",
+    "id": "3527736",
+    "adresse": "Otto-Ernst-Straße 32, 22605 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3613336",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "5:4",
+   "saetze": "13:8",
+   "spiele": "104:64",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12553950&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3613336"
+   ]
+  },
+  {
+   "id": "12599761",
+   "datum": "2026-05-31",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W50 KL III",
+   "heim": {
+    "name": "TC Langenhorn",
+    "id": "3612923",
+    "adresse": "Beim Schäferhof 29, 22415 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612598",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "3:6",
+   "saetze": "8:13",
+   "spiele": "71:86",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599761&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612598"
+   ]
+  },
+  {
+   "id": "12602045",
+   "datum": "2026-06-01",
+   "zeit": "15:30",
+   "halle": "",
+   "liga": "BK KL I",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612695",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Der Club an der Alster II",
+    "id": "3613195",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "10:10",
+   "saetze": "9:5",
+   "spiele": "78:63",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12602045&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612695"
+   ]
+  },
+  {
+   "id": "12601263",
+   "datum": "2026-06-02",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "W15 KL III",
+   "heim": {
+    "name": "TGBW II",
+    "id": "3612214",
+    "adresse": "Stüffel 8, 22395 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612217",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "1:5",
+   "saetze": "2:10",
+   "spiele": "28:63",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601263&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612217"
+   ]
+  },
+  {
+   "id": "12601508",
+   "datum": "2026-06-02",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M15 KL I",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612530",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Vier Jahreszeiten",
+    "id": "3612063",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "4:2",
+   "saetze": "8:5",
+   "spiele": "51:34",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601508&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612530"
+   ]
+  },
+  {
+   "id": "12601787",
+   "datum": "2026-06-02",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M15 KL IV",
+   "heim": {
+    "name": "TuS Finkenwerder",
+    "id": "3612315",
+    "adresse": "Hein-Saß-Weg 43, 21129 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3612763",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "0:6",
+   "saetze": "0:12",
+   "spiele": "24:73",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601787&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612763"
+   ]
+  },
+  {
+   "id": "12601801",
+   "datum": "2026-06-03",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M18 KL V",
+   "heim": {
+    "name": "Uhlenhorster HC IV",
+    "id": "3613204",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Harvestehuder THC II",
+    "id": "3612724",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "2:4",
+   "saetze": "4:9",
+   "spiele": "26:61",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601801&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613204"
+   ]
+  },
+  {
+   "id": "12600585",
+   "datum": "2026-06-04",
+   "zeit": "10:30",
+   "halle": "",
+   "liga": "M65 HL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3641331",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Harburger Turnerbund II",
+    "id": "3629650",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:0",
+   "spiele": "72:21",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600585&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3641331"
+   ]
+  },
+  {
+   "id": "12602206",
+   "datum": "2026-06-05",
+   "zeit": "15:30",
+   "halle": "",
+   "liga": "10G KL I",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612053",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Großflottbeker THGC",
+    "id": "3612620",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:1",
+   "spiele": "72:33",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12602206&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612053"
+   ]
+  },
+  {
+   "id": "12599403",
+   "datum": "2026-06-06",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "PH00 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612495",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Marienthaler THC",
+    "id": "3612253",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "4:2",
+   "saetze": "9:4",
+   "spiele": "64:47",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599403&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612495"
+   ]
+  },
+  {
+   "id": "12599712",
+   "datum": "2026-06-06",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W50 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612598",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Großflottbeker THGC",
+    "id": "3612613",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:3",
+   "saetze": "14:7",
+   "spiele": "98:61",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599712&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612598"
+   ]
+  },
+  {
+   "id": "12599955",
+   "datum": "2026-06-06",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M30 HL",
+   "heim": {
+    "name": "TSV DUWO 08",
+    "id": "3612013",
+    "adresse": "Sthamerstr. 30, 22397 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612149",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "6:3",
+   "saetze": "13:8",
+   "spiele": "92:80",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599955&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612149"
+   ]
+  },
+  {
+   "id": "12600276",
+   "datum": "2026-06-06",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M40 KL VI",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3613194",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TTK Sachsenwald II",
+    "id": "3613008",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "5:4",
+   "saetze": "10:9",
+   "spiele": "87:84",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600276&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613194"
+   ]
+  },
+  {
+   "id": "12600539",
+   "datum": "2026-06-06",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M50 KL IV",
+   "heim": {
+    "name": "TG Heimfeld",
+    "id": "3613287",
+    "adresse": "Am Waldschlößchen 1, 21075 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612472",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "6:3",
+   "saetze": "13:6",
+   "spiele": "90:62",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600539&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612472"
+   ]
+  },
+  {
+   "id": "12599767",
+   "datum": "2026-06-07",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "W40 KL VII",
+   "heim": {
+    "name": "TC Wedel II",
+    "id": "3624528",
+    "adresse": "Klintkamp 6, 22880 Wedel",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3612716",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "0:9",
+   "saetze": "0:18",
+   "spiele": "19:108",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599767&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612716"
+   ]
+  },
+  {
+   "id": "12601079",
+   "datum": "2026-06-07",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "PH60 KL III",
+   "heim": {
+    "name": "SV St. Georg",
+    "id": "3612131",
+    "adresse": "Hammer Steindamm 130 und Saarlandstr. 69, 20535 und 22303 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3641235",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:1",
+   "spiele": "73:37",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601079&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3641235"
+   ]
+  },
+  {
+   "id": "12599388",
+   "datum": "2026-06-07",
+   "zeit": "11:00",
+   "halle": "",
+   "liga": "M00 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612733",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "HTC Blumenau",
+    "id": "3612964",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "9:0",
+   "saetze": "18:1",
+   "spiele": "106:28",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599388&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612733"
+   ]
+  },
+  {
+   "id": "12599392",
+   "datum": "2026-06-07",
+   "zeit": "11:00",
+   "halle": "",
+   "liga": "M00 KL IV",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3613300",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TV Ostende II",
+    "id": "3612069",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:3",
+   "saetze": "14:6",
+   "spiele": "103:53",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599392&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613300"
+   ]
+  },
+  {
+   "id": "12601561",
+   "datum": "2026-06-09",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M15 KL I",
+   "heim": {
+    "name": "TTK Sachsenwald II",
+    "id": "3612952",
+    "adresse": "Am Tonteich 33, 21521 Wohltorf",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612530",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "4:2",
+   "saetze": "8:4",
+   "spiele": "55:35",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601561&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612530"
+   ]
+  },
+  {
+   "id": "12601674",
+   "datum": "2026-06-09",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M15 KL II",
+   "heim": {
+    "name": "THK Rissen",
+    "id": "3612573",
+    "adresse": "Marschweg 75, 22559 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612203",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:0",
+   "spiele": "72:4",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601674&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612203"
+   ]
+  },
+  {
+   "id": "12554294",
+   "datum": "2026-06-10",
+   "zeit": "11:00",
+   "halle": "",
+   "liga": "M70RLNO",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3527889",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Falkenberg",
+    "id": "3527744",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "3:3",
+   "saetze": "6:7",
+   "spiele": "45:55",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12554294&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527889"
+   ]
+  },
+  {
+   "id": "12601992",
+   "datum": "2026-06-10",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M18 KL V",
+   "heim": {
+    "name": "SV St. Georg II",
+    "id": "3643930",
+    "adresse": "Hammer Steindamm 130 und Saarlandstr. 69, 20535 und 22303 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3612727",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "2:4",
+   "saetze": "4:8",
+   "spiele": "26:48",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601992&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612727"
+   ]
+  },
+  {
+   "id": "12600733",
+   "datum": "2026-06-11",
+   "zeit": "09:30",
+   "halle": "",
+   "liga": "M75 HL",
+   "heim": {
+    "name": "THC am Forsthof",
+    "id": "3613203",
+    "adresse": "Borchertring 42, 22309 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612842",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "5:1",
+   "saetze": "10:2",
+   "spiele": "63:41",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600733&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612842"
+   ]
+  },
+  {
+   "id": "12602138",
+   "datum": "2026-06-12",
+   "zeit": "15:30",
+   "halle": "",
+   "liga": "10G KL I",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612053",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Langenhorn",
+    "id": "3612184",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:0",
+   "spiele": "72:24",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12602138&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612053"
+   ]
+  },
+  {
+   "id": "12601524",
+   "datum": "2026-06-13",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M12 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612579",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Großflottbeker THGC II",
+    "id": "3613158",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "2:4",
+   "saetze": "5:9",
+   "spiele": "45:61",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601524&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612579"
+   ]
+  },
+  {
+   "id": "12554192",
+   "datum": "2026-06-13",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "W50NL",
+   "heim": {
+    "name": "TK Mölln v. 1897",
+    "id": "3587356",
+    "adresse": "Wolliner Weg 3, 23879 Mölln",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3527718",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "8:1",
+   "saetze": "16:3",
+   "spiele": "103:53",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12554192&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527718"
+   ]
+  },
+  {
+   "id": "12554166",
+   "datum": "2026-06-13",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M50NL",
+   "heim": {
+    "name": "TC Langenbektal",
+    "id": "3613330",
+    "adresse": "Am Frankenberg 60, 21077 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3527758",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "5:4",
+   "saetze": "10:9",
+   "spiele": "90:97",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12554166&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527758"
+   ]
+  },
+  {
+   "id": "12599496",
+   "datum": "2026-06-13",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W40 KL V",
+   "heim": {
+    "name": "Harburger SC",
+    "id": "3612744",
+    "adresse": "Hölscherweg 3, 21077 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3613075",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "0:9",
+   "saetze": "4:18",
+   "spiele": "56:102",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599496&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613075"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2026-06-14",
+   "zeit": "11:00",
+   "halle": "",
+   "liga": "M55 KL IV",
+   "heim": {
+    "name": "SV Halstenbek-Rellingen",
+    "id": "3612918",
+    "adresse": "Thesdorfer Weg 20, 25469 Halstenbek",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3642239",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "zurückgezogen",
+   "bericht": null,
+   "mannschaften": [
+    "3642239"
+   ]
+  },
+  {
+   "id": "12555605",
+   "datum": "2026-06-14",
+   "zeit": "11:00",
+   "halle": "",
+   "liga": "M60NL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3527650",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TSV DUWO 08",
+    "id": "3527593",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "9:0",
+   "saetze": "18:0",
+   "spiele": "108:0",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12555605&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527650"
+   ]
+  },
+  {
+   "id": "12599145",
+   "datum": "2026-06-14",
+   "zeit": "11:00",
+   "halle": "",
+   "liga": "PD00 KL V",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3642876",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Blankenese",
+    "id": "3642867",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "3:3",
+   "saetze": "7:6",
+   "spiele": "53:52",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599145&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3642876"
+   ]
+  },
+  {
+   "id": "12599825",
+   "datum": "2026-06-14",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W50 KL III",
+   "heim": {
+    "name": "HTC Blumenau II",
+    "id": "3612900",
+    "adresse": "Wendlohstieg 10, 22459 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612598",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "2:7",
+   "saetze": "4:15",
+   "spiele": "49:93",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599825&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612598"
+   ]
+  },
+  {
+   "id": "12602139",
+   "datum": "2026-06-15",
+   "zeit": "15:30",
+   "halle": "",
+   "liga": "BM KL I",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3613314",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Großflottbeker THGC II",
+    "id": "3612670",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:14",
+   "saetze": "2:10",
+   "spiele": "35:65",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12602139&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613314"
+   ]
+  },
+  {
+   "id": "12601691",
+   "datum": "2026-06-16",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M15 KL IV",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3612763",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SC Union 03 II",
+    "id": "3638913",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "5:1",
+   "saetze": "10:3",
+   "spiele": "69:44",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601691&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612763"
+   ]
+  },
+  {
+   "id": "12554272",
+   "datum": "2026-06-17",
+   "zeit": "11:00",
+   "halle": "",
+   "liga": "M70RLNO",
+   "heim": {
+    "name": "TC 1899 Blau-Weiss Berlin",
+    "id": "3527553",
+    "adresse": "Waldmeisterstr. 10-20, 14193 Berlin",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3527889",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "3:3",
+   "saetze": "7:6",
+   "spiele": "50:36",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12554272&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527889"
+   ]
+  },
+  {
+   "id": "12601847",
+   "datum": "2026-06-17",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M18 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612638",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Harvestehuder THC",
+    "id": "3612138",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "5:1",
+   "saetze": "10:2",
+   "spiele": "68:24",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601847&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612638"
+   ]
+  },
+  {
+   "id": "12600576",
+   "datum": "2026-06-18",
+   "zeit": "10:00",
+   "halle": "",
+   "liga": "M65 HL",
+   "heim": {
+    "name": "TSV DUWO 08",
+    "id": "3612162",
+    "adresse": "Sthamerstr. 30, 22397 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3641331",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "2:4",
+   "saetze": "5:8",
+   "spiele": "45:63",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600576&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3641331"
+   ]
+  },
+  {
+   "id": "12554093",
+   "datum": "2026-06-20",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M40RLNO",
+   "heim": {
+    "name": "TSV DUWO 08",
+    "id": "3527541",
+    "adresse": "Sthamerstr. 30, 22397 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3527828",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "7:2",
+   "saetze": "14:5",
+   "spiele": "85:46",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12554093&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527828"
+   ]
+  },
+  {
+   "id": "12599196",
+   "datum": "2026-06-20",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M00 KL IV",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3613300",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SV Blankenese II",
+    "id": "3613268",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:3",
+   "saetze": "13:8",
+   "spiele": "94:77",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599196&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613300"
+   ]
+  },
+  {
+   "id": "12599415",
+   "datum": "2026-06-20",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M00 KL VI",
+   "heim": {
+    "name": "Uhlenhorster HC IV",
+    "id": "3613051",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Marienthaler THC II",
+    "id": "3612576",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:3",
+   "saetze": "13:9",
+   "spiele": "90:70",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599415&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613051"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2026-06-20",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M55 KL IV",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3642239",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SV St. Georg",
+    "id": "3625228",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "zurückgezogen",
+   "bericht": null,
+   "mannschaften": [
+    "3642239"
+   ]
+  },
+  {
+   "id": "12599163",
+   "datum": "2026-06-21",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "PD00 KL V",
+   "heim": {
+    "name": "TC Ellerbek",
+    "id": "3643233",
+    "adresse": "Dubenhorst 7, 25474 Ellerbek",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3642876",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "4:2",
+   "saetze": "8:5",
+   "spiele": "56:53",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599163&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3642876"
+   ]
+  },
+  {
+   "id": "12553809",
+   "datum": "2026-06-21",
+   "zeit": "11:00",
+   "halle": "",
+   "liga": "M00NL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3613336",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Oldenburger TeV II",
+    "id": "3595162",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "2:7",
+   "saetze": "5:14",
+   "spiele": "48:86",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12553809&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3613336"
+   ]
+  },
+  {
+   "id": "12602059",
+   "datum": "2026-06-22",
+   "zeit": "15:30",
+   "halle": "",
+   "liga": "BK KL I",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612695",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SV Blankenese",
+    "id": "3613198",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:14",
+   "saetze": "6:7",
+   "spiele": "58:68",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12602059&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612695"
+   ]
+  },
+  {
+   "id": "12601257",
+   "datum": "2026-06-23",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "W15 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612217",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Harvestehuder THC II",
+    "id": "3612944",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:0",
+   "spiele": "72:9",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601257&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612217"
+   ]
+  },
+  {
+   "id": "12601624",
+   "datum": "2026-06-23",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M15 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612203",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SV Halstenbek-Rellingen",
+    "id": "3612685",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "3:3",
+   "saetze": "6:7",
+   "spiele": "49:58",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601624&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612203"
+   ]
+  },
+  {
+   "id": "12554334",
+   "datum": "2026-06-24",
+   "zeit": "11:00",
+   "halle": "",
+   "liga": "M70RLNO",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3527889",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "VfL Emslage",
+    "id": "3527631",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "4:2",
+   "saetze": "9:5",
+   "spiele": "57:40",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12554334&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527889"
+   ]
+  },
+  {
+   "id": "12554167",
+   "datum": "2026-06-27",
+   "zeit": "10:00",
+   "halle": "",
+   "liga": "W50NL",
+   "heim": {
+    "name": "Walddörfer SV",
+    "id": "3634510",
+    "adresse": "Meiendorfer Mühlenweg 35 , 22393 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3527718",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "5:4",
+   "saetze": "11:8",
+   "spiele": "87:63",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12554167&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527718"
+   ]
+  },
+  {
+   "id": "12555624",
+   "datum": "2026-06-27",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M60NL",
+   "heim": {
+    "name": "TV Bad Bramstedt",
+    "id": "3527583",
+    "adresse": "Ochsenweg 42, 24576 Bad Bramstedt",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3527650",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "9:0",
+   "saetze": "18:0",
+   "spiele": "108:0",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12555624&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527650"
+   ]
+  },
+  {
+   "id": "12554064",
+   "datum": "2026-06-27",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M40RLNO",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3527828",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Tennis-Club SCC Berlin",
+    "id": "3527648",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "4:5",
+   "saetze": "10:11",
+   "spiele": "80:82",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12554064&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527828"
+   ]
+  },
+  {
+   "id": "12554234",
+   "datum": "2026-06-27",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M50NL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3527758",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TSG Mörse",
+    "id": "3594805",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:3",
+   "saetze": "13:6",
+   "spiele": "95:69",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12554234&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527758"
+   ]
+  },
+  {
+   "id": "12599469",
+   "datum": "2026-06-27",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W40 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612109",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "HTC Blumenau",
+    "id": "3612963",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "3:6",
+   "saetze": "6:13",
+   "spiele": "46:89",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599469&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612109"
+   ]
+  },
+  {
+   "id": "12601119",
+   "datum": "2026-06-28",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "PH60 KL III",
+   "heim": {
+    "name": "TC Wedel",
+    "id": "3612305",
+    "adresse": "Klintkamp 6, 22880 Wedel",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3641235",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "2:2",
+   "saetze": "4:4",
+   "spiele": "28:29",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601119&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3641235"
+   ]
+  },
+  {
+   "id": "12600161",
+   "datum": "2026-06-28",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M30 KL IV",
+   "heim": {
+    "name": "TSV Wandsetal",
+    "id": "3612496",
+    "adresse": "Walddörferstraße 247, 22047 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3613155",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "4:5",
+   "saetze": "8:11",
+   "spiele": "75:88",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600161&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613155"
+   ]
+  },
+  {
+   "id": "12553994",
+   "datum": "2026-06-28",
+   "zeit": "11:00",
+   "halle": "",
+   "liga": "M00NL",
+   "heim": {
+    "name": "Hamburger Polo Club",
+    "id": "3527890",
+    "adresse": "Jenischstraße 26, 22609 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3613336",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "5:4",
+   "saetze": "10:9",
+   "spiele": "68:74",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12553994&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3613336"
+   ]
+  },
+  {
+   "id": "12599287",
+   "datum": "2026-06-28",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M00 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612733",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Eimsbütteler TV II",
+    "id": "3612364",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "7:2",
+   "saetze": "14:6",
+   "spiele": "93:71",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599287&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612733"
+   ]
+  },
+  {
+   "id": "12599930",
+   "datum": "2026-06-28",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M30 HL",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612149",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Langenhorn",
+    "id": "3612251",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "4:5",
+   "saetze": "10:10",
+   "spiele": "79:71",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599930&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612149"
+   ]
+  },
+  {
+   "id": "12602114",
+   "datum": "2026-06-29",
+   "zeit": "15:30",
+   "halle": "",
+   "liga": "BM KL I",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3613314",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3612866",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "9:11",
+   "saetze": "9:5",
+   "spiele": "62:51",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12602114&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613314"
+   ]
+  },
+  {
+   "id": "12554278",
+   "datum": "2026-07-01",
+   "zeit": "11:00",
+   "halle": "Harburger TuHC",
+   "liga": "M70RLNO",
+   "heim": {
+    "name": "Harburger SC",
+    "id": "3527730",
+    "adresse": "Hölscherweg 3, 21077 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3527889",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "2:4",
+   "saetze": "5:8",
+   "spiele": "44:50",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12554278&federation=TNO&championship=RLNO+2026",
+   "mannschaften": [
+    "3527889"
+   ]
+  },
+  {
+   "id": "12601273",
+   "datum": "2026-07-01",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "W18 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612548",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TGBW",
+    "id": "3612451",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "5:1",
+   "saetze": "10:2",
+   "spiele": "69:32",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601273&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612548"
+   ]
+  },
+  {
+   "id": "12601884",
+   "datum": "2026-07-01",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M18 KL III",
+   "heim": {
+    "name": "Eimsbütteler TV II",
+    "id": "3612199",
+    "adresse": "Lokstedter Steindamm 77, 22529 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612638",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "0:6",
+   "saetze": "0:12",
+   "spiele": "3:72",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601884&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612638"
+   ]
+  },
+  {
+   "id": "12602115",
+   "datum": "2026-07-03",
+   "zeit": "15:30",
+   "halle": "",
+   "liga": "10G KL I",
+   "heim": {
+    "name": "Der Club an der Alster II",
+    "id": "3612793",
+    "adresse": "Hallerstr. 91, 20149 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612053",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "0:6",
+   "saetze": "0:12",
+   "spiele": "34:74",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12602115&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612053"
+   ]
+  },
+  {
+   "id": "12599103",
+   "datum": "2026-07-04",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M00 KL II",
+   "heim": {
+    "name": "Klipper THC III",
+    "id": "3613058",
+    "adresse": "Eckerkamp 38, 22391 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612733",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "0:9",
+   "saetze": "1:18",
+   "spiele": "52:109",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599103&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612733"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2026-07-04",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M55 KL IV",
+   "heim": {
+    "name": "THC am Forsthof",
+    "id": "3612339",
+    "adresse": "Borchertring 42, 22309 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3642239",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "zurückgezogen",
+   "bericht": null,
+   "mannschaften": [
+    "3642239"
+   ]
+  },
+  {
+   "id": "12599656",
+   "datum": "2026-07-05",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "W40 KL V",
+   "heim": {
+    "name": "SC Poppenbüttel II",
+    "id": "3612256",
+    "adresse": "Kramer-Kray-Weg 1, 22399 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3613075",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "1:8",
+   "saetze": "3:17",
+   "spiele": "48:106",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599656&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613075"
+   ]
+  },
+  {
+   "id": "12599773",
+   "datum": "2026-07-05",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "W40 KL VII",
+   "heim": {
+    "name": "TC Langenbektal II",
+    "id": "3612519",
+    "adresse": "Am Frankenberg 60, 21077 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3612716",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "4:5",
+   "saetze": "8:11",
+   "spiele": "58:71",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599773&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612716"
+   ]
+  },
+  {
+   "id": "12599314",
+   "datum": "2026-07-05",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M00 KL IV",
+   "heim": {
+    "name": "SV GW Eimsbüttel",
+    "id": "3612396",
+    "adresse": "Hagenbeckstraße132, 22527 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3613300",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "1:8",
+   "saetze": "2:17",
+   "spiele": "47:108",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599314&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613300"
+   ]
+  },
+  {
+   "id": "12599661",
+   "datum": "2026-07-05",
+   "zeit": "10:00",
+   "halle": "",
+   "liga": "W40 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612109",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Klipper THC",
+    "id": "3612186",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "7:2",
+   "saetze": "14:7",
+   "spiele": "88:76",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599661&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612109"
+   ]
+  },
+  {
+   "id": "12600238",
+   "datum": "2026-07-05",
+   "zeit": "10:00",
+   "halle": "",
+   "liga": "M40 KL VI",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3613194",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Langenbektal",
+    "id": "3612355",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "7:2",
+   "saetze": "14:5",
+   "spiele": "87:58",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600238&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613194"
+   ]
+  },
+  {
+   "id": "12599979",
+   "datum": "2026-07-05",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M30 HL",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612149",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Wedel",
+    "id": "3612680",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "7:2",
+   "saetze": "14:4",
+   "spiele": "100:66",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599979&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612149"
+   ]
+  },
+  {
+   "id": "12601867",
+   "datum": "2026-07-08",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M18 KL V",
+   "heim": {
+    "name": "SC Victoria Hamburg III",
+    "id": "3642756",
+    "adresse": "Lokstedter Steindamm 72, 22529 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC IV",
+    "id": "3613204",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:0",
+   "spiele": "72:20",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601867&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613204"
+   ]
+  },
+  {
+   "id": "12599786",
+   "datum": "2026-07-12",
+   "zeit": "10:00",
+   "halle": "",
+   "liga": "W50 KL IV",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3673491",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Harvestehuder THC",
+    "id": "3613141",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:3",
+   "saetze": "13:7",
+   "spiele": "93:69",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599786&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3673491"
+   ]
+  },
+  {
+   "id": "12599437",
+   "datum": "2026-07-12",
+   "zeit": "11:00",
+   "halle": "",
+   "liga": "M00 KL VI",
+   "heim": {
+    "name": "Uhlenhorster HC IV",
+    "id": "3613051",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Schenefelder TC",
+    "id": "3671271",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "8:1",
+   "saetze": "16:5",
+   "spiele": "94:38",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599437&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613051"
+   ]
+  },
+  {
+   "id": "12599407",
+   "datum": "2026-07-19",
+   "zeit": "11:00",
+   "halle": "",
+   "liga": "PH00 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612495",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SV Grün-Weiß Harburg",
+    "id": "3612540",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "5:1",
+   "saetze": "11:3",
+   "spiele": "65:38",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599407&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612495"
+   ]
+  },
+  {
+   "id": "12599402",
+   "datum": "2026-08-09",
+   "zeit": "12:00",
+   "halle": "",
+   "liga": "PH00 KL II",
+   "heim": {
+    "name": "TuS Hamburg",
+    "id": "3612231",
+    "adresse": "Von-Graffen-Straße 10, 20537 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612495",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "3:3",
+   "saetze": "7:6",
+   "spiele": "57:57",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599402&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612495"
+   ]
+  },
+  {
+   "id": "12601165",
+   "datum": "2026-08-16",
+   "zeit": "10:00",
+   "halle": "",
+   "liga": "PH50 KL II",
+   "heim": {
+    "name": "Schenefelder TC",
+    "id": "3613059",
+    "adresse": "Holtkamp 102, 22869 Schenefeld",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612526",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "4:2",
+   "saetze": "9:5",
+   "spiele": "61:43",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601165&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612526"
+   ]
+  },
+  {
+   "id": "12601627",
+   "datum": "2026-08-19",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M15 KL I",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612530",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TGBW",
+    "id": "3612546",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "4:2",
+   "saetze": "10:6",
+   "spiele": "63:44",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601627&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612530"
+   ]
+  },
+  {
+   "id": "12600698",
+   "datum": "2026-08-20",
+   "zeit": "09:30",
+   "halle": "",
+   "liga": "M75 HL",
+   "heim": {
+    "name": "TC Eichenhof",
+    "id": "3612893",
+    "adresse": "Puckaffer Weg 18, 22397 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612842",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "3:3",
+   "saetze": "7:7",
+   "spiele": "56:57",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600698&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612842"
+   ]
+  },
+  {
+   "id": "12599238",
+   "datum": "2026-08-22",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M00 KL II",
+   "heim": {
+    "name": "SC Victoria Hamburg",
+    "id": "3612071",
+    "adresse": "Lokstedter Steindamm 72, 22529 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612733",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "3:6",
+   "saetze": "7:13",
+   "spiele": "76:98",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599238&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612733"
+   ]
+  },
+  {
+   "id": "12601551",
+   "datum": "2026-08-22",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M12 KL II",
+   "heim": {
+    "name": "Hamburger Polo Club",
+    "id": "3612990",
+    "adresse": "Jenischstraße 26, 22609 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612579",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "3:3",
+   "saetze": "6:6",
+   "spiele": "50:43",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601551&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612579"
+   ]
+  },
+  {
+   "id": "12599686",
+   "datum": "2026-08-22",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W40 KL V",
+   "heim": {
+    "name": "Rahlstedter HTC II",
+    "id": "3612210",
+    "adresse": "Liliencronstraße 47, 22149 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3613075",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "2:7",
+   "saetze": "5:16",
+   "spiele": "51:98",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599686&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613075"
+   ]
+  },
+  {
+   "id": "12599998",
+   "datum": "2026-08-22",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M30 KL IV",
+   "heim": {
+    "name": "THC von Horn und Hamm II",
+    "id": "3612335",
+    "adresse": "Saarlandstr. 69, 22303 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3613155",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "7:2",
+   "saetze": "14:5",
+   "spiele": "92:59",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599998&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613155"
+   ]
+  },
+  {
+   "id": "12601133",
+   "datum": "2026-08-23",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "PH60 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3641235",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TuS Hamburg",
+    "id": "3642074",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "0:6",
+   "saetze": "1:12",
+   "spiele": "21:71",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601133&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3641235"
+   ]
+  },
+  {
+   "id": "12599748",
+   "datum": "2026-08-23",
+   "zeit": "10:00",
+   "halle": "",
+   "liga": "W50 KL III",
+   "heim": {
+    "name": "SV St. Georg",
+    "id": "3612846",
+    "adresse": "Hammer Steindamm 130 und Saarlandstr. 69, 20535 und 22303 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612598",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "5:4",
+   "saetze": "11:11",
+   "spiele": "68:76",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599748&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612598"
+   ]
+  },
+  {
+   "id": "12600374",
+   "datum": "2026-08-23",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M50 KL IV",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612472",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Eimsbütteler TV",
+    "id": "3612699",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "8:1",
+   "saetze": "16:4",
+   "spiele": "101:56",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600374&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612472"
+   ]
+  },
+  {
+   "id": "12601221",
+   "datum": "2026-08-25",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "W15 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612217",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TTK Sachsenwald II",
+    "id": "3613220",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:0",
+   "spiele": "72:5",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601221&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612217"
+   ]
+  },
+  {
+   "id": "12601848",
+   "datum": "2026-08-26",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M18 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612638",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "THK Rissen",
+    "id": "3612340",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:0",
+   "spiele": "72:8",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601848&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612638"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2026-08-26",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M18 KL I",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612150",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TTK Sachsenwald II",
+    "id": "3612195",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:0",
+   "spiele": "72:0",
+   "status": "zurückgezogen",
+   "bericht": null,
+   "mannschaften": [
+    "3612150"
+   ]
+  },
+  {
+   "id": "12600718",
+   "datum": "2026-08-27",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M75 HL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612842",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SV Grün-Weiß Harburg",
+    "id": "3612330",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "3:3",
+   "saetze": "6:8",
+   "spiele": "48:64",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600718&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612842"
+   ]
+  },
+  {
+   "id": "12599700",
+   "datum": "2026-08-30",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "W40 KL VII",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3612716",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SV Este 06/70",
+    "id": "3613355",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "7:2",
+   "saetze": "14:8",
+   "spiele": "91:78",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599700&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612716"
+   ]
+  },
+  {
+   "id": "12599810",
+   "datum": "2026-08-30",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "W50 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612598",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SV Grün-Weiß Harburg",
+    "id": "3612633",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:3",
+   "saetze": "13:6",
+   "spiele": "92:51",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599810&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612598"
+   ]
+  },
+  {
+   "id": "12600459",
+   "datum": "2026-08-30",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M50 KL IV",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612472",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Rolandsmühle II",
+    "id": "3613339",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "5:4",
+   "saetze": "13:9",
+   "spiele": "88:71",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600459&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612472"
+   ]
+  },
+  {
+   "id": "12601436",
+   "datum": "2026-08-30",
+   "zeit": "15:00",
+   "halle": "",
+   "liga": "M12 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612579",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "THC von Horn und Hamm",
+    "id": "3613282",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "2:4",
+   "saetze": "6:8",
+   "spiele": "46:50",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601436&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612579"
+   ]
+  },
+  {
+   "id": "12602095",
+   "datum": "2026-08-31",
+   "zeit": "15:30",
+   "halle": "",
+   "liga": "BK KL I",
+   "heim": {
+    "name": "TTK Sachsenwald",
+    "id": "3613143",
+    "adresse": "Am Tonteich 33, 21521 Wohltorf",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612695",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "6:14",
+   "saetze": "3:10",
+   "spiele": "60:75",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12602095&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612695"
+   ]
+  },
+  {
+   "id": "12601235",
+   "datum": "2026-09-01",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "W15 KL III",
+   "heim": {
+    "name": "THC von Horn und Hamm II",
+    "id": "3612350",
+    "adresse": "Saarlandstr. 69, 22303 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612217",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "1:5",
+   "saetze": "2:11",
+   "spiele": "21:69",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601235&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612217"
+   ]
+  },
+  {
+   "id": "12601506",
+   "datum": "2026-09-01",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M15 KL I",
+   "heim": {
+    "name": "Großflottbeker THGC",
+    "id": "3612191",
+    "adresse": "Otto-Ernst-Straße 32, 22605 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612530",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "4:2",
+   "saetze": "8:6",
+   "spiele": "57:43",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601506&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612530"
+   ]
+  },
+  {
+   "id": "12601864",
+   "datum": "2026-09-02",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M18 KL I",
+   "heim": {
+    "name": "Großflottbeker THGC",
+    "id": "3613119",
+    "adresse": "Otto-Ernst-Straße 32, 22605 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612150",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "2:4",
+   "saetze": "4:8",
+   "spiele": "35:65",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601864&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612150"
+   ]
+  },
+  {
+   "id": "12600571",
+   "datum": "2026-09-03",
+   "zeit": "10:30",
+   "halle": "",
+   "liga": "M65 HL",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3641331",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Buxtehuder TC RW",
+    "id": "3613093",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "6:0",
+   "saetze": "12:1",
+   "spiele": "72:30",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600571&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3641331"
+   ]
+  },
+  {
+   "id": "12601745",
+   "datum": "2026-09-04",
+   "zeit": "17:00",
+   "halle": "",
+   "liga": "M15 KL IV",
+   "heim": {
+    "name": "Eimsbütteler TV III",
+    "id": "3612155",
+    "adresse": "Lokstedter Steindamm 77, 22529 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3612763",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "2:4",
+   "saetze": "5:8",
+   "spiele": "41:53",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601745&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612763"
+   ]
+  },
+  {
+   "id": "12601623",
+   "datum": "2026-09-05",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "M12 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612579",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Winterhude-Eppendorfer TV",
+    "id": "3612630",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "2:4",
+   "saetze": "5:8",
+   "spiele": "48:56",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601623&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612579"
+   ]
+  },
+  {
+   "id": "12599494",
+   "datum": "2026-09-05",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "W40 KL II",
+   "heim": {
+    "name": "Marienthaler THC",
+    "id": "3612503",
+    "adresse": "Bei den Tennisplätzen 65, 22119 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612109",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "0:0",
+   "saetze": "0:0",
+   "spiele": "0:0",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599494&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612109"
+   ]
+  },
+  {
+   "id": "12599884",
+   "datum": "2026-09-05",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M30 HL",
+   "heim": {
+    "name": "SC Victoria Hamburg",
+    "id": "3613213",
+    "adresse": "Lokstedter Steindamm 72, 22529 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612149",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "8:1",
+   "saetze": "17:5",
+   "spiele": "107:60",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599884&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612149"
+   ]
+  },
+  {
+   "id": "12600357",
+   "datum": "2026-09-05",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M50 KL IV",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612472",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Neugrabener TC II",
+    "id": "3671309",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "9:0",
+   "saetze": "18:1",
+   "spiele": "106:22",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600357&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612472"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2026-09-05",
+   "zeit": "14:00",
+   "halle": "",
+   "liga": "M55 KL IV",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3642239",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SV Este 06/70 II",
+    "id": "3671305",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "zurückgezogen",
+   "bericht": null,
+   "mannschaften": [
+    "3642239"
+   ]
+  },
+  {
+   "id": "12599689",
+   "datum": "2026-09-06",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "W40 KL V",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3613075",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TSG Bergedorf",
+    "id": "3612107",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "8:1",
+   "saetze": "16:2",
+   "spiele": "103:38",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12599689&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613075"
+   ]
+  },
+  {
+   "id": "12601175",
+   "datum": "2026-09-06",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "PH50 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612526",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TC Eichenhof",
+    "id": "3612837",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "1:5",
+   "saetze": "3:11",
+   "spiele": "29:66",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601175&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612526"
+   ]
+  },
+  {
+   "id": "12601064",
+   "datum": "2026-09-06",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "PH60 KL III",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3641235",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TuS Finkenwerder",
+    "id": "3621749",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "0:6",
+   "saetze": "0:12",
+   "spiele": "0:72",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601064&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3641235"
+   ]
+  },
+  {
+   "id": "12602163",
+   "datum": "2026-09-07",
+   "zeit": "15:30",
+   "halle": "",
+   "liga": "BM KL I",
+   "heim": {
+    "name": "Der Club an der Alster II",
+    "id": "3612684",
+    "adresse": "Hallerstr. 91, 20149 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3613314",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "18:2",
+   "saetze": "10:3",
+   "spiele": "65:41",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12602163&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613314"
+   ]
+  },
+  {
+   "id": "12601499",
+   "datum": "2026-09-08",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M15 KL II",
+   "heim": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612203",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "SC Victoria Hamburg II",
+    "id": "3612811",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "2:4",
+   "saetze": "5:8",
+   "spiele": "34:52",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601499&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612203"
+   ]
+  },
+  {
+   "id": "12601764",
+   "datum": "2026-09-08",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M15 KL IV",
+   "heim": {
+    "name": "SV GW Eimsbüttel II",
+    "id": "3642819",
+    "adresse": "Hagenbeckstraße132, 22527 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC III",
+    "id": "3612763",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "2:4",
+   "saetze": "4:10",
+   "spiele": "47:70",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601764&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612763"
+   ]
+  },
+  {
+   "id": "12601423",
+   "datum": "2026-09-09",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "W18 KL III",
+   "heim": {
+    "name": "Eimsbütteler TV",
+    "id": "3612499",
+    "adresse": "Lokstedter Steindamm 77, 22529 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612548",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "1:5",
+   "saetze": "3:11",
+   "spiele": "31:68",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601423&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612548"
+   ]
+  },
+  {
+   "id": "12601868",
+   "datum": "2026-09-09",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M18 KL III",
+   "heim": {
+    "name": "TC Langenhorn",
+    "id": "3613280",
+    "adresse": "Beim Schäferhof 29, 22415 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC II",
+    "id": "3612638",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "0:6",
+   "saetze": "0:12",
+   "spiele": "10:72",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601868&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612638"
+   ]
+  },
+  {
+   "id": "12601806",
+   "datum": "2026-09-09",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M18 KL V",
+   "heim": {
+    "name": "Uhlenhorster HC III",
+    "id": "3612727",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Walddörfer THC",
+    "id": "3613061",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "3:3",
+   "saetze": "6:7",
+   "spiele": "49:49",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601806&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612727"
+   ]
+  },
+  {
+   "id": "12601855",
+   "datum": "2026-09-09",
+   "zeit": "16:30",
+   "halle": "",
+   "liga": "M18 KL V",
+   "heim": {
+    "name": "Uhlenhorster HC IV",
+    "id": "3613204",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "THK Rissen II",
+    "id": "3637314",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "3:3",
+   "saetze": "6:7",
+   "spiele": "48:47",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12601855&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3613204"
+   ]
+  },
+  {
+   "id": "12600658",
+   "datum": "2026-09-10",
+   "zeit": "10:00",
+   "halle": "",
+   "liga": "M65 HL",
+   "heim": {
+    "name": "Eimsbütteler TV",
+    "id": "3612826",
+    "adresse": "Lokstedter Steindamm 77, 22529 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3641331",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "3:3",
+   "saetze": "6:7",
+   "spiele": "41:51",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12600658&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3641331"
+   ]
+  },
+  {
+   "id": "12998671",
+   "datum": "2026-09-12",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "10G KL I",
+   "heim": {
+    "name": "TTK Sachsenwald II",
+    "id": "3612014",
+    "adresse": "Am Tonteich 33, 21521 Wohltorf",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612053",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "0:4",
+   "saetze": "0:8",
+   "spiele": "19:49",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12998671&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612053"
+   ]
+  },
+  {
+   "id": "12998677",
+   "datum": "2026-09-12",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M15 KL I",
+   "heim": {
+    "name": "TTK Sachsenwald",
+    "id": "3613137",
+    "adresse": "Am Tonteich 33, 21521 Wohltorf",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612530",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "4:0",
+   "saetze": "8:0",
+   "spiele": "48:7",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12998677&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612530"
+   ]
+  },
+  {
+   "id": "12998681",
+   "datum": "2026-09-12",
+   "zeit": "13:00",
+   "halle": "",
+   "liga": "M18 KL I",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612150",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TTK Sachsenwald",
+    "id": "3612942",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "4:0",
+   "saetze": "8:0",
+   "spiele": "48:8",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12998681&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612150"
+   ]
+  },
+  {
+   "id": "12998675",
+   "datum": "2026-09-13",
+   "zeit": "09:00",
+   "halle": "",
+   "liga": "10G KL I",
+   "heim": {
+    "name": "Winterhude-Eppendorfer TV",
+    "id": "3612678",
+    "adresse": "Erikastraße 196, 20251 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612053",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "0:4",
+   "saetze": "0:8",
+   "spiele": "24:48",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12998675&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612053"
+   ]
+  },
+  {
+   "id": "12998679",
+   "datum": "2026-09-13",
+   "zeit": "11:00",
+   "halle": "",
+   "liga": "M18 KL I",
+   "heim": {
+    "name": "Großflottbeker THGC",
+    "id": "3613119",
+    "adresse": "Otto-Ernst-Straße 32, 22605 Hamburg",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC",
+    "id": "3612150",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "4:2",
+   "saetze": "8:4",
+   "spiele": "58:44",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12998679&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612150"
+   ]
+  },
+  {
+   "id": "12998669",
+   "datum": "2026-09-13",
+   "zeit": "12:00",
+   "halle": "",
+   "liga": "10G KL I",
+   "heim": {
+    "name": "Uhlenhorster HC",
+    "id": "3612053",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "TTK Sachsenwald",
+    "id": "3612646",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "3:0",
+   "saetze": "6:2",
+   "spiele": "42:30",
+   "status": "",
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=12998669&federation=HAM&championship=HAM+Sommer+2026",
+   "mannschaften": [
+    "3612053"
+   ]
+  }
+ ]
+}

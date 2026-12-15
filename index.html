@@ -15,6 +15,12 @@
 <link rel="icon" type="image/png" href="icons/icon-180.png">
 <link rel="manifest" href="manifest.webmanifest">
 <script>
+  try { const f = JSON.parse(localStorage.getItem("dabei.farben") || "null");
+    if (f && !matchMedia("(prefers-color-scheme: dark)").matches) { const r = document.documentElement.style;
+      r.setProperty("--akzent", f.schrift); r.setProperty("--grund", f.grund);
+      r.setProperty("--akzent-hell", `color-mix(in srgb, ${f.schrift} 12%, white)`); } } catch (e) {}
+</script>
+<script>
   // Immer die neueste Version laden (GitHub Pages hält Dateien sonst bis zu 10 Minuten im Zwischenspeicher)
   document.write('<link rel="stylesheet" href="style.css?v=' + Date.now() + '">');
 </script>
@@ -29,9 +35,14 @@
       <h1 class="marke"><a href="#start" id="home">dabei<span>.</span></a></h1>
       <div id="bereich" class="bereich-titel"></div>
     </div>
+    <div class="kopf-knoepfe">
+    <button id="einst" class="rund" aria-label="Einstellungen" title="Einstellungen">
+      <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3h.1a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8v.1a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></g></svg>
+    </button>
     <button id="neu" class="rund" aria-label="Aktualisieren" title="Aktualisieren">
       <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>
     </button>
+    </div>
   </div>
   <div class="unterzeile">
     <select id="saison" class="saison" aria-label="Saison wählen" hidden></select>

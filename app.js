@@ -9,7 +9,7 @@ const REPO = (() => {
   return { owner: "bitzi1968", name: "mysports" };
 })();
 const WORKFLOW = "abruf.yml";
-const VERSION = "15.12.2026 13:25";   // bei jeder Änderung zusammen mit version.json erhöhen
+const VERSION = "15.12.2026 14:45";   // bei jeder Änderung zusammen mit version.json erhöhen
 
 // Neuere Version veröffentlicht? Dann Seite mit neuer Adresse laden (umgeht den Zwischenspeicher von index.html)
 fetch(`version.json?t=${Date.now()}`, { cache: "no-store" }).then((r) => r.json()).then((v) => {
@@ -477,6 +477,46 @@ function spielerSeite(key) {
   return html + (saison ? `</div>` : "");
 }
 
+// ------------------------------------------------------------ Einstellungen: Vereinsfarben
+
+const FARBEN = [
+  { name: "Grün (Standard)", schrift: "#2f7d32", grund: "#f4f5f2" },
+  { name: "Blau (z. B. Klipper)", schrift: "#1b3a6b", grund: "#e9f0f8" },
+  { name: "Rot", schrift: "#a52a2a", grund: "#f9efee" },
+  { name: "Schwarz-Weiß", schrift: "#1d1d1f", grund: "#f2f2f4" },
+  { name: "Orange", schrift: "#b8551b", grund: "#fbf2ea" },
+  { name: "Lila", schrift: "#5b3a8c", grund: "#f2eef8" },
+];
+const farben = () => JSON.parse(localStorage.getItem("dabei.farben") || "null") || FARBEN[0];
+
+function farbenAnwenden(f) {
+  const r = document.documentElement.style;
+  if (!f || matchMedia("(prefers-color-scheme: dark)").matches) { ["--akzent", "--grund", "--akzent-hell"].forEach((k) => r.removeProperty(k)); return; }
+  r.setProperty("--akzent", f.schrift); r.setProperty("--grund", f.grund);
+  r.setProperty("--akzent-hell", `color-mix(in srgb, ${f.schrift} 12%, white)`);
+}
+function farbenSetzen(f) {
+  if (f.schrift === FARBEN[0].schrift && f.grund === FARBEN[0].grund) localStorage.removeItem("dabei.farben");
+  else localStorage.setItem("dabei.farben", JSON.stringify({ schrift: f.schrift, grund: f.grund }));
+  farbenAnwenden(JSON.parse(localStorage.getItem("dabei.farben") || "null"));
+  zeigen();
+}
+
+function einstellungen() {
+  const f = farben();
+  let html = `<h2 class="abschnitt">Farben</h2><p class="untertitel">Überschriften in deiner Vereinsfarbe, dazu ein passender Hintergrund.</p><div class="karte">`;
+  for (const [i, v] of FARBEN.entries()) {
+    const an = v.schrift === f.schrift && v.grund === f.grund;
+    html += `<button class="farb-zeile" data-farbe="${i}"><span class="farb-muster" style="background:${v.grund};border-color:${v.schrift}"><span style="background:${v.schrift}"></span></span>
+      <span class="farb-name" style="color:${v.schrift}">${esc(v.name)}</span>${an ? `<span class="haken">✓</span>` : ""}</button>`;
+  }
+  html += `</div><h2 class="abschnitt">Eigene Farben</h2><div class="karte">
+    <label class="farb-wahl">Schrift und Überschriften<input type="color" id="farbe-schrift" value="${esc(f.schrift)}"></label>
+    <label class="farb-wahl">Hintergrund<input type="color" id="farbe-grund" value="${esc(f.grund)}"></label></div>
+    <p class="untertitel">Im dunklen Modus des iPhones bleiben die dunklen Standardfarben.</p>`;
+  return html;
+}
+
 // ------------------------------------------------------------ Anzeige
 
 // ------------------------------------------------------------ Per WhatsApp einladen
@@ -514,10 +554,10 @@ function teilenOeffnen(e) {
 
 function zeigen() {
   teilbar = [];
-  const inTennis = zustand.seite === "tennis";
+  const inTennis = zustand.seite === "tennis", inEinst = zustand.seite === "einstellungen";
   document.body.classList.toggle("start", !inTennis);
-  $("#zurueck").hidden = !inTennis;
-  $("#bereich").innerHTML = inTennis ? `${ICON.tennis}<span>Tennis</span>` : "";
+  $("#zurueck").hidden = !inTennis && !inEinst;
+  $("#bereich").innerHTML = inTennis ? `${ICON.tennis}<span>Tennis</span>` : inEinst ? "<span>Einstellungen</span>" : "";
   const sel = $("#saison");
   sel.hidden = !inTennis || !zustand.verzeichnis;
   if (!sel.hidden) sel.innerHTML = zustand.verzeichnis.saisons.map((x) => `<option value="${esc(x.name)}" ${x.name === zustand.saison ? "selected" : ""}>${esc(x.name)}${x.aktuell ? " (aktuell)" : ""}</option>`).join("");
@@ -525,6 +565,7 @@ function zeigen() {
   $("#stand").textContent = d?.stand ? `Stand ${new Date(d.stand).toLocaleDateString("de-DE", { day: "numeric", month: "numeric" })}, ${new Date(d.stand).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })} Uhr` : "";
 
   if (!zustand.verzeichnis) $("#inhalt").innerHTML = leer("Noch keine Daten", "Der erste Abruf ist noch nicht gelaufen.");
+  else if (inEinst) $("#inhalt").innerHTML = einstellungen();
   else if (!inTennis) $("#inhalt").innerHTML = startseite();
   else if (!d) { $("#inhalt").innerHTML = leer("Lade …"); saisonLaden(zustand.saison).then(zeigen); }
   else $("#inhalt").innerHTML = (TABS[zustand.tab] || TABS.uebersicht)();
@@ -559,12 +600,13 @@ function gehe(seite, tab = zustand.tab, verlauf = true) {
   if (!TABS[tab]) tab = "uebersicht";
   zustand.seite = seite; zustand.tab = tab; zustand.mehr = {};
   if (tab !== "spieler") zustand.spieler = null;
-  if (verlauf) history.pushState({ seite, tab }, "", seite === "start" ? "#start" : `#tennis-${tab}`);
+  if (verlauf) history.pushState({ seite, tab }, "", seite === "tennis" ? `#tennis-${tab}` : `#${seite}`);
   zeigen(); window.scrollTo(0, 0);
 }
 function ausHash() {
   const h = location.hash.slice(1);
   if (h.startsWith("tennis-") && TABS[h.slice(7)]) return { seite: "tennis", tab: h.slice(7) };
+  if (h === "einstellungen") return { seite: "einstellungen", tab: "uebersicht" };
   return { seite: "start", tab: "uebersicht" };
 }
 window.addEventListener("popstate", (e) => { const z = e.state || ausHash(); gehe(z.seite, z.tab, false); });
@@ -629,6 +671,7 @@ async function vereineNeuLaden() {
 
 $(".leiste").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) gehe("tennis", b.dataset.tab); });
 $("#neu").addEventListener("click", aktualisieren);
+$("#einst").addEventListener("click", () => gehe("einstellungen", "uebersicht"));
 $("#zurueck").addEventListener("click", () => gehe("start"));
 $("#home").addEventListener("click", (e) => { e.preventDefault(); gehe("start"); });
 $("#saison").addEventListener("change", async (e) => {
@@ -638,7 +681,9 @@ $("#saison").addEventListener("change", async (e) => {
 
 $("#inhalt").addEventListener("change", async (e) => {
   const t = e.target;
-  if (t.dataset.sport) {
+  if (t.id === "farbe-schrift" || t.id === "farbe-grund") {
+    farbenSetzen({ schrift: $("#farbe-schrift").value, grund: $("#farbe-grund").value });
+  } else if (t.dataset.sport) {
     const s = sportartenAufStart(); t.checked ? s.add(t.dataset.sport) : s.delete(t.dataset.sport);
     localStorage.setItem(SPEICHER.sportarten, JSON.stringify([...s])); zeigen();
   } else if (t.dataset.team) {
@@ -667,7 +712,8 @@ $("#inhalt").addEventListener("input", (e) => {
 
 $("#inhalt").addEventListener("click", async (e) => {
   const t = e.target.closest("button"); if (!t) return;
-  if (t.dataset.oeffne) gehe("tennis", t.dataset.tab || "uebersicht");
+  if (t.dataset.farbe) farbenSetzen(FARBEN[+t.dataset.farbe]);
+  else if (t.dataset.oeffne) gehe("tennis", t.dataset.tab || "uebersicht");
   else if (t.dataset.tab) gehe("tennis", t.dataset.tab);
   else if (t.dataset.mehr) { zustand.mehr[t.dataset.mehr] = (zustand.mehr[t.dataset.mehr] || 0) + 1; const y = window.scrollY; zeigen(); window.scrollTo(0, y); }
   else if (t.dataset.weniger) { zustand.mehr[t.dataset.weniger] = 0; zeigen(); }
@@ -689,6 +735,6 @@ $("#inhalt").addEventListener("click", async (e) => {
 });
 document.addEventListener("visibilitychange", () => { if (!document.hidden) laden(); });
 
-{ const z = ausHash(); zustand.seite = z.seite; zustand.tab = z.tab; history.replaceState(z, "", z.seite === "start" ? "#start" : `#tennis-${z.tab}`); }
+{ const z = ausHash(); zustand.seite = z.seite; zustand.tab = z.tab; history.replaceState(z, "", z.seite === "tennis" ? `#tennis-${z.tab}` : `#${z.seite}`); }
 $("#version").textContent = `Version ${VERSION}`;
 laden();

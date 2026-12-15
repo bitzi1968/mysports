@@ -274,3 +274,18 @@ h2.abschnitt.klein { font-size: 16px; margin-top: 16px; }
 .mehr-zeile .mehr + .mehr { border-left: 1px solid var(--linie); }
 .mehr.leise { color: var(--leise); font-weight: 500; }
 .version { text-align: center; font-size: 11px; color: var(--leise); margin: 4px 0 12px; }
+
+/* Iteration 5: grüne Ergebnis-Überschriften, aktiver Reiter, Einstellungen */
+.karte-kopf h4 { color: var(--akzent); font-weight: 750; }
+.leiste button { border-radius: 12px; margin: 0 3px; transition: background .15s; }
+.leiste button[aria-selected="true"] { background: var(--akzent-hell); }
+.kopf-knoepfe { display: flex; gap: 8px; }
+.farb-zeile { display: flex; width: 100%; align-items: center; gap: 12px; border: 0; border-top: 1px solid var(--linie); background: none; padding: 11px 14px; cursor: pointer; text-align: left; }
+.karte > .farb-zeile:first-child { border-top: 0; }
+.farb-muster { width: 34px; height: 24px; border-radius: 7px; border: 2px solid; display: grid; place-items: center; flex-shrink: 0; }
+.farb-muster span { width: 14px; height: 6px; border-radius: 3px; }
+.farb-name { flex: 1; font-weight: 700; font-size: 16px; }
+.haken { color: var(--akzent); font-weight: 800; }
+.farb-wahl { display: flex; align-items: center; justify-content: space-between; padding: 11px 14px; border-top: 1px solid var(--linie); }
+.karte > .farb-wahl:first-child { border-top: 0; }
+.farb-wahl input { width: 44px; height: 32px; border: 0; padding: 0; background: none; }

@@ -9,7 +9,14 @@ const REPO = (() => {
   return { owner: "bitzi1968", name: "mysports" };
 })();
 const WORKFLOW = "abruf.yml";
-const VERSION = "15.12.2026 14:45";   // bei jeder Änderung zusammen mit version.json erhöhen
+const VERSION = "15.12.2026 14:50";   // bei jeder Änderung zusammen mit version.json erhöhen
+
+// Passt die (evtl. zwischengespeicherte) Startseite nicht zu diesem Programmstand, frische Startseite laden.
+if (!document.getElementById("einst") && !sessionStorage.getItem("dabei.html-" + VERSION)) {
+  sessionStorage.setItem("dabei.html-" + VERSION, "1");
+  location.replace(`${location.pathname}?v=${encodeURIComponent(VERSION)}-${Date.now()}${location.hash}`);
+  throw new Error("Startseite veraltet, lade neu");
+}
 
 // Neuere Version veröffentlicht? Dann Seite mit neuer Adresse laden (umgeht den Zwischenspeicher von index.html)
 fetch(`version.json?t=${Date.now()}`, { cache: "no-store" }).then((r) => r.json()).then((v) => {
@@ -669,17 +676,17 @@ async function vereineNeuLaden() {
 
 // ------------------------------------------------------------ Ereignisse
 
-$(".leiste").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) gehe("tennis", b.dataset.tab); });
-$("#neu").addEventListener("click", aktualisieren);
-$("#einst").addEventListener("click", () => gehe("einstellungen", "uebersicht"));
-$("#zurueck").addEventListener("click", () => gehe("start"));
-$("#home").addEventListener("click", (e) => { e.preventDefault(); gehe("start"); });
-$("#saison").addEventListener("change", async (e) => {
+$(".leiste")?.addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) gehe("tennis", b.dataset.tab); });
+$("#neu")?.addEventListener("click", aktualisieren);
+$("#einst")?.addEventListener("click", () => gehe("einstellungen", "uebersicht"));
+$("#zurueck")?.addEventListener("click", () => gehe("start"));
+$("#home")?.addEventListener("click", (e) => { e.preventDefault(); gehe("start"); });
+$("#saison")?.addEventListener("change", async (e) => {
   zustand.saison = e.target.value; zustand.mehr = {}; zustand.spieler = null;
   await saisonLaden(zustand.saison); zeigen(); window.scrollTo(0, 0);
 });
 
-$("#inhalt").addEventListener("change", async (e) => {
+$("#inhalt")?.addEventListener("change", async (e) => {
   const t = e.target;
   if (t.id === "farbe-schrift" || t.id === "farbe-grund") {
     farbenSetzen({ schrift: $("#farbe-schrift").value, grund: $("#farbe-grund").value });
@@ -700,7 +707,7 @@ $("#inhalt").addEventListener("change", async (e) => {
   }
 });
 
-$("#inhalt").addEventListener("input", (e) => {
+$("#inhalt")?.addEventListener("input", (e) => {
   if (e.target.id === "vereinsuche") { zustand.vereinSuche = e.target.value; $("#vereintreffer").innerHTML = vereinTreffer(); }
   if (e.target.id === "spielersuche") {
     zustand.suche = e.target.value;
@@ -710,7 +717,7 @@ $("#inhalt").addEventListener("input", (e) => {
   }
 });
 
-$("#inhalt").addEventListener("click", async (e) => {
+$("#inhalt")?.addEventListener("click", async (e) => {
   const t = e.target.closest("button"); if (!t) return;
   if (t.dataset.farbe) farbenSetzen(FARBEN[+t.dataset.farbe]);
   else if (t.dataset.oeffne) gehe("tennis", t.dataset.tab || "uebersicht");
@@ -736,5 +743,5 @@ $("#inhalt").addEventListener("click", async (e) => {
 document.addEventListener("visibilitychange", () => { if (!document.hidden) laden(); });
 
 { const z = ausHash(); zustand.seite = z.seite; zustand.tab = z.tab; history.replaceState(z, "", z.seite === "tennis" ? `#tennis-${z.tab}` : `#${z.seite}`); }
-$("#version").textContent = `Version ${VERSION}`;
+{ const v = $("#version"); if (v) v.textContent = `Version ${VERSION}`; }
 laden();

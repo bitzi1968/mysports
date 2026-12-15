@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15T10:46:30+00:00",
+ "stand": "2026-12-15T10:52:47+00:00",
  "aktuell": "Winter 2026/2027",
  "saisons": [
   {
@@ -8,7 +8,7 @@
    "vereine": {
     "17902": {
      "datei": "data/tennis/17902/sommer-2027.json",
-     "stand": "2026-12-15T10:41:35+00:00",
+     "stand": "2026-12-15T10:47:51+00:00",
      "name": "Klipper THC e.V."
     }
    },
@@ -21,11 +21,11 @@
    "vereine": {
     "17902": {
      "datei": "data/tennis/17902/winter-2026-2027.json",
-     "stand": "2026-12-15T10:41:32+00:00",
+     "stand": "2026-12-15T10:47:47+00:00",
      "name": "Klipper THC e.V."
     }
    },
-   "berichte": null,
+   "berichte": "data/tennis/berichte/winter-2026-2027.json",
    "aktuell": true
   },
   {

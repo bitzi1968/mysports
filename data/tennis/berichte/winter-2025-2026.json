@@ -10070,5 +10070,158 @@
     "mp": "1:0"
    }
   ]
+ },
+ "12537533": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Brandes, Niklas",
+      "id": "NO352373",
+      "lk": "4,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Davila Trautmann, David Christian",
+      "id": "NU2244373",
+      "lk": "3,6"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "6:3"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Elbrecht, Moritz",
+      "id": "NU2533175",
+      "lk": "4,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Kirschner, Noah",
+      "id": "NU2243981",
+      "lk": "2,7"
+     }
+    ],
+    "saetze": [
+     "5:7",
+     "2:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Cron, Jerome",
+      "id": "NO509853",
+      "lk": "5,6"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Leßke, Daniel",
+      "id": "NO458478",
+      "lk": "3,4"
+     }
+    ],
+    "saetze": [
+     "1:6",
+     "5:7"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Kreymann, Janek",
+      "id": "NU603168",
+      "lk": "6,9"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Bebensee, Yannick",
+      "id": "NU587351",
+      "lk": "3,8"
+     }
+    ],
+    "saetze": [
+     "6:7",
+     "3:6"
+    ],
+    "mp": "0:1"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Brandes, Niklas",
+      "id": "NO352373",
+      "lk": ""
+     },
+     {
+      "name": "Cron, Jerome",
+      "id": "NO509853",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Davila Trautmann, David Christian",
+      "id": "NU2244373",
+      "lk": ""
+     },
+     {
+      "name": "Kirschner, Noah",
+      "id": "NU2243981",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "4:6",
+     "8:10"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Elbrecht, Moritz",
+      "id": "NU2533175",
+      "lk": ""
+     },
+     {
+      "name": "Kreymann, Janek",
+      "id": "NU603168",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Leßke, Daniel",
+      "id": "NO458478",
+      "lk": ""
+     },
+     {
+      "name": "Bebensee, Yannick",
+      "id": "NU587351",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "3:6"
+    ],
+    "mp": "0:1"
+   }
+  ]
  }
 }

@@ -9,7 +9,7 @@ const REPO = (() => {
   return { owner: "bitzi1968", name: "mysports" };
 })();
 const WORKFLOW = "abruf.yml";
-const VERSION = "15.12.2026 17:30";   // bei jeder Änderung zusammen mit version.json erhöhen
+const VERSION = "15.12.2026 17:45";   // bei jeder Änderung zusammen mit version.json erhöhen
 
 // Passt die (evtl. zwischengespeicherte) Startseite nicht zu diesem Programmstand, frische Startseite laden.
 if (!document.getElementById("einst") && !sessionStorage.getItem("dabei.html-" + VERSION)) {
@@ -167,6 +167,16 @@ function ueberraschung(s, lk) {
   if (a === b) return 0;
   const sieger = a > b ? lk.heim : lk.gast, verlierer = a > b ? lk.gast : lk.heim;
   return sieger - verlierer >= 0.5 ? sieger - verlierer : 0;
+}
+// Ø LK der besten Stammspieler laut Meldeliste (so viele, wie im Einzel spielen: 4er/6er)
+function meldeSchnitt(d, t) {
+  const m = d.meldelisten?.[t.id];
+  if (!m?.spieler) return "";
+  const n = parseInt(t.format) || 4;
+  let l = m.spieler.filter((p) => p.mannschaft === m.nummer && p.lk != null);
+  if (!l.length) l = m.spieler.filter((p) => p.lk != null);
+  l = l.slice(0, n);
+  return l.length ? ` · Ø LK ${lkText(l.reduce((a, p) => a + p.lk, 0) / l.length)} (Top ${l.length})` : "";
 }
 const STERN = `<span class="stern" title="Überraschung nach LK">✦</span>`;
 
@@ -410,7 +420,7 @@ const TABS = {
       for (const t of teams) {
         if (t.bereich && t.bereich !== bereich) { bereich = t.bereich; html += `<div class="unterbereich">${esc(bereich)}</div>`; }
         html += `<div class="team-zeile"><label><input type="checkbox" data-team="${esc(t.id)}" ${sel.has(t.id) ? "checked" : ""}>
-          <div><div class="name">${esc(t.name)}</div><div class="gruppe">${esc(t.gruppe || t.ligaKurz || "")}${d.meldelisten?.[t.id]?.schnitt != null ? ` · Ø LK ${lkText(d.meldelisten[t.id].schnitt)}` : ""}</div></div></label>
+          <div><div class="name">${esc(t.name)}</div><div class="gruppe">${esc(t.gruppe || t.ligaKurz || "")}${meldeSchnitt(d, t)}</div></div></label>
           ${t.meldeliste ? `<a class="meldeliste" href="${esc(t.meldeliste)}" target="_blank" rel="noopener">Meldeliste ›</a>` : ""}</div>`;
       }
       html += `</div>`;

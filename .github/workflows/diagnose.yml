@@ -1,0 +1,22 @@
+name: diagnose
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  d:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          mkdir debug && cd debug
+          B="https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa"
+          g() { curl -s "$B/$2" -o "$1.html"; sleep 2; }
+          g clubsearch_form "clubSearch?federation=HAM&showSearchForm=1"
+          g clubsearch_leer "clubSearch?federation=HAM&searchFor="
+          g clubsearch_proz "clubSearch?federation=HAM&searchFor=%25"
+          g report "meetingReport?meeting=12939146&federation=TNO&championship=RLNO+Winter+2026%2F27"
+          g team "teamPortrait?targetFed=TNO&team=3733098&championship=RLNO+Winter+2026%2F27"
+          g group "groupPage?targetFed=TNO&championship=RLNO+Winter+2026%2F27&group=31"
+          g report_ham "meetingReport?meeting=13056485&federation=HAM&championship=HAM+Winter+2026%2F27"
+          ls -la
+          git init -q -b claude/project-thread-lppbat && git add . && git -c user.name=d -c user.email=d@d commit -qm debug
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" claude/project-thread-lppbat

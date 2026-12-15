@@ -1,0 +1,131 @@
+{
+ "stand": "2026-12-15T10:41:35+00:00",
+ "saison": "Sommer 2027",
+ "verein": {
+  "id": "17902",
+  "name": "Klipper THC e.V.",
+  "basis": ""
+ },
+ "mannschaften": [
+  {
+   "id": "3846630",
+   "name": "Damen 50",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3788822",
+   "name": "Herren",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3789035",
+   "name": "Herren 55",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3846834",
+   "name": "Damen",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3846715",
+   "name": "Damen 40",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3846693",
+   "name": "Damen 40 II",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3845884",
+   "name": "Damen 50 II",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3846172",
+   "name": "Damen 50 III",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3845779",
+   "name": "Herren II",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3845744",
+   "name": "Herren III",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3845555",
+   "name": "Herren 30",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3846749",
+   "name": "Herren 40",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3846886",
+   "name": "Herren 40 II",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3846608",
+   "name": "Herren 50",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3845768",
+   "name": "Herren 50 II",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3846740",
+   "name": "Herren 55 II",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  },
+  {
+   "id": "3846020",
+   "name": "Herren 60",
+   "format": null,
+   "ligaKurz": "",
+   "anzahlSpiele": 0
+  }
+ ],
+ "spiele": []
+}

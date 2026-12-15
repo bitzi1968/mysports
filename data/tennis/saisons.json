@@ -1,0 +1,58 @@
+{
+ "stand": "2026-12-15T10:46:30+00:00",
+ "aktuell": "Winter 2026/2027",
+ "saisons": [
+  {
+   "name": "Sommer 2027",
+   "beginn": "2027-05-01",
+   "vereine": {
+    "17902": {
+     "datei": "data/tennis/17902/sommer-2027.json",
+     "stand": "2026-12-15T10:41:35+00:00",
+     "name": "Klipper THC e.V."
+    }
+   },
+   "berichte": null,
+   "aktuell": false
+  },
+  {
+   "name": "Winter 2026/2027",
+   "beginn": "2026-11-07",
+   "vereine": {
+    "17902": {
+     "datei": "data/tennis/17902/winter-2026-2027.json",
+     "stand": "2026-12-15T10:41:32+00:00",
+     "name": "Klipper THC e.V."
+    }
+   },
+   "berichte": null,
+   "aktuell": true
+  },
+  {
+   "name": "Sommer 2026",
+   "beginn": "2026-04-25",
+   "vereine": {
+    "17902": {
+     "datei": "data/tennis/17902/sommer-2026.json",
+     "stand": "2026-12-15T10:41:40+00:00",
+     "name": "Klipper THC e.V."
+    }
+   },
+   "berichte": "data/tennis/berichte/sommer-2026.json",
+   "aktuell": false
+  },
+  {
+   "name": "Winter 2025/2026",
+   "beginn": "2025-11-08",
+   "vereine": {
+    "17902": {
+     "datei": "data/tennis/17902/winter-2025-2026.json",
+     "stand": "2026-12-15T10:41:45+00:00",
+     "name": "Klipper THC e.V."
+    }
+   },
+   "berichte": "data/tennis/berichte/winter-2025-2026.json",
+   "aktuell": false
+  }
+ ]
+}

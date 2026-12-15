@@ -1,0 +1,725 @@
+{
+ "stand": "2026-12-15T10:41:24+00:00",
+ "vereine": [
+  {
+   "id": "45851",
+   "name": "Airbus Operation GmbH",
+   "nr": "903207",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27225",
+   "name": "Altrahlstedter Männerturnverein von 1893 e. V.",
+   "nr": "02022",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "45871",
+   "name": "Aurubis",
+   "nr": "903405",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "45873",
+   "name": "Berenberg",
+   "nr": "901256",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "45811",
+   "name": "Betriebssportverband Hamburg e.V.",
+   "nr": "901000",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27201",
+   "name": "Bramfelder SV e.V.",
+   "nr": "01003",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27231",
+   "name": "Buxtehuder TC Rot-Weiß e.V.",
+   "nr": "03001",
+   "ort": "Buxtehude"
+  },
+  {
+   "id": "17890",
+   "name": "Der Club an der Alster e.V.",
+   "nr": "04004",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "47391",
+   "name": "Deutscher Tennis Bund",
+   "nr": "901620",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "47411",
+   "name": "Deutscher Tennis Bund e.V.",
+   "nr": "901666",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "45876",
+   "name": "DNV",
+   "nr": "902203",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "59911",
+   "name": "DTB-Padel",
+   "nr": "901667",
+   "ort": "-"
+  },
+  {
+   "id": "45901",
+   "name": "Energie SV Hamburg e.V.",
+   "nr": "902440",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17891",
+   "name": "ETV Eimsbüttel e.V.",
+   "nr": "04005",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17888",
+   "name": "Farmsener TV e.V.",
+   "nr": "02009",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "45879",
+   "name": "Flughafen Hamburg GmbH",
+   "nr": "902010",
+   "ort": "-"
+  },
+  {
+   "id": "60051",
+   "name": "Führungs Akademie der Bundeswehr",
+   "nr": "954805",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17893",
+   "name": "Großflottbeker THGC e.V.",
+   "nr": "04010",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "57992",
+   "name": "HafenCity Tennis Academy",
+   "nr": "952465",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "57991",
+   "name": "HafenCity Tennis Academy",
+   "nr": "952465",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "57971",
+   "name": "HafenCity Tennis Akademy",
+   "nr": "952465",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "57611",
+   "name": "Hamburg HafenCity FC e.V.",
+   "nr": "04008",
+   "ort": "-"
+  },
+  {
+   "id": "56551",
+   "name": "Hamburg Tennis Pearls e.V.",
+   "nr": "02003",
+   "ort": "-"
+  },
+  {
+   "id": "61231",
+   "name": "Hamburger Pickleball Club e.V.",
+   "nr": "02023",
+   "ort": "-"
+  },
+  {
+   "id": "17894",
+   "name": "Hamburger Polo Club e.V.",
+   "nr": "04012",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17895",
+   "name": "Hamburger SV e.V.",
+   "nr": "01010",
+   "ort": "Norderstedt"
+  },
+  {
+   "id": "45883",
+   "name": "Hapag-Lloyd AG",
+   "nr": "902424",
+   "ort": "-"
+  },
+  {
+   "id": "17896",
+   "name": "Harburger SC e.V.",
+   "nr": "03006",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17898",
+   "name": "Harburger TuHC in TS Harburg e. V.",
+   "nr": "03007",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17897",
+   "name": "Harburger Turnerbund v. 1865 e.V.",
+   "nr": "03008",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27207",
+   "name": "Harvestehuder THC e.V.",
+   "nr": "01012",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17899",
+   "name": "Hausbruch-Neugrabener Turnerschaft von 1911 e.V.",
+   "nr": "03009",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "45885",
+   "name": "HEK",
+   "nr": "902420",
+   "ort": "-"
+  },
+  {
+   "id": "45886",
+   "name": "HHLA Bukai",
+   "nr": "904807",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27221",
+   "name": "HT16 Hammer Park e.V.",
+   "nr": "02012",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "34751",
+   "name": "HT16 Öjendorf e.V.",
+   "nr": "02013",
+   "ort": "-"
+  },
+  {
+   "id": "17863",
+   "name": "HTC Blumenau e.V.",
+   "nr": "01002",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17902",
+   "name": "Klipper THC e.V.",
+   "nr": "02016",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "45884",
+   "name": "Körber Sport (ehem.Hauni Maschinenbau AG)",
+   "nr": "902429",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27209",
+   "name": "Lemsahler SV e.V.",
+   "nr": "01018",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "45888",
+   "name": "Lufthansa SV",
+   "nr": "903016",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17904",
+   "name": "Marienthaler THC e.V.",
+   "nr": "02017",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "51971",
+   "name": "Netfonds",
+   "nr": "903219",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27237",
+   "name": "Neugrabener TC e.V.",
+   "nr": "03014",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27210",
+   "name": "Niendorfer TSV e.V.",
+   "nr": "01019",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "45889",
+   "name": "Norddeutscher Rundfunk",
+   "nr": "903406",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27196",
+   "name": "Othmarscher TC e.V.",
+   "nr": "04014",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "45890",
+   "name": "Otto GmbH",
+   "nr": "903609",
+   "ort": "-"
+  },
+  {
+   "id": "27208",
+   "name": "Pro Tennis Hamburg",
+   "nr": "01014",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27197",
+   "name": "Pöseldorfer Club e.V.",
+   "nr": "04015",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17907",
+   "name": "Rahlstedter HTC e.V.",
+   "nr": "02021",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "52172",
+   "name": "Rene Nicklisch dazugehören e. V.",
+   "nr": "01020",
+   "ort": "-"
+  },
+  {
+   "id": "17908",
+   "name": "SC Alstertal-Langenhorn e.V.",
+   "nr": "01016",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17909",
+   "name": "SC Condor e.V.",
+   "nr": "02007",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17910",
+   "name": "SC Poppenbüttel e.V.",
+   "nr": "01021",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27213",
+   "name": "SC Sperber e.V.",
+   "nr": "01025",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27199",
+   "name": "SC Union 03 e.V.",
+   "nr": "04019",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17911",
+   "name": "SC Victoria Hamburg e.V.",
+   "nr": "04020",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17912",
+   "name": "Schenefelder TC e.V.",
+   "nr": "04018",
+   "ort": "Schenefeld"
+  },
+  {
+   "id": "45872",
+   "name": "SG Beiersdorf e.V.",
+   "nr": "901213",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "45896",
+   "name": "SG Stern - Mercedes-Benz AG",
+   "nr": "904608",
+   "ort": "-"
+  },
+  {
+   "id": "45893",
+   "name": "Sharp Electronics GmbH",
+   "nr": "904232",
+   "ort": "-"
+  },
+  {
+   "id": "45894",
+   "name": "Siemens AG",
+   "nr": "904207",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "45833",
+   "name": "Smart Blue Club Nord (ehem. IBM club)",
+   "nr": "902600",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17914",
+   "name": "Spielvereinigung Blankenese von 1903 e.V.",
+   "nr": "04002",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27232",
+   "name": "Spielvereinigung Este 06/70 e.V.",
+   "nr": "03002",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27230",
+   "name": "Sportpark Öjendorf",
+   "nr": "02032",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27203",
+   "name": "Sportverein Grün-Weiß Eimsbüttel von 1901 e.V.",
+   "nr": "01006",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "47331",
+   "name": "Still",
+   "nr": "9054605",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17874",
+   "name": "SV Grün-Weiss Harburg e.V.",
+   "nr": "03005",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17915",
+   "name": "SV Halstenbek-Rellingen e.V.",
+   "nr": "04011",
+   "ort": "Halstenbek"
+  },
+  {
+   "id": "27195",
+   "name": "SV Lurup e.V.",
+   "nr": "04013",
+   "ort": "Hamburg (über Eidelstedter Weg in 22869 Schenefeld)"
+  },
+  {
+   "id": "45895",
+   "name": "SV Signal Iduna",
+   "nr": "902601",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17877",
+   "name": "SV St. Georg e.V. + SG HT16 / St. Georg bei H+D",
+   "nr": "02024",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27235",
+   "name": "SV Wilhelmsburg von 1888 e.V.",
+   "nr": "03011",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27218",
+   "name": "T. C. ASPRIA e.V.",
+   "nr": "01032",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27190",
+   "name": "TC Blankenese e.V.",
+   "nr": "04003",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "45874",
+   "name": "TC Blau - Gelb Hamburg e.V.",
+   "nr": "901224",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17880",
+   "name": "TC Blau Weiß Lohbrügge e.V.",
+   "nr": "02004",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27202",
+   "name": "TC Eichenhof v. 1980 e.V.",
+   "nr": "01005",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17816",
+   "name": "TC Groß-Borstel e.V.",
+   "nr": "01008",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27236",
+   "name": "TC Langenbektal e.V.",
+   "nr": "03012",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17842",
+   "name": "TC Langenhorn e.V.",
+   "nr": "01017",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27191",
+   "name": "TC Rolandsmühle im SVE",
+   "nr": "04006",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17844",
+   "name": "TC Vier Jahreszeiten e.V.",
+   "nr": "04021",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17883",
+   "name": "TC Wedel e.V.",
+   "nr": "04022",
+   "ort": "Wedel"
+  },
+  {
+   "id": "45899",
+   "name": "Tchibo",
+   "nr": "904801",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "45900",
+   "name": "Tennis - Erfüllung",
+   "nr": "901407",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27215",
+   "name": "Tennis Club Racket Inn Hamburg e.V.",
+   "nr": "01027",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17818",
+   "name": "Tennis Park Witthöft e.V.",
+   "nr": "02015",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27192",
+   "name": "Tennisclub Ellerbek e.V.",
+   "nr": "04007",
+   "ort": "Ellerbek"
+  },
+  {
+   "id": "57791",
+   "name": "Tennisgesellschaft Düsternbrook e.V.",
+   "nr": "02000",
+   "ort": "Kiel"
+  },
+  {
+   "id": "58011",
+   "name": "tesa-SG Beiersdorf",
+   "nr": "911213",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27200",
+   "name": "TG Bergstedt-Wensenbalken im SV Bergstedt",
+   "nr": "01001",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27220",
+   "name": "TG Elbe-Bille e.V.",
+   "nr": "02008",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17825",
+   "name": "TG Heimfeld e.V.",
+   "nr": "03010",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17828",
+   "name": "THC Altona-Bahrenfeld e.V.",
+   "nr": "04001",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27204",
+   "name": "THC am Forsthof e.V.",
+   "nr": "01007",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17831",
+   "name": "THC von Horn und Hamm e.V. im Stadtpark",
+   "nr": "01013",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27198",
+   "name": "THCC Rot-Gelb Hamburg e.V.",
+   "nr": "04017",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17843",
+   "name": "THK Rissen e.V.",
+   "nr": "04016",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27188",
+   "name": "TSC Viktoria-Wilhelmsburg e.V.",
+   "nr": "03019",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "59231",
+   "name": "TSC Wellingsbüttel von 1937 e.V.",
+   "nr": "01015",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17833",
+   "name": "TSG Bergedorf e.V.",
+   "nr": "02001",
+   "ort": "Wentorf"
+  },
+  {
+   "id": "17834",
+   "name": "TSV Duwo 08 e.V.",
+   "nr": "01004",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "41271",
+   "name": "TSV Over-Bullenhausen",
+   "nr": "03021",
+   "ort": "Seevetal"
+  },
+  {
+   "id": "27212",
+   "name": "TSV Sasel e.V.",
+   "nr": "01024",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27229",
+   "name": "TSV Wandsetal e.V.",
+   "nr": "02031",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17836",
+   "name": "TTK Sachsenwald e.V.",
+   "nr": "02025",
+   "ort": "Wohltorf"
+  },
+  {
+   "id": "17862",
+   "name": "Tus Berne e.V. Tennisabteilung",
+   "nr": "02002",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27233",
+   "name": "TuS Finkenwerder e.V.",
+   "nr": "03003",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17857",
+   "name": "TuS Hamburg r.V.",
+   "nr": "02026",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27234",
+   "name": "TV Fischbek e.V.",
+   "nr": "03004",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17840",
+   "name": "TV Gut Heil Billstedt e.V.",
+   "nr": "02011",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27224",
+   "name": "TV Ostende e.V.",
+   "nr": "02019",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17839",
+   "name": "Uhlenhorster Hockey - Club e.V.",
+   "nr": "01028",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "42311",
+   "name": "Walddörfer Sportverein v. 1924 e.V.",
+   "nr": "02027",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17867",
+   "name": "Walddörfer THC e.V.",
+   "nr": "02029",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "27228",
+   "name": "Wandsbeker TSV Concordia e.V.",
+   "nr": "02030",
+   "ort": "Hamburg"
+  },
+  {
+   "id": "17878",
+   "name": "Winterhude-Eppendorfer Turnverein von 1880 e.V.",
+   "nr": "04023",
+   "ort": "Hamburg"
+  }
+ ]
+}

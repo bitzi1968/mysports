@@ -1,0 +1,10074 @@
+{
+ "12445343": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Dallmeyer, Marc",
+      "id": null,
+      "lk": "4,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Bartels, Dirk",
+      "id": null,
+      "lk": "5,7"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:3"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Wenzel, Marc",
+      "id": null,
+      "lk": "5,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Poppelbaum, Oliver",
+      "id": null,
+      "lk": "11,1"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:3"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Langner, Nils",
+      "id": null,
+      "lk": "6,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Tretau, Dr. Philip",
+      "id": null,
+      "lk": "13,9"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Reinsperger, Stefan",
+      "id": null,
+      "lk": "17,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Otto, Alexander",
+      "id": null,
+      "lk": "15,2"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:3"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Dallmeyer, Marc",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Langner, Nils",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Poppelbaum, Oliver",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Tretau, Dr. Philip",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Wenzel, Marc",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Reinsperger, Stefan",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Bartels, Dirk",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Otto, Alexander",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "6:1",
+     "10:8"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12538451": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Klena, Olaf",
+      "id": "NU2533418",
+      "lk": "18,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Werz, Sigmar",
+      "id": "NU1762246",
+      "lk": "13,8"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "1:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Terani, Djalal",
+      "id": "NU3111477",
+      "lk": "19,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Behrend, Reinhard",
+      "id": "NU606899",
+      "lk": "14,4"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:7",
+     "10:5"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Dürmann, Ronald",
+      "id": "NU1510380",
+      "lk": "21,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Geissler, Thomas",
+      "id": "NU612608",
+      "lk": "15,2"
+     }
+    ],
+    "saetze": [
+     "0:6",
+     "0:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Sommer, Axel",
+      "id": "NU3179973",
+      "lk": "22,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Breede, Knut",
+      "id": "NU612607",
+      "lk": "23,5"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "7:6"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Klena, Olaf",
+      "id": "NU2533418",
+      "lk": ""
+     },
+     {
+      "name": "Dürmann, Ronald",
+      "id": "NU1510380",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Werz, Sigmar",
+      "id": "NU1762246",
+      "lk": ""
+     },
+     {
+      "name": "Behrend, Reinhard",
+      "id": "NU606899",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "0:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Terani, Djalal",
+      "id": "NU3111477",
+      "lk": ""
+     },
+     {
+      "name": "Sommer, Axel",
+      "id": "NU3179973",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Geissler, Thomas",
+      "id": "NU612608",
+      "lk": ""
+     },
+     {
+      "name": "Breede, Knut",
+      "id": "NU612607",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "7:5",
+     "6:7",
+     "11:9"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537435": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Sandstede, Heike",
+      "id": "NU613149",
+      "lk": "6,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Hieronimus, Heidi",
+      "id": "NU599706",
+      "lk": "13,5"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Düwel-Steps, Katrin",
+      "id": "NU607716",
+      "lk": "7,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Brandes, Carolin",
+      "id": "NU2073684",
+      "lk": "16,2"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Kearsley, Katrin",
+      "id": "NU613230",
+      "lk": "10,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Wildermuth, Kristina",
+      "id": "NU2743953",
+      "lk": "16,2"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Schmedding, Silke",
+      "id": "NU608705",
+      "lk": "11,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "König, Ina",
+      "id": "NU2935667",
+      "lk": "17,0"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:1"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Düwel-Steps, Katrin",
+      "id": "NU607716",
+      "lk": ""
+     },
+     {
+      "name": "Otto, Dorit",
+      "id": "NU600676",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Hieronimus, Heidi",
+      "id": "NU599706",
+      "lk": ""
+     },
+     {
+      "name": "König, Ina",
+      "id": "NU2935667",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:3"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Kearsley, Katrin",
+      "id": "NU613230",
+      "lk": ""
+     },
+     {
+      "name": "Schmedding, Silke",
+      "id": "NU608705",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Brandes, Carolin",
+      "id": "NU2073684",
+      "lk": ""
+     },
+     {
+      "name": "Wildermuth, Kristina",
+      "id": "NU2743953",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "3:6"
+    ],
+    "mp": "0:1"
+   }
+  ]
+ },
+ "12538334": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Schmeil, Oliver",
+      "id": "NU596609",
+      "lk": "11,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Polensky, Marcus Peter",
+      "id": "NU612577",
+      "lk": "14,8"
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Starck, Volker",
+      "id": "NU2241246",
+      "lk": "15,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Lindloff, Oliver",
+      "id": "NU600998",
+      "lk": "17,7"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Pries, Jan",
+      "id": "NU596635",
+      "lk": "16,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schmidt-Engelbertz, Dirk",
+      "id": "NU1762247",
+      "lk": "18,6"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:4"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Hettwer, Christoph",
+      "id": "NU596644",
+      "lk": "17,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Dr.Humsi, Maik",
+      "id": "NU1546947",
+      "lk": "20,3"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "6:3",
+     "5:10"
+    ],
+    "mp": "0:1"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Schmeil, Oliver",
+      "id": "NU596609",
+      "lk": ""
+     },
+     {
+      "name": "Starck, Volker",
+      "id": "NU2241246",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Polensky, Marcus Peter",
+      "id": "NU612577",
+      "lk": ""
+     },
+     {
+      "name": "Lindloff, Oliver",
+      "id": "NU600998",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "1:6",
+     "7:10"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Pries, Jan",
+      "id": "NU596635",
+      "lk": ""
+     },
+     {
+      "name": "Hettwer, Christoph",
+      "id": "NU596644",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schmidt-Engelbertz, Dirk",
+      "id": "NU1762247",
+      "lk": ""
+     },
+     {
+      "name": "Dr.Humsi, Maik",
+      "id": "NU1546947",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "6:0",
+     "6:10"
+    ],
+    "mp": "0:1"
+   }
+  ]
+ },
+ "12538034": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Helms, Gunnar",
+      "id": "NU604492",
+      "lk": "11,9"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Hegyi, Christoph AUT",
+      "id": "NU2035222",
+      "lk": "6,5"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Streitel, Michael",
+      "id": "NU1838064",
+      "lk": "12,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Rabe, Björn",
+      "id": "NU2825374",
+      "lk": "16,7"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Junghans, Florian",
+      "id": "NU2753093",
+      "lk": "15,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Azhar, Daniel James GBR*",
+      "id": "NU3071033",
+      "lk": "17,6"
+     }
+    ],
+    "saetze": [
+     "7:6",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Quast, Florian",
+      "id": "NU3403392",
+      "lk": "18,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schiemann, Stefan",
+      "id": "NU2674647",
+      "lk": "20,6"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:0"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Helms, Gunnar",
+      "id": "NU604492",
+      "lk": ""
+     },
+     {
+      "name": "Raible, Max",
+      "id": "NU608692",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Hegyi, Christoph AUT",
+      "id": "NU2035222",
+      "lk": ""
+     },
+     {
+      "name": "Azhar, Daniel James GBR*",
+      "id": "NU3071033",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "7:6",
+     "10:8"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Streitel, Michael",
+      "id": "NU1838064",
+      "lk": ""
+     },
+     {
+      "name": "Quast, Florian",
+      "id": "NU3403392",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Rabe, Björn",
+      "id": "NU2825374",
+      "lk": ""
+     },
+     {
+      "name": "Schiemann, Stefan",
+      "id": "NU2674647",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:2"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537934": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Grafe, Olaf",
+      "id": "NU3234624",
+      "lk": "23,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Pagenkemper, Florian",
+      "id": "NU2354934",
+      "lk": "18,1"
+     }
+    ],
+    "saetze": [
+     "0:6",
+     "1:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Pengel, Bastian",
+      "id": "NU616630",
+      "lk": "24,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Hoffmann, Oliver",
+      "id": "NU3059536",
+      "lk": "19,2"
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "0:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Bödiker, Manuel",
+      "id": "NU3507885",
+      "lk": "24,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Greese, Dix Moritz",
+      "id": "NU3267238",
+      "lk": "20,1"
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "4:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Spieler/in nicht anwesend k.A.* (-3)",
+      "id": "NU",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Hollstein, Mirko",
+      "id": "NU591718",
+      "lk": "22,3"
+     }
+    ],
+    "saetze": [],
+    "mp": "0:1"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Grafe, Olaf",
+      "id": "NU3234624",
+      "lk": ""
+     },
+     {
+      "name": "Pengel, Bastian",
+      "id": "NU616630",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Pagenkemper, Florian",
+      "id": "NU2354934",
+      "lk": ""
+     },
+     {
+      "name": "Hoffmann, Oliver",
+      "id": "NU3059536",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:7",
+     "6:2",
+     "2:10"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Schlieckmann, Martin",
+      "id": "NO350166",
+      "lk": ""
+     },
+     {
+      "name": "Bödiker, Manuel",
+      "id": "NU3507885",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Greese, Dix Moritz",
+      "id": "NU3267238",
+      "lk": ""
+     },
+     {
+      "name": "Hollstein, Mirko",
+      "id": "NU591718",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "7:6",
+     "6:4"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12538363": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Poppelbaum, Oliver",
+      "id": "NU594899",
+      "lk": "11,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Franke, Oliver (5, LK8,4)",
+      "id": "NO489270",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "2:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Starcke, Michael",
+      "id": "NU2455129",
+      "lk": "11,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schleusner, Ralf",
+      "id": "NU2241505",
+      "lk": "8,8"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Humbert, Martin",
+      "id": "NU607724",
+      "lk": "15,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schröder, Andre",
+      "id": "NU608455",
+      "lk": "12,8"
+     }
+    ],
+    "saetze": [
+     "3:6",
+     "4:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Otto, Alexander",
+      "id": "NU594924",
+      "lk": "15,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Stenglein, Michael",
+      "id": "NU606194",
+      "lk": "17,2"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:1"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Starcke, Michael",
+      "id": "NU2455129",
+      "lk": ""
+     },
+     {
+      "name": "Humbert, Martin",
+      "id": "NU607724",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schleusner, Ralf",
+      "id": "NU2241505",
+      "lk": ""
+     },
+     {
+      "name": "Schröder, Andre",
+      "id": "NU608455",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "3:6",
+     "2:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Poppelbaum, Oliver",
+      "id": "NU594899",
+      "lk": ""
+     },
+     {
+      "name": "Otto, Alexander",
+      "id": "NU594924",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Stenglein, Michael",
+      "id": "NU606194",
+      "lk": ""
+     },
+     {
+      "name": "Bentien, Andreas",
+      "id": "NU607978",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:0"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537441": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Kuschur, Mirja",
+      "id": "NU3281567",
+      "lk": "22,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Knoth, Rena",
+      "id": "NU2105838",
+      "lk": "16,0"
+     }
+    ],
+    "saetze": [
+     "1:6",
+     "2:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Engel, Zane",
+      "id": "NU3336981",
+      "lk": "22,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Woo, Naby",
+      "id": "NU2105845",
+      "lk": "19,8"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "5:7"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "von Pelchrzim, Inga",
+      "id": "NU3337231",
+      "lk": "23,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Steinhardt, Barbara",
+      "id": "NU1032421",
+      "lk": "21,5"
+     }
+    ],
+    "saetze": [
+     "5:7",
+     "6:4",
+     "10:8"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Steeger, Livia",
+      "id": "NU3559467",
+      "lk": "24,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Deutsch, Petra",
+      "id": "NU605136",
+      "lk": "22,5"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:2"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Kuschur, Mirja",
+      "id": "NU3281567",
+      "lk": ""
+     },
+     {
+      "name": "von Pelchrzim, Inga",
+      "id": "NU3337231",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Glockemann, Maren",
+      "id": "NU2878088",
+      "lk": ""
+     },
+     {
+      "name": "Woo, Naby",
+      "id": "NU2105845",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "1:6",
+     "6:4",
+     "13:11"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Engel, Zane",
+      "id": "NU3336981",
+      "lk": ""
+     },
+     {
+      "name": "Steeger, Livia",
+      "id": "NU3559467",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Knoth, Rena",
+      "id": "NU2105838",
+      "lk": ""
+     },
+     {
+      "name": "Steinhardt, Barbara",
+      "id": "NU1032421",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:2"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12538267": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Petersen, Martin Christian",
+      "id": "NU612606",
+      "lk": "11,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Rottmann, Ralf",
+      "id": "NU612966",
+      "lk": "18,6"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:4"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Behrend, Reinhard",
+      "id": "NU606899",
+      "lk": "14,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Hake, Jörg",
+      "id": "NU599484",
+      "lk": "20,4"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:4"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Geissler, Thomas",
+      "id": "NU612608",
+      "lk": "15,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Thomsen, Stefan",
+      "id": "NU602713",
+      "lk": "21,4"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Walther, Joachim",
+      "id": "NU612870",
+      "lk": "23,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Radtke, Holger",
+      "id": "NU612566",
+      "lk": "23,2"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:1"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Petersen, Martin Christian",
+      "id": "NU612606",
+      "lk": ""
+     },
+     {
+      "name": "Geissler, Thomas",
+      "id": "NU612608",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Hake, Jörg",
+      "id": "NU599484",
+      "lk": ""
+     },
+     {
+      "name": "Thomsen, Stefan",
+      "id": "NU602713",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Behrend, Reinhard",
+      "id": "NU606899",
+      "lk": ""
+     },
+     {
+      "name": "Kranefuß, Michael",
+      "id": "NU608723",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Rottmann, Ralf",
+      "id": "NU612966",
+      "lk": ""
+     },
+     {
+      "name": "Radtke, Holger",
+      "id": "NU612566",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:0"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12538393": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Tretau, Dr. Philip",
+      "id": "NU1840863",
+      "lk": "13,9"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Strohmenger, Michael",
+      "id": "NU2715764",
+      "lk": "16,1"
+     }
+    ],
+    "saetze": [
+     "6:7",
+     "7:5",
+     "7:10"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Schmidt-Engelbertz, Dirk",
+      "id": "NU1762247",
+      "lk": "18,6"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Herold, Oliver",
+      "id": "NU1073367",
+      "lk": "17,3"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "2:6",
+     "10:7"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "von Buchwaldt, Andreas",
+      "id": "NU1786442",
+      "lk": "20,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Sengpiel, Frank",
+      "id": "NU612753",
+      "lk": "17,9"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Dr.Humsi, Maik",
+      "id": "NU1546947",
+      "lk": "20,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Legler, Dirk",
+      "id": "NU2634997",
+      "lk": "18,8"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "3:6"
+    ],
+    "mp": "0:1"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Tretau, Dr. Philip",
+      "id": "NU1840863",
+      "lk": ""
+     },
+     {
+      "name": "Schmidt-Engelbertz, Dirk",
+      "id": "NU1762247",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Strohmenger, Michael",
+      "id": "NU2715764",
+      "lk": ""
+     },
+     {
+      "name": "Legler, Dirk",
+      "id": "NU2634997",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:3"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "von Buchwaldt, Andreas",
+      "id": "NU1786442",
+      "lk": ""
+     },
+     {
+      "name": "Dr.Humsi, Maik",
+      "id": "NU1546947",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Herold, Oliver",
+      "id": "NU1073367",
+      "lk": ""
+     },
+     {
+      "name": "Tange, Benjamin",
+      "id": "NU1927823",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "7:5",
+     "6:1"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537399": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Düwel-Steps, Katrin",
+      "id": "NU607716",
+      "lk": "7,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Kamusella, Ria",
+      "id": "NU602930",
+      "lk": "15,9"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Kearsley, Katrin",
+      "id": "NU613230",
+      "lk": "10,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Farin, Josefine",
+      "id": "NU605238",
+      "lk": "16,5"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Warnholtz, Ute",
+      "id": "NU607053",
+      "lk": "12,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schwinke, Gudrun",
+      "id": "NO487495",
+      "lk": "18,1"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Raulf, Silke",
+      "id": "NU2972688",
+      "lk": "13,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Christensen, Anke",
+      "id": "NU2711262",
+      "lk": "18,4"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:0"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Düwel-Steps, Katrin",
+      "id": "NU607716",
+      "lk": ""
+     },
+     {
+      "name": "Warnholtz, Ute",
+      "id": "NU607053",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Kamusella, Ria",
+      "id": "NU602930",
+      "lk": ""
+     },
+     {
+      "name": "Farin, Josefine",
+      "id": "NU605238",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Kearsley, Katrin",
+      "id": "NU613230",
+      "lk": ""
+     },
+     {
+      "name": "Raulf, Silke",
+      "id": "NU2972688",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schwinke, Gudrun",
+      "id": "NO487495",
+      "lk": ""
+     },
+     {
+      "name": "Christensen, Anke",
+      "id": "NU2711262",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:2"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12445317": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Aquilina, Tony",
+      "id": null,
+      "lk": "8,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Bartels, Dirk",
+      "id": null,
+      "lk": "5,7"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "4:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Renner, Michael",
+      "id": null,
+      "lk": "10,9"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Osebold, Volker",
+      "id": null,
+      "lk": "7,0"
+     }
+    ],
+    "saetze": [
+     "0:6",
+     "0:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Hansen, Jens",
+      "id": null,
+      "lk": "11,9"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Starcke, Michael",
+      "id": null,
+      "lk": "11,7"
+     }
+    ],
+    "saetze": [
+     "0:6",
+     "0:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Suren, Malte",
+      "id": null,
+      "lk": "13,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Streitel, Michael",
+      "id": null,
+      "lk": "12,3"
+     }
+    ],
+    "saetze": [
+     "1:6",
+     "3:6"
+    ],
+    "mp": "0:1"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Aquilina, Tony",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Renner, Michael",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Bartels, Dirk",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Osebold, Volker",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "1:6",
+     "1:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Hansen, Jens",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Sohn, Andreas",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Seidel, Lars",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Streitel, Michael",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:1"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537980": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Breuer, Andreas",
+      "id": "NU2428114",
+      "lk": "19,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Andronaco, Florian",
+      "id": "NU2329749",
+      "lk": "21,6"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "6:3",
+     "3:10"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Greese, Dix Moritz",
+      "id": "NU3267238",
+      "lk": "20,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Lind, Daniel",
+      "id": "NU2979390",
+      "lk": "22,0"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Schröder, Hubertus",
+      "id": "NU3404923",
+      "lk": "20,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Eckstein, Philipp",
+      "id": "NU2800090",
+      "lk": "23,0"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Hollstein, Mirko",
+      "id": "NU591718",
+      "lk": "22,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Post, Axel",
+      "id": "NU3201420",
+      "lk": "24,2"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:3"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Breuer, Andreas",
+      "id": "NU2428114",
+      "lk": ""
+     },
+     {
+      "name": "Schröder, Hubertus",
+      "id": "NU3404923",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Andronaco, Florian",
+      "id": "NU2329749",
+      "lk": ""
+     },
+     {
+      "name": "Eckstein, Philipp",
+      "id": "NU2800090",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:7",
+     "6:2",
+     "7:10"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Greese, Dix Moritz",
+      "id": "NU3267238",
+      "lk": ""
+     },
+     {
+      "name": "Gerhardt, Torsten",
+      "id": "WF18394",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Lind, Daniel",
+      "id": "NU2979390",
+      "lk": ""
+     },
+     {
+      "name": "Post, Axel",
+      "id": "NU3201420",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:1"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537408": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Düwel-Steps, Katrin",
+      "id": "NU607716",
+      "lk": "7,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Todtmann, Wiebke",
+      "id": "NU2732653",
+      "lk": "14,3"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Kearsley, Katrin",
+      "id": "NU613230",
+      "lk": "10,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Ruppelt, Anina",
+      "id": "NU589107",
+      "lk": "14,4"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "7:6"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Warnholtz, Ute",
+      "id": "NU607053",
+      "lk": "12,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Kupka, Carolin",
+      "id": "NU2241966",
+      "lk": "16,4"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Otto, Dorit",
+      "id": "NU600676",
+      "lk": "21,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Balcar, Kristina",
+      "id": "NU712953",
+      "lk": "16,6"
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:4"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Düwel-Steps, Katrin",
+      "id": "NU607716",
+      "lk": ""
+     },
+     {
+      "name": "Otto, Dorit",
+      "id": "NU600676",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Todtmann, Wiebke",
+      "id": "NU2732653",
+      "lk": ""
+     },
+     {
+      "name": "Balcar, Kristina",
+      "id": "NU712953",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Kearsley, Katrin",
+      "id": "NU613230",
+      "lk": ""
+     },
+     {
+      "name": "Warnholtz, Ute",
+      "id": "NU607053",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Ruppelt, Anina",
+      "id": "NU589107",
+      "lk": ""
+     },
+     {
+      "name": "Kupka, Carolin",
+      "id": "NU2241966",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:1"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12538262": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Söffker, Tim",
+      "id": "NU595256",
+      "lk": "6,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Mörl, Martin",
+      "id": "NO498022",
+      "lk": "11,4"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "7:6"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Schmeil, Oliver",
+      "id": "NU596609",
+      "lk": "11,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Tretau, Dr. Philip",
+      "id": "NU1840863",
+      "lk": "13,9"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "4:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Bagusat, Claus-Dietmar",
+      "id": "NU596335",
+      "lk": "11,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Behrend, Reinhard",
+      "id": "NU606899",
+      "lk": "14,4"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Pries, Jan",
+      "id": "NU596635",
+      "lk": "16,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Steps, Ulf",
+      "id": "NU607721",
+      "lk": "22,6"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:1"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Söffker, Tim",
+      "id": "NU595256",
+      "lk": ""
+     },
+     {
+      "name": "Schmeil, Oliver",
+      "id": "NU596609",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Mörl, Martin",
+      "id": "NO498022",
+      "lk": ""
+     },
+     {
+      "name": "Tretau, Dr. Philip",
+      "id": "NU1840863",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Pries, Jan",
+      "id": "NU596635",
+      "lk": ""
+     },
+     {
+      "name": "Rieger, Florian",
+      "id": "NU2690279",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Behrend, Reinhard",
+      "id": "NU606899",
+      "lk": ""
+     },
+     {
+      "name": "Steps, Ulf",
+      "id": "NU607721",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:2"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12538073": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Hoffmann, Oliver",
+      "id": "NU3059536",
+      "lk": "19,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Höller, Nils",
+      "id": "NU1589244",
+      "lk": "19,8"
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "3:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Haumer, Fabian",
+      "id": "NU2990530",
+      "lk": "19,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Falke, Timo",
+      "id": "NU2161519",
+      "lk": "21,8"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "0:6",
+     "10:7"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Breuer, Andreas",
+      "id": "NU2428114",
+      "lk": "19,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Reinke, Nils",
+      "id": "NU1792644",
+      "lk": "25,0"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Gmelin, Ralf",
+      "id": "NU2993706",
+      "lk": "25,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Spieler/in nicht anwesend k.A.* (-3)",
+      "id": "NU",
+      "lk": ""
+     }
+    ],
+    "saetze": [],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Pagenkemper, Florian",
+      "id": "NU2354934",
+      "lk": ""
+     },
+     {
+      "name": "Breuer, Andreas",
+      "id": "NU2428114",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Höller, Nils",
+      "id": "NU1589244",
+      "lk": ""
+     },
+     {
+      "name": "Falke, Timo",
+      "id": "NU2161519",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "7:6",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Haumer, Fabian",
+      "id": "NU2990530",
+      "lk": ""
+     },
+     {
+      "name": "Gmelin, Ralf",
+      "id": "NU2993706",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Pursche, Thomas",
+      "id": "NU425172",
+      "lk": ""
+     },
+     {
+      "name": "Reinke, Nils",
+      "id": "NU1792644",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:2"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537452": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Hoffmann, Bettina SUI*",
+      "id": "NU2812726",
+      "lk": "11,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Versemann, Sandra",
+      "id": "NU599563",
+      "lk": "12,8"
+     }
+    ],
+    "saetze": [
+     "5:7",
+     "4:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Kühn, Isabel",
+      "id": "NU2782973",
+      "lk": "11,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Louis-Boysen, Christiane",
+      "id": "NU607024",
+      "lk": "16,0"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:3"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Ehlers, Sabine",
+      "id": "NU604652",
+      "lk": "15,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Pape, Carolina",
+      "id": "NU1076762",
+      "lk": "16,9"
+     }
+    ],
+    "saetze": [
+     "6:7",
+     "6:4",
+     "5:10"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Schmidt, Simone",
+      "id": "NU606848",
+      "lk": "16,6"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Behrend, Andrea",
+      "id": "NU606902",
+      "lk": "20,7"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:0"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Hoffmann, Bettina SUI*",
+      "id": "NU2812726",
+      "lk": ""
+     },
+     {
+      "name": "Ehlers, Sabine",
+      "id": "NU604652",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Versemann, Sandra",
+      "id": "NU599563",
+      "lk": ""
+     },
+     {
+      "name": "Pape, Carolina",
+      "id": "NU1076762",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:7",
+     "2:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Kühn, Isabel",
+      "id": "NU2782973",
+      "lk": ""
+     },
+     {
+      "name": "Kirsten, Daniela",
+      "id": "NU604761",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Louis-Boysen, Christiane",
+      "id": "NU607024",
+      "lk": ""
+     },
+     {
+      "name": "Ludolph, Katrin",
+      "id": "NU607023",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:3"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12445365": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Luft, Juri",
+      "id": null,
+      "lk": "8,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Brandt, Ralph (4, LK9,5)",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "1:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Haack, Olaf",
+      "id": null,
+      "lk": "11,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Mörl, Martin",
+      "id": null,
+      "lk": "11,4"
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Peters, Olaf",
+      "id": null,
+      "lk": "14,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Polensky, Marcus Peter",
+      "id": null,
+      "lk": "14,8"
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:4"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Vogelsang, Chris",
+      "id": null,
+      "lk": "21,9"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Steps, Ulf",
+      "id": null,
+      "lk": "22,6"
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:1"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Haack, Olaf",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Bode, Oliver",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Brandt, Ralph (4)",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Mörl, Martin",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Peters, Olaf",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Vogelsang, Chris",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Polensky, Marcus Peter (11)",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Steps, Ulf",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537214": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Hilger, Florence",
+      "id": "NU589557",
+      "lk": "18,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Versemann, Sandra",
+      "id": "NU599563",
+      "lk": "12,8"
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "3:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Rheinberger, Janine",
+      "id": "NU590200",
+      "lk": "19,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Pfeil, Alexandra",
+      "id": "NU2730955",
+      "lk": "14,4"
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "2:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Schwenn, Carola",
+      "id": "NU3116035",
+      "lk": "20,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Pape, Carolina",
+      "id": "NU1076762",
+      "lk": "16,9"
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "4:6",
+     "7:10"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Steffens, Andrea",
+      "id": "NU592574",
+      "lk": "24,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Gmelin, Sonja",
+      "id": "NU3046104",
+      "lk": "21,0"
+     }
+    ],
+    "saetze": [
+     "1:6",
+     "2:6"
+    ],
+    "mp": "0:1"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Hilger, Florence",
+      "id": "NU589557",
+      "lk": ""
+     },
+     {
+      "name": "Bigalke, Lorena",
+      "id": "NU593277",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Versemann, Sandra",
+      "id": "NU599563",
+      "lk": ""
+     },
+     {
+      "name": "Pape, Carolina",
+      "id": "NU1076762",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "5:7",
+     "1:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Schwenn, Carola",
+      "id": "NU3116035",
+      "lk": ""
+     },
+     {
+      "name": "Steffens, Andrea",
+      "id": "NU592574",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Glockemann, Maren",
+      "id": "NU2878088",
+      "lk": ""
+     },
+     {
+      "name": "Gmelin, Sonja",
+      "id": "NU3046104",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "5:7",
+     "10:3"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537442": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Lohse, Fynn Henryk",
+      "id": "NU1711414",
+      "lk": "2,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Werner, Jean-Pierre",
+      "id": "NU587229",
+      "lk": "3,0"
+     }
+    ],
+    "saetze": [
+     "7:5",
+     "6:3"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Cron, Jerome",
+      "id": "NO509853",
+      "lk": "5,6"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Breitenberger, Urs",
+      "id": "RP71754",
+      "lk": "2,7"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "3:6",
+     "12:10"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Hauschildt, Thorben",
+      "id": "NU585864",
+      "lk": "6,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Fugmann, Tim",
+      "id": "NO228861",
+      "lk": "3,7"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "5:7",
+     "10:8"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Hein, Louis",
+      "id": "NU1872008",
+      "lk": "11,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "von Hugo, Jakob",
+      "id": "NU2106205",
+      "lk": "7,5"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "6:1"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Lohse, Fynn Henryk",
+      "id": "NU1711414",
+      "lk": ""
+     },
+     {
+      "name": "Hein, Louis",
+      "id": "NU1872008",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Werner, Jean-Pierre (1)",
+      "id": "NU587229",
+      "lk": ""
+     },
+     {
+      "name": "Breitenberger, Urs",
+      "id": "RP71754",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "1:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Cron, Jerome",
+      "id": "NO509853",
+      "lk": ""
+     },
+     {
+      "name": "Hauschildt, Thorben",
+      "id": "NU585864",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Fugmann, Tim (5)",
+      "id": "NO228861",
+      "lk": ""
+     },
+     {
+      "name": "von Hugo, Jakob",
+      "id": "NU2106205",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "1:0"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537103": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Goschke, Janet",
+      "id": "NU2240542",
+      "lk": "10,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Versemann, Sandra",
+      "id": "NU599563",
+      "lk": "12,8"
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Grosse Brookhuis, Almuth",
+      "id": "NU2564626",
+      "lk": "16,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Raulf, Silke",
+      "id": "NU2972688",
+      "lk": "13,0"
+     }
+    ],
+    "saetze": [
+     "3:6",
+     "1:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Höpner, Kristin",
+      "id": "NU2041949",
+      "lk": "17,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Louis-Boysen, Christiane",
+      "id": "NU607024",
+      "lk": "16,0"
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Eckhoff, Martina",
+      "id": "NU608283",
+      "lk": "17,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Gmelin, Sonja",
+      "id": "NU3046104",
+      "lk": "21,0"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "6:3"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Goschke, Janet",
+      "id": "NU2240542",
+      "lk": ""
+     },
+     {
+      "name": "Grosse Brookhuis, Almuth",
+      "id": "NU2564626",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Versemann, Sandra",
+      "id": "NU599563",
+      "lk": ""
+     },
+     {
+      "name": "Raulf, Silke",
+      "id": "NU2972688",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "4:6",
+     "5:10"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Höpner, Kristin",
+      "id": "NU2041949",
+      "lk": ""
+     },
+     {
+      "name": "Eckhoff, Martina",
+      "id": "NU608283",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Louis-Boysen, Christiane",
+      "id": "NU607024",
+      "lk": ""
+     },
+     {
+      "name": "Gmelin, Sonja",
+      "id": "NU3046104",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "7:5",
+     "7:6"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12538435": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Helms, Gunnar",
+      "id": "NU604492",
+      "lk": "11,9"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Paulsen, Tim",
+      "id": "NU2242332",
+      "lk": "11,1"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Werz, Sigmar",
+      "id": "NU1762246",
+      "lk": "13,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Ojeda Echevarria, Francisco Miguel",
+      "id": "NU3262259",
+      "lk": "16,3"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:4"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Tretau, Dr. Philip",
+      "id": "NU1840863",
+      "lk": "13,9"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Gauer, Alf",
+      "id": "NU594239",
+      "lk": "17,5"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Adam, Stefan",
+      "id": "NU2562021",
+      "lk": "22,6"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Stoyke, Thomas",
+      "id": "NU612700",
+      "lk": "22,0"
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:0"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Helms, Gunnar",
+      "id": "NU604492",
+      "lk": ""
+     },
+     {
+      "name": "Tretau, Dr. Philip",
+      "id": "NU1840863",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Paulsen, Tim",
+      "id": "NU2242332",
+      "lk": ""
+     },
+     {
+      "name": "Gauer, Alf",
+      "id": "NU594239",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "7:5"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Werz, Sigmar",
+      "id": "NU1762246",
+      "lk": ""
+     },
+     {
+      "name": "Adam, Stefan",
+      "id": "NU2562021",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Martens, Jan",
+      "id": "NU612827",
+      "lk": ""
+     },
+     {
+      "name": "Stoyke, Thomas",
+      "id": "NU612700",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:4"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537773": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Wabitsch, Luke Jacob",
+      "id": "NU2533530",
+      "lk": "16,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Mutscher, Jan",
+      "id": "NU2125145",
+      "lk": "7,5"
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "0:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Schäfer, Tom",
+      "id": "NU2856428",
+      "lk": "19,9"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Mensing, Konstantin",
+      "id": "NU2101956",
+      "lk": "18,4"
+     }
+    ],
+    "saetze": [
+     "3:6",
+     "6:7"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Rehder, Oscar",
+      "id": "NU2089258",
+      "lk": "20,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Gerick, Tom",
+      "id": "NU604065",
+      "lk": "19,0"
+     }
+    ],
+    "saetze": [
+     "5:7",
+     "4:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Mai, Moritz",
+      "id": "NU593645",
+      "lk": "22,6"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Gillhoff, Johannes",
+      "id": "NU2884377",
+      "lk": "22,6"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "6:0"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Wabitsch, Luke Jacob",
+      "id": "NU2533530",
+      "lk": ""
+     },
+     {
+      "name": "Müller, Paul-Vincent",
+      "id": "NU2638409",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Mutscher, Jan",
+      "id": "NU2125145",
+      "lk": ""
+     },
+     {
+      "name": "Mensing, Konstantin",
+      "id": "NU2101956",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "3:6",
+     "2:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Schäfer, Tom",
+      "id": "NU2856428",
+      "lk": ""
+     },
+     {
+      "name": "Mai, Moritz",
+      "id": "NU593645",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Gerick, Tom",
+      "id": "NU604065",
+      "lk": ""
+     },
+     {
+      "name": "Gillhoff, Johannes",
+      "id": "NU2884377",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "0:6",
+     "10:5"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537944": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Pagenkemper, Florian",
+      "id": "NU2354934",
+      "lk": "18,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Höhn, Oliver (2, LK13,2)",
+      "id": "NU587368",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "1:6",
+     "4:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Greese, Dix Moritz",
+      "id": "NU3267238",
+      "lk": "20,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Witte, Christian",
+      "id": "NU3179069",
+      "lk": "15,8"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Hollstein, Mirko",
+      "id": "NU591718",
+      "lk": "22,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schmidt, Tim",
+      "id": "NU2308773",
+      "lk": "19,9"
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:7",
+     "3:10"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Brameier, Simon",
+      "id": "NU3646487",
+      "lk": "24,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Becker-Jostes, Stefan",
+      "id": "WF61871",
+      "lk": "20,0"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:1"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Pagenkemper, Florian",
+      "id": "NU2354934",
+      "lk": ""
+     },
+     {
+      "name": "Hollstein, Mirko",
+      "id": "NU591718",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Witte, Christian",
+      "id": "NU3179069",
+      "lk": ""
+     },
+     {
+      "name": "Evers, Roman",
+      "id": "NU2564137",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "3:6",
+     "6:3",
+     "13:15"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Greese, Dix Moritz",
+      "id": "NU3267238",
+      "lk": ""
+     },
+     {
+      "name": "Brameier, Simon",
+      "id": "NU3646487",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schmidt, Tim",
+      "id": "NU2308773",
+      "lk": ""
+     },
+     {
+      "name": "Becker-Jostes, Stefan",
+      "id": "WF61871",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:2"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12538228": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Mutscher, Axel",
+      "id": "NU948196",
+      "lk": "7,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Brandt, Ralph",
+      "id": "NU573496",
+      "lk": "9,5"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "3:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Sigwart, Torsten",
+      "id": "NU607903",
+      "lk": "16,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Petersen, Martin Christian",
+      "id": "NU612606",
+      "lk": "11,0"
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "2:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "v. Normann, Jens",
+      "id": "NU607849",
+      "lk": "16,9"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Geissler, Thomas",
+      "id": "NU612608",
+      "lk": "15,2"
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "4:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Weber, Thomas",
+      "id": "NU2055165",
+      "lk": "17,6"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Walther, Joachim",
+      "id": "NU612870",
+      "lk": "23,1"
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:2"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Mutscher, Axel",
+      "id": "NU948196",
+      "lk": ""
+     },
+     {
+      "name": "Sigwart, Torsten",
+      "id": "NU607903",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Geissler, Thomas",
+      "id": "NU612608",
+      "lk": ""
+     },
+     {
+      "name": "Walther, Joachim",
+      "id": "NU612870",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "7:5"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Weber, Thomas",
+      "id": "NU2055165",
+      "lk": ""
+     },
+     {
+      "name": "Hansen-Mittermeyer, Nils",
+      "id": "NU602040",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Petersen, Martin Christian",
+      "id": "NU612606",
+      "lk": ""
+     },
+     {
+      "name": "Kranefuß, Michael",
+      "id": "NU608723",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:4"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537937": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Helms, Gunnar",
+      "id": "NU604492",
+      "lk": "11,9"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Braun, Jan-Peter",
+      "id": "NO471718",
+      "lk": "10,8"
+     }
+    ],
+    "saetze": [
+     "3:6",
+     "4:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Streitel, Michael",
+      "id": "NU1838064",
+      "lk": "12,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Ehrhard, Michael",
+      "id": "NU590820",
+      "lk": "12,1"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Scheidecker, Lars",
+      "id": "HE198040",
+      "lk": "13,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Böttcher, Martin",
+      "id": "NU592513",
+      "lk": "17,1"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:3"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Quast, Florian",
+      "id": "NU3403392",
+      "lk": "18,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Mönkemeyer, Thomas",
+      "id": "NU592197",
+      "lk": "17,2"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:1"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Helms, Gunnar",
+      "id": "NU604492",
+      "lk": ""
+     },
+     {
+      "name": "Quast, Florian",
+      "id": "NU3403392",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Ehrhard, Michael",
+      "id": "NU590820",
+      "lk": ""
+     },
+     {
+      "name": "Mönkemeyer, Thomas",
+      "id": "NU592197",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Streitel, Michael",
+      "id": "NU1838064",
+      "lk": ""
+     },
+     {
+      "name": "Scheidecker, Lars",
+      "id": "HE198040",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Böttcher, Martin",
+      "id": "NU592513",
+      "lk": ""
+     },
+     {
+      "name": "Paweletz, Michail",
+      "id": "NU612594",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:0"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537440": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Wiesner, Onjira THA*",
+      "id": "NU3427431",
+      "lk": "22,6"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Knoth, Rena",
+      "id": "NU2105838",
+      "lk": "16,0"
+     }
+    ],
+    "saetze": [
+     "0:6",
+     "1:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Falke, Aenne",
+      "id": "NU2454992",
+      "lk": "24,6"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Woo, Naby",
+      "id": "NU2105845",
+      "lk": "19,8"
+     }
+    ],
+    "saetze": [
+     "0:6",
+     "2:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Wiemker, Yvonne",
+      "id": "NU3242117",
+      "lk": "24,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Frank, Katharina",
+      "id": "NU3305743",
+      "lk": "20,5"
+     }
+    ],
+    "saetze": [
+     "1:6",
+     "1:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Larsen Reicherz, Ann Birthe DEN",
+      "id": "NU3242121",
+      "lk": "25,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Klein, Ly",
+      "id": "NU3600449",
+      "lk": "24,1"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "6:3"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Falke, Aenne",
+      "id": "NU2454992",
+      "lk": ""
+     },
+     {
+      "name": "Wiemker, Yvonne",
+      "id": "NU3242117",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Knoth, Rena",
+      "id": "NU2105838",
+      "lk": ""
+     },
+     {
+      "name": "Frank, Katharina",
+      "id": "NU3305743",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "0:6",
+     "3:10"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Larsen Reicherz, Ann Birthe DEN",
+      "id": "NU3242121",
+      "lk": ""
+     },
+     {
+      "name": "Parey, Maja",
+      "id": "NU3242119",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Woo, Naby",
+      "id": "NU2105845",
+      "lk": ""
+     },
+     {
+      "name": "Klein, Ly",
+      "id": "NU3600449",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "1:6",
+     "7:5",
+     "8:10"
+    ],
+    "mp": "0:1"
+   }
+  ]
+ },
+ "12445079": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Rolfs, Niels",
+      "id": null,
+      "lk": "3,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schörner, Leo Kim",
+      "id": null,
+      "lk": "1,9"
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "2:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Melosch, Matthew",
+      "id": null,
+      "lk": "4,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Lohse, Fynn Henryk",
+      "id": null,
+      "lk": "2,8"
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "3:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Fichtenmeier, Jamie Luke",
+      "id": null,
+      "lk": "4,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Stephan, Bennet",
+      "id": null,
+      "lk": "3,8"
+     }
+    ],
+    "saetze": [
+     "5:7",
+     "6:2",
+     "10:5"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Hennings, Philip",
+      "id": null,
+      "lk": "4,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Hauschildt, Thorben",
+      "id": null,
+      "lk": "6,2"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "2:6"
+    ],
+    "mp": "0:1"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Rolfs, Niels",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Kudelka, Kenneth",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Stephan, Bennet",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Schörner, Leo Kim",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "3:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Fichtenmeier, Jamie Luke",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Melosch, Matthew",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Barth, Florian",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Lohse, Fynn Henryk",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:7",
+     "3:6"
+    ],
+    "mp": "0:1"
+   }
+  ]
+ },
+ "12537371": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Frank, Katharina",
+      "id": "NU3305743",
+      "lk": "20,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Rinne, Katharina",
+      "id": "NU2638163",
+      "lk": "17,3"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "4:6",
+     "10:7"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Steinhardt, Barbara",
+      "id": "NU1032421",
+      "lk": "21,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Löns, Enikö",
+      "id": "NU2926585",
+      "lk": "17,7"
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "5:7"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Herbst, Meike",
+      "id": "NU2101254",
+      "lk": "22,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schulze, Dorit",
+      "id": "NU2428092",
+      "lk": "19,3"
+     }
+    ],
+    "saetze": [
+     "7:5",
+     "4:6",
+     "10:4"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Klein, Ly",
+      "id": "NU3600449",
+      "lk": "24,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Scholz, Franziska",
+      "id": "NU2637988",
+      "lk": "20,9"
+     }
+    ],
+    "saetze": [
+     "0:6",
+     "0:6"
+    ],
+    "mp": "0:1"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Steinhardt, Barbara",
+      "id": "NU1032421",
+      "lk": ""
+     },
+     {
+      "name": "Herbst, Meike",
+      "id": "NU2101254",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Löns, Enikö",
+      "id": "NU2926585",
+      "lk": ""
+     },
+     {
+      "name": "von Ruffer, Claudia",
+      "id": "NU1046137",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "4:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Frank, Katharina",
+      "id": "NU3305743",
+      "lk": ""
+     },
+     {
+      "name": "Klein, Ly",
+      "id": "NU3600449",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Büttner, Anja",
+      "id": "NU2638150",
+      "lk": ""
+     },
+     {
+      "name": "Schulze Wettendorf, Nicola",
+      "id": "NU3064363",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:7",
+     "5:7"
+    ],
+    "mp": "0:1"
+   }
+  ]
+ },
+ "12445183": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Brandt, Ralph",
+      "id": null,
+      "lk": "9,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Busch, Andreas",
+      "id": null,
+      "lk": "5,3"
+     }
+    ],
+    "saetze": [
+     "6:7",
+     "7:5",
+     "10:3"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Poppelbaum, Oliver",
+      "id": null,
+      "lk": "11,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Gimsa, Nils",
+      "id": null,
+      "lk": "6,8"
+     }
+    ],
+    "saetze": [
+     "0:6",
+     "3:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Starcke, Michael",
+      "id": null,
+      "lk": "11,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Wingerning, Marco",
+      "id": null,
+      "lk": "7,9"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "4:6",
+     "9:11"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Streitel, Michael",
+      "id": null,
+      "lk": "12,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Brehmer, Sven",
+      "id": null,
+      "lk": "12,7"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "6:1"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Brandt, Ralph",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Poppelbaum, Oliver",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Busch, Andreas",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Weil, Sebastian",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "3:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Starcke, Michael",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Streitel, Michael",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Gimsa, Nils",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Wingerning, Marco",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "6:3"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537597": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Kahl, Ute",
+      "id": "NU644996",
+      "lk": "7,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Sandstede, Heike",
+      "id": "NU613149",
+      "lk": "6,5"
+     }
+    ],
+    "saetze": [
+     "0:6",
+     "1:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Laskowski, Jenny",
+      "id": "NU2534494",
+      "lk": "11,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Düwel-Steps, Katrin",
+      "id": "NU607716",
+      "lk": "7,3"
+     }
+    ],
+    "saetze": [
+     "0:6",
+     "1:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Wirt, Barbara",
+      "id": "NU613674",
+      "lk": "13,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schmedding, Silke",
+      "id": "NU608705",
+      "lk": "11,7"
+     }
+    ],
+    "saetze": [
+     "3:6",
+     "5:7"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Möller, Annette",
+      "id": "NU645082",
+      "lk": "14,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Otto, Dorit",
+      "id": "NU600676",
+      "lk": "21,8"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:4"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Kahl, Ute",
+      "id": "NU644996",
+      "lk": ""
+     },
+     {
+      "name": "Wirt, Barbara",
+      "id": "NU613674",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Sandstede, Heike",
+      "id": "NU613149",
+      "lk": ""
+     },
+     {
+      "name": "Otto, Dorit",
+      "id": "NU600676",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "4:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Möller, Annette",
+      "id": "NU645082",
+      "lk": ""
+     },
+     {
+      "name": "Mangold, Julia",
+      "id": "NU645031",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Düwel-Steps, Katrin",
+      "id": "NU607716",
+      "lk": ""
+     },
+     {
+      "name": "Schmedding, Silke",
+      "id": "NU608705",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "0:6",
+     "0:6"
+    ],
+    "mp": "0:1"
+   }
+  ]
+ },
+ "12537893": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Elbrecht, Moritz",
+      "id": "NU2533175",
+      "lk": "4,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Spissinger, Matthias",
+      "id": "NU2531920",
+      "lk": "4,8"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Schöneweiß, Bennit",
+      "id": "NU602089",
+      "lk": "9,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Shamko, Pavel",
+      "id": "NU667669",
+      "lk": "15,8"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Mensing, Konstantin",
+      "id": "NU2101956",
+      "lk": "18,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Hill, Lukas",
+      "id": "NU1676748",
+      "lk": "20,1"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:3"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Gerick, Tom",
+      "id": "NU604065",
+      "lk": "19,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Mohan, Anish IND*",
+      "id": "NU3570329",
+      "lk": "21,1"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:0"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Elbrecht, Moritz",
+      "id": "NU2533175",
+      "lk": ""
+     },
+     {
+      "name": "Mensing, Konstantin",
+      "id": "NU2101956",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Shamko, Pavel",
+      "id": "NU667669",
+      "lk": ""
+     },
+     {
+      "name": "Mohan, Anish IND*",
+      "id": "NU3570329",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:7",
+     "6:3",
+     "10:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Schöneweiß, Bennit",
+      "id": "NU602089",
+      "lk": ""
+     },
+     {
+      "name": "Gerick, Tom",
+      "id": "NU604065",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Hill, Lukas",
+      "id": "NU1676748",
+      "lk": ""
+     },
+     {
+      "name": "Kuklinski, Leon",
+      "id": "NU201614",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:0"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12445124": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Schörner, Leo Kim",
+      "id": null,
+      "lk": "1,9"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Westphal, Mark",
+      "id": null,
+      "lk": "1,5"
+     }
+    ],
+    "saetze": [
+     "7:6",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Barth, Florian",
+      "id": null,
+      "lk": "2,6"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Maack, Luk Jakob",
+      "id": null,
+      "lk": "2,6"
+     }
+    ],
+    "saetze": [
+     "7:5",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Lohse, Fynn Henryk",
+      "id": null,
+      "lk": "2,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Diekmann, Rouven",
+      "id": null,
+      "lk": "2,6"
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:4"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Stephan, Bennet",
+      "id": null,
+      "lk": "3,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Braun, Christian",
+      "id": null,
+      "lk": "2,6"
+     }
+    ],
+    "saetze": [
+     "7:6",
+     "6:2"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Schörner, Leo Kim",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Lohse, Fynn Henryk",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Westphal, Mark",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Diekmann, Rouven",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:4"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Stephan, Bennet",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Parada, Felipe CHI*/D",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Maack, Luk Jakob (8)",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Braun, Christian",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "1:0"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12538286": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Diekmann, Frank",
+      "id": "NU2960776",
+      "lk": "17,9"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Helms, Gunnar",
+      "id": "NU604492",
+      "lk": "11,9"
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "0:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "von Hacht, Stefan",
+      "id": "NU2357279",
+      "lk": "18,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Werz, Sigmar",
+      "id": "NU1762246",
+      "lk": "13,8"
+     }
+    ],
+    "saetze": [
+     "6:7",
+     "0:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Steindam, Hendrik",
+      "id": "NU3037996",
+      "lk": "19,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Tretau, Dr. Philip",
+      "id": "NU1840863",
+      "lk": "13,9"
+     }
+    ],
+    "saetze": [
+     "1:6",
+     "3:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Sträter, Jens",
+      "id": "NU2960801",
+      "lk": "21,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Polensky, Marcus Peter",
+      "id": "NU612577",
+      "lk": "14,8"
+     }
+    ],
+    "saetze": [
+     "5:7",
+     "6:3",
+     "7:10"
+    ],
+    "mp": "0:1"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Diekmann, Frank",
+      "id": "NU2960776",
+      "lk": ""
+     },
+     {
+      "name": "Sträter, Jens",
+      "id": "NU2960801",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Helms, Gunnar",
+      "id": "NU604492",
+      "lk": ""
+     },
+     {
+      "name": "Tretau, Dr. Philip",
+      "id": "NU1840863",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "3:6",
+     "3:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "von Hacht, Stefan",
+      "id": "NU2357279",
+      "lk": ""
+     },
+     {
+      "name": "Steindam, Hendrik",
+      "id": "NU3037996",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Werz, Sigmar",
+      "id": "NU1762246",
+      "lk": ""
+     },
+     {
+      "name": "Polensky, Marcus Peter",
+      "id": "NU612577",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "3:6",
+     "3:6"
+    ],
+    "mp": "0:1"
+   }
+  ]
+ },
+ "12537083": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Raulf, Silke",
+      "id": "NU2972688",
+      "lk": "13,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Engelhardt, Anna",
+      "id": "NU2674235",
+      "lk": "13,7"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:4"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Pfeil, Alexandra",
+      "id": "NU2730955",
+      "lk": "14,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Heins, Henrike",
+      "id": "NU600121",
+      "lk": "14,7"
+     }
+    ],
+    "saetze": [
+     "3:6",
+     "3:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Pape, Carolina",
+      "id": "NU1076762",
+      "lk": "16,9"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Kastl, Lena",
+      "id": "NU832121",
+      "lk": "17,6"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "3:6",
+     "8:10"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Ahnfeld, Linda",
+      "id": "NU3267240",
+      "lk": "21,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Longrée, Nesrin",
+      "id": "NU2855498",
+      "lk": "17,9"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "3:6",
+     "8:10"
+    ],
+    "mp": "0:1"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Raulf, Silke",
+      "id": "NU2972688",
+      "lk": ""
+     },
+     {
+      "name": "Pape, Carolina",
+      "id": "NU1076762",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Engelhardt, Anna",
+      "id": "NU2674235",
+      "lk": ""
+     },
+     {
+      "name": "Heins, Henrike",
+      "id": "NU600121",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "6:3"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Pfeil, Alexandra",
+      "id": "NU2730955",
+      "lk": ""
+     },
+     {
+      "name": "Ahnfeld, Linda",
+      "id": "NU3267240",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Kastl, Lena",
+      "id": "NU832121",
+      "lk": ""
+     },
+     {
+      "name": "Longrée, Nesrin",
+      "id": "NU2855498",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "3:6",
+     "4:6"
+    ],
+    "mp": "0:1"
+   }
+  ]
+ },
+ "12538509": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Strothmann, Detlef",
+      "id": "NO488306",
+      "lk": "14,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Petersen, Martin Christian",
+      "id": "NU612606",
+      "lk": "11,0"
+     }
+    ],
+    "saetze": [
+     "7:5",
+     "7:6"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Pfützner, Holger",
+      "id": "NU2147397",
+      "lk": "19,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Behrend, Reinhard",
+      "id": "NU606899",
+      "lk": "14,4"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "5:7"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Heller, Andreas",
+      "id": "NU644292",
+      "lk": "21,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Geissler, Thomas",
+      "id": "NU612608",
+      "lk": "15,2"
+     }
+    ],
+    "saetze": [
+     "1:6",
+     "1:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Lux, Jan",
+      "id": "NU601992",
+      "lk": "22,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Walther, Joachim",
+      "id": "NU612870",
+      "lk": "23,1"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "7:5"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Strothmann, Detlef",
+      "id": "NO488306",
+      "lk": ""
+     },
+     {
+      "name": "Pfützner, Holger",
+      "id": "NU2147397",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Petersen, Martin Christian",
+      "id": "NU612606",
+      "lk": ""
+     },
+     {
+      "name": "Geissler, Thomas",
+      "id": "NU612608",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "7:6"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Förster, Hans-Jürgen",
+      "id": "NU644304",
+      "lk": ""
+     },
+     {
+      "name": "Lux, Jan",
+      "id": "NU601992",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Behrend, Reinhard",
+      "id": "NU606899",
+      "lk": ""
+     },
+     {
+      "name": "Walther, Joachim",
+      "id": "NU612870",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "7:6",
+     "6:4"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537739": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Schöneweiß, Bennit",
+      "id": "NU602089",
+      "lk": "9,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Klose, Lorenz",
+      "id": "NU1668855",
+      "lk": "15,9"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Burkert, Friedrich",
+      "id": "NU2101940",
+      "lk": "14,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Kahl, Janosh",
+      "id": "NO498970",
+      "lk": "17,0"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Mensing, Konstantin",
+      "id": "NU2101956",
+      "lk": "18,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Köhn, Philipp",
+      "id": "NU546327",
+      "lk": "22,0"
+     }
+    ],
+    "saetze": [
+     "6:7",
+     "2:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Gerick, Tom",
+      "id": "NU604065",
+      "lk": "19,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Mendez Rönnau, Tomas",
+      "id": "NU644369",
+      "lk": "22,8"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:0"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Schöneweiß, Bennit",
+      "id": "NU602089",
+      "lk": ""
+     },
+     {
+      "name": "Mensing, Konstantin",
+      "id": "NU2101956",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Kahl, Janosh",
+      "id": "NO498970",
+      "lk": ""
+     },
+     {
+      "name": "Köhn, Philipp",
+      "id": "NU546327",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Burkert, Friedrich",
+      "id": "NU2101940",
+      "lk": ""
+     },
+     {
+      "name": "Gerick, Tom",
+      "id": "NU604065",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schulze, Louis",
+      "id": "NU598426",
+      "lk": ""
+     },
+     {
+      "name": "Mendez Rönnau, Tomas",
+      "id": "NU644369",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:0"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537444": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Steiff, Antje",
+      "id": "NU2317740",
+      "lk": "16,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Louis-Boysen, Christiane",
+      "id": "NU607024",
+      "lk": "16,0"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Lammel, Stefanie",
+      "id": "NU1724082",
+      "lk": "16,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Knoth, Rena",
+      "id": "NU2105838",
+      "lk": "16,0"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:3"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Lambert, Katrin",
+      "id": "NU612973",
+      "lk": "16,9"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Pinck, Isabell",
+      "id": "NU607704",
+      "lk": "16,8"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Kross, Gesa",
+      "id": "NU613355",
+      "lk": "19,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Steinhardt, Barbara",
+      "id": "NU1032421",
+      "lk": "21,5"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:1"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Lammel, Stefanie",
+      "id": "NU1724082",
+      "lk": ""
+     },
+     {
+      "name": "Bommersheim-Klie, Anja",
+      "id": "NU1058997",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Louis-Boysen, Christiane",
+      "id": "NU607024",
+      "lk": ""
+     },
+     {
+      "name": "Steinhardt, Barbara",
+      "id": "NU1032421",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Lambert, Katrin",
+      "id": "NU612973",
+      "lk": ""
+     },
+     {
+      "name": "Kross, Gesa",
+      "id": "NU613355",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Knoth, Rena",
+      "id": "NU2105838",
+      "lk": ""
+     },
+     {
+      "name": "Pinck, Isabell",
+      "id": "NU607704",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "7:5",
+     "6:2"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537120": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Versemann, Sandra",
+      "id": "NU599563",
+      "lk": "12,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Rompa, Anna",
+      "id": "NU2065702",
+      "lk": "14,1"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Raulf, Silke",
+      "id": "NU2972688",
+      "lk": "13,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Seldis, Angelika",
+      "id": "NU594737",
+      "lk": "16,2"
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Pfeil, Alexandra",
+      "id": "NU2730955",
+      "lk": "14,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Thamm, Diana",
+      "id": "NU2439435",
+      "lk": "16,7"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "6:3"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Glockemann, Maren",
+      "id": "NU2878088",
+      "lk": "19,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Rittmann, Kay Stephanie",
+      "id": "NU3009050",
+      "lk": "20,0"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "7:5"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Versemann, Sandra",
+      "id": "NU599563",
+      "lk": ""
+     },
+     {
+      "name": "Raulf, Silke",
+      "id": "NU2972688",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Rompa, Anna",
+      "id": "NU2065702",
+      "lk": ""
+     },
+     {
+      "name": "Rittmann, Kay Stephanie",
+      "id": "NU3009050",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "4:6",
+     "12:10"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Pfeil, Alexandra",
+      "id": "NU2730955",
+      "lk": ""
+     },
+     {
+      "name": "Glockemann, Maren",
+      "id": "NU2878088",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Seldis, Angelika",
+      "id": "NU594737",
+      "lk": ""
+     },
+     {
+      "name": "Thamm, Diana",
+      "id": "NU2439435",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "3:6",
+     "5:7"
+    ],
+    "mp": "0:1"
+   }
+  ]
+ },
+ "12445098": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Burina, Tarik",
+      "id": null,
+      "lk": "2,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schörner, Leo Kim",
+      "id": null,
+      "lk": "1,9"
+     }
+    ],
+    "saetze": [
+     "6:7",
+     "6:4",
+     "10:12"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Burina, Emir",
+      "id": null,
+      "lk": "2,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Lohse, Fynn Henryk",
+      "id": null,
+      "lk": "2,8"
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "3:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Samsel, Felix",
+      "id": null,
+      "lk": "2,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Stephan, Bennet",
+      "id": null,
+      "lk": "3,8"
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "6:2",
+     "11:9"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Barautzki, Philipp",
+      "id": null,
+      "lk": "4,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Kreymann, Janek",
+      "id": null,
+      "lk": "6,9"
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:4"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Burina, Tarik",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Burina, Emir",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schörner, Leo Kim",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Lohse, Fynn Henryk",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "0:6",
+     "4:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Samsel, Felix",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Barautzki, Philipp",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Stephan, Bennet",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Parada, Felipe CHI*/D",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "7:6"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12538426": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Barmscheidt, Dirk",
+      "id": "NU595395",
+      "lk": "9,9"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Mörl, Martin",
+      "id": "NO498022",
+      "lk": "11,4"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "4:6",
+     "14:16"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Braasch, Olav",
+      "id": "NU585299",
+      "lk": "15,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Tretau, Dr. Philip",
+      "id": "NU1840863",
+      "lk": "13,9"
+     }
+    ],
+    "saetze": [
+     "3:6",
+     "3:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Ojeda Echevarria, Francisco Miguel",
+      "id": "NU3262259",
+      "lk": "16,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Polensky, Marcus Peter",
+      "id": "NU612577",
+      "lk": "14,8"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "2:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Kroos, Michael",
+      "id": "NU2912078",
+      "lk": "17,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Otto, Alexander",
+      "id": "NU594924",
+      "lk": "15,2"
+     }
+    ],
+    "saetze": [
+     "1:6",
+     "1:6"
+    ],
+    "mp": "0:1"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Barmscheidt, Dirk",
+      "id": "NU595395",
+      "lk": ""
+     },
+     {
+      "name": "Kroos, Michael",
+      "id": "NU2912078",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Mörl, Martin",
+      "id": "NO498022",
+      "lk": ""
+     },
+     {
+      "name": "Otto, Alexander",
+      "id": "NU594924",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "4:6",
+     "11:9"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Braasch, Olav",
+      "id": "NU585299",
+      "lk": ""
+     },
+     {
+      "name": "Ojeda Echevarria, Francisco Miguel",
+      "id": "NU3262259",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Polensky, Marcus Peter",
+      "id": "NU612577",
+      "lk": ""
+     },
+     {
+      "name": "unbekannt / wird nachgenannt k.A.*",
+      "id": "NU",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "2:6"
+    ],
+    "mp": "0:1"
+   }
+  ]
+ },
+ "12445301": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Osebold, Volker",
+      "id": null,
+      "lk": "7,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Scheerer, Oliver",
+      "id": null,
+      "lk": "5,3"
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:4"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Brandt, Ralph",
+      "id": null,
+      "lk": "9,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Möller, Christoph",
+      "id": null,
+      "lk": "10,6"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Starcke, Michael",
+      "id": null,
+      "lk": "11,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Linnemann, Martin",
+      "id": null,
+      "lk": "14,1"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Streitel, Michael",
+      "id": null,
+      "lk": "12,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Wolter, Dennis",
+      "id": null,
+      "lk": "18,2"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:0"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Osebold, Volker",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Brandt, Ralph",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Scheerer, Oliver",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Wolter, Dennis",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Starcke, Michael",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Streitel, Michael",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Möller, Christoph",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Busch, Matthias",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "7:6"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537367": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Woo, Naby",
+      "id": "NU2105845",
+      "lk": "19,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Dau, Christiane",
+      "id": "NU2563475",
+      "lk": "21,9"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "7:6"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Frank, Katharina",
+      "id": "NU3305743",
+      "lk": "20,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Sperl, Simone",
+      "id": "NU3277207",
+      "lk": "23,6"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Herbst, Meike",
+      "id": "NU2101254",
+      "lk": "22,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Kleist, Jasmin",
+      "id": "NU3331726",
+      "lk": "24,3"
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Deutsch, Petra",
+      "id": "NU605136",
+      "lk": "22,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Fahje, Kristina",
+      "id": "NU3305222",
+      "lk": "25,0"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:3"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Knoth, Rena",
+      "id": "NU2105838",
+      "lk": ""
+     },
+     {
+      "name": "Frank, Katharina",
+      "id": "NU3305743",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Sperl, Simone",
+      "id": "NU3277207",
+      "lk": ""
+     },
+     {
+      "name": "Kleist, Jasmin",
+      "id": "NU3331726",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Deutsch, Petra",
+      "id": "NU605136",
+      "lk": ""
+     },
+     {
+      "name": "Klein, Ly",
+      "id": "NU3600449",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Dau, Christiane",
+      "id": "NU2563475",
+      "lk": ""
+     },
+     {
+      "name": "Fahje, Kristina",
+      "id": "NU3305222",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "3:6",
+     "3:6"
+    ],
+    "mp": "0:1"
+   }
+  ]
+ },
+ "12538064": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Rottsahl, Nils",
+      "id": "NU2559568",
+      "lk": "13,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Helms, Gunnar",
+      "id": "NU604492",
+      "lk": "11,9"
+     }
+    ],
+    "saetze": [
+     "5:7",
+     "6:4",
+     "13:11"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Saade, Johannes",
+      "id": "NU3236857",
+      "lk": "13,9"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Streitel, Michael",
+      "id": "NU1838064",
+      "lk": "12,3"
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "1:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Bader, Sebastian",
+      "id": "NU586743",
+      "lk": "16,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Junghans, Florian",
+      "id": "NU2753093",
+      "lk": "15,7"
+     }
+    ],
+    "saetze": [
+     "7:5",
+     "7:6"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Strobl, Hannes AUT",
+      "id": "NU3051289",
+      "lk": "17,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Quast, Florian",
+      "id": "NU3403392",
+      "lk": "18,3"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:1"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Saade, Johannes",
+      "id": "NU3236857",
+      "lk": ""
+     },
+     {
+      "name": "Bader, Sebastian",
+      "id": "NU586743",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Streitel, Michael",
+      "id": "NU1838064",
+      "lk": ""
+     },
+     {
+      "name": "Junghans, Florian",
+      "id": "NU2753093",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "1:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Rottsahl, Nils",
+      "id": "NU2559568",
+      "lk": ""
+     },
+     {
+      "name": "Strobl, Hannes AUT",
+      "id": "NU3051289",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Helms, Gunnar",
+      "id": "NU604492",
+      "lk": ""
+     },
+     {
+      "name": "Quast, Florian",
+      "id": "NU3403392",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:4"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12444934": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Schörner, Leo Kim",
+      "id": null,
+      "lk": "1,9"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Bense, Linus",
+      "id": null,
+      "lk": "1,5"
+     }
+    ],
+    "saetze": [
+     "7:6",
+     "3:6",
+     "8:10"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Barth, Florian",
+      "id": null,
+      "lk": "2,6"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Hellfritsch, Lucas",
+      "id": null,
+      "lk": "2,6"
+     }
+    ],
+    "saetze": [
+     "6:7",
+     "4:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Lohse, Fynn Henryk",
+      "id": null,
+      "lk": "2,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schütt, Leon",
+      "id": null,
+      "lk": "3,0"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:4"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Stephan, Bennet",
+      "id": null,
+      "lk": "3,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Baese, Laurent",
+      "id": null,
+      "lk": "3,1"
+     }
+    ],
+    "saetze": [
+     "7:6",
+     "7:5"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Schörner, Leo Kim",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Lohse, Fynn Henryk",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Bense, Linus",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Baese, Laurent",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "7:5",
+     "3:6",
+     "10:3"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Stephan, Bennet",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Parada, Felipe CHI*/D",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Hellfritsch, Lucas",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Mirzakhani, Ali",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "7:6",
+     "6:4"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537230": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Ibrahimovic, Denisa",
+      "id": "NU613601",
+      "lk": "1,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Hein, Theresa",
+      "id": "NU603814",
+      "lk": "10,7"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Mackay Westling, Nathalie SWE",
+      "id": "NU3640020",
+      "lk": "1,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Beushausen, Franziska",
+      "id": "NU604588",
+      "lk": "14,7"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Bach, Valeriia DEN",
+      "id": "NU2330225",
+      "lk": "4,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Felchner, Jule",
+      "id": "NU608718",
+      "lk": "15,5"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Dieplinger, Mirja",
+      "id": "NU1615975",
+      "lk": "7,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Nienhaus, Nele",
+      "id": "NU1714674",
+      "lk": "20,6"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:1"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Ibrahimovic, Denisa",
+      "id": "NU613601",
+      "lk": ""
+     },
+     {
+      "name": "Mackay Westling, Nathalie SWE",
+      "id": "NU3640020",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Hein, Theresa",
+      "id": "NU603814",
+      "lk": ""
+     },
+     {
+      "name": "Beushausen, Franziska",
+      "id": "NU604588",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Bach, Valeriia DEN",
+      "id": "NU2330225",
+      "lk": ""
+     },
+     {
+      "name": "Rathjens, Mayline",
+      "id": "NU2602667",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Felchner, Jule",
+      "id": "NU608718",
+      "lk": ""
+     },
+     {
+      "name": "Nienhaus, Nele",
+      "id": "NU1714674",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:4"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12445324": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Osebold, Volker",
+      "id": null,
+      "lk": "7,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Förschner, Gottfried",
+      "id": null,
+      "lk": "7,5"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Seidel, Lars (3, LK8,7)",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Horst, Patrick",
+      "id": null,
+      "lk": "4,3"
+     }
+    ],
+    "saetze": [
+     "2:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Brandt, Ralph",
+      "id": null,
+      "lk": "9,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Meyer, Dirk Thomas",
+      "id": null,
+      "lk": "5,3"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:7",
+     "5:10"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Starcke, Michael",
+      "id": null,
+      "lk": "11,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Michael, Thorsten",
+      "id": null,
+      "lk": "6,9"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "7:5"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Seidel, Lars (3)",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Brandt, Ralph",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Lierhaus, Thomas Martin",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Förschner, Gottfried",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "0:1"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Osebold, Volker",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Starcke, Michael",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Horst, Patrick",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Michael, Thorsten",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:2"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537384": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Schepers, Jannik",
+      "id": "NO341951",
+      "lk": "3,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Brandes, Niklas",
+      "id": "NO352373",
+      "lk": "4,4"
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Röbschläger, Eric",
+      "id": "NO342148",
+      "lk": "3,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Elbrecht, Moritz",
+      "id": "NU2533175",
+      "lk": "4,7"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Kleinhans, Peter",
+      "id": "NO326570",
+      "lk": "4,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Cron, Jerome",
+      "id": "NO509853",
+      "lk": "5,6"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "5:7",
+     "9:11"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Wagener, Henrik",
+      "id": "NO358690",
+      "lk": "10,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Kreymann, Janek",
+      "id": "NU603168",
+      "lk": "6,9"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "2:6"
+    ],
+    "mp": "0:1"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Schepers, Jannik",
+      "id": "NO341951",
+      "lk": ""
+     },
+     {
+      "name": "Kleinhans, Peter",
+      "id": "NO326570",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Brandes, Niklas",
+      "id": "NO352373",
+      "lk": ""
+     },
+     {
+      "name": "Elbrecht, Moritz",
+      "id": "NU2533175",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Röbschläger, Eric",
+      "id": "NO342148",
+      "lk": ""
+     },
+     {
+      "name": "Kloster, Johannes",
+      "id": "NU1642298",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Cron, Jerome",
+      "id": "NO509853",
+      "lk": ""
+     },
+     {
+      "name": "Kreymann, Janek",
+      "id": "NU603168",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "7:5",
+     "6:2"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12538272": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Schröder, Bernd",
+      "id": "NU600437",
+      "lk": "7,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Mörl, Martin",
+      "id": "NO498022",
+      "lk": "11,4"
+     }
+    ],
+    "saetze": [
+     "1:6",
+     "6:0",
+     "12:10"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Weber, Heiko",
+      "id": "NO271019",
+      "lk": "7,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Tretau, Dr. Philip",
+      "id": "NU1840863",
+      "lk": "13,9"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Waller, Thorsten",
+      "id": "NO252022",
+      "lk": "9,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Polensky, Marcus Peter",
+      "id": "NU612577",
+      "lk": "14,8"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:3"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Bartels, Eckhard",
+      "id": "NU1553133",
+      "lk": "20,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Steps, Ulf",
+      "id": "NU607721",
+      "lk": "22,6"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:2"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Weber, Heiko",
+      "id": "NO271019",
+      "lk": ""
+     },
+     {
+      "name": "Bartels, Eckhard",
+      "id": "NU1553133",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Mörl, Martin",
+      "id": "NO498022",
+      "lk": ""
+     },
+     {
+      "name": "Tretau, Dr. Philip",
+      "id": "NU1840863",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "1:6",
+     "7:10"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Waller, Thorsten",
+      "id": "NO252022",
+      "lk": ""
+     },
+     {
+      "name": "Kloodt, Thomas",
+      "id": "NO271467",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Polensky, Marcus Peter",
+      "id": "NU612577",
+      "lk": ""
+     },
+     {
+      "name": "Steps, Ulf",
+      "id": "NU607721",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:4"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12444903": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Todorov, Maximilian",
+      "id": null,
+      "lk": "1,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Charlos, Tomas",
+      "id": null,
+      "lk": "2,6"
+     }
+    ],
+    "saetze": [
+     "7:5",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Lohse, Fynn Henryk",
+      "id": null,
+      "lk": "2,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Lawrenz, Alexander",
+      "id": null,
+      "lk": "4,0"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Stephan, Bennet",
+      "id": null,
+      "lk": "3,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Darmstaedter, John-Martin",
+      "id": null,
+      "lk": "4,1"
+     }
+    ],
+    "saetze": [
+     "7:6",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Hauschildt, Thorben",
+      "id": null,
+      "lk": "6,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Hirsch, Henry",
+      "id": null,
+      "lk": "4,7"
+     }
+    ],
+    "saetze": [
+     "7:5",
+     "4:6",
+     "10:8"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Todorov, Maximilian (1)",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Stephan, Bennet",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Charlos, Tomas",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Lawrenz, Alexander",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "0:1"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Parada, Felipe CHI*/D (11)",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Hauschildt, Thorben",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Darmstaedter, John-Martin",
+      "id": null,
+      "lk": ""
+     },
+     {
+      "name": "Hirsch, Henry",
+      "id": null,
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "0:1"
+    ],
+    "mp": "0:1"
+   }
+  ]
+ },
+ "12537526": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Louis-Boysen, Christiane",
+      "id": "NU607024",
+      "lk": "16,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Teltow, Marina",
+      "id": "NU589309",
+      "lk": "10,9"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "2:6",
+     "6:10"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Knoth, Rena",
+      "id": "NU2105838",
+      "lk": "16,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Timm, Carola",
+      "id": "NU613666",
+      "lk": "12,5"
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "6:1",
+     "8:10"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Pinck, Isabell",
+      "id": "NU607704",
+      "lk": "16,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Selke, Petra",
+      "id": "NU644903",
+      "lk": "19,5"
+     }
+    ],
+    "saetze": [
+     "7:5",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Behrend, Andrea",
+      "id": "NU606902",
+      "lk": "20,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Ackermann, Kerstin",
+      "id": "NU3617187",
+      "lk": "24,1"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "2:6"
+    ],
+    "mp": "0:1"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Knoth, Rena",
+      "id": "NU2105838",
+      "lk": ""
+     },
+     {
+      "name": "Pinck, Isabell",
+      "id": "NU607704",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Teltow, Marina",
+      "id": "NU589309",
+      "lk": ""
+     },
+     {
+      "name": "Selke, Petra",
+      "id": "NU644903",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "5:7",
+     "7:5",
+     "10:6"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Louis-Boysen, Christiane",
+      "id": "NU607024",
+      "lk": ""
+     },
+     {
+      "name": "Behrend, Andrea",
+      "id": "NU606902",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Timm, Carola",
+      "id": "NU613666",
+      "lk": ""
+     },
+     {
+      "name": "Ackermann, Kerstin",
+      "id": "NU3617187",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "1:6",
+     "10:3"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537268": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Gerber, Genna",
+      "id": "NU2245797",
+      "lk": "9,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Hein, Theresa",
+      "id": "NU603814",
+      "lk": "10,7"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "6:4"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Bergfeld, Alina-Marie",
+      "id": "NU1682534",
+      "lk": "10,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Beushausen, Franziska",
+      "id": "NU604588",
+      "lk": "14,7"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Scheerer, Hannah",
+      "id": "NU2856425",
+      "lk": "13,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Felchner, Jule",
+      "id": "NU608718",
+      "lk": "15,5"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "7:6"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Ulka, Laureen-Zoe",
+      "id": "NU2243601",
+      "lk": "18,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Rienau, Paulina",
+      "id": "NU692356",
+      "lk": "21,5"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "1:6"
+    ],
+    "mp": "0:1"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Gerber, Genna",
+      "id": "NU2245797",
+      "lk": ""
+     },
+     {
+      "name": "Bergfeld, Alina-Marie",
+      "id": "NU1682534",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Hein, Theresa",
+      "id": "NU603814",
+      "lk": ""
+     },
+     {
+      "name": "Beushausen, Franziska",
+      "id": "NU604588",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "7:5"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Scheerer, Hannah",
+      "id": "NU2856425",
+      "lk": ""
+     },
+     {
+      "name": "Dzwiza, Annabel",
+      "id": "NU2243593",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Felchner, Jule",
+      "id": "NU608718",
+      "lk": ""
+     },
+     {
+      "name": "Rienau, Paulina",
+      "id": "NU692356",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "6:1",
+     "2:10"
+    ],
+    "mp": "0:1"
+   }
+  ]
+ },
+ "12538283": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Mörl, Martin (6, LK11,4)",
+      "id": "NO498022",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Koring, Dittmar",
+      "id": "NU600844",
+      "lk": "9,0"
+     }
+    ],
+    "saetze": [
+     "1:2"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Tretau, Dr. Philip",
+      "id": "NU1840863",
+      "lk": "13,9"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Rakete, Stefan",
+      "id": "NU601312",
+      "lk": "9,1"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "4:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Humbert, Martin",
+      "id": "NU607724",
+      "lk": "15,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Berg, Roland",
+      "id": "NU612818",
+      "lk": "12,0"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Otto, Alexander",
+      "id": "NU594924",
+      "lk": "15,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Köster, Rainald",
+      "id": "NU606335",
+      "lk": "15,5"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "3:6",
+     "2:10"
+    ],
+    "mp": "0:1"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Mörl, Martin (6)",
+      "id": "NO498022",
+      "lk": ""
+     },
+     {
+      "name": "Humbert, Martin",
+      "id": "NU607724",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Koring, Dittmar",
+      "id": "NU600844",
+      "lk": ""
+     },
+     {
+      "name": "Köster, Rainald",
+      "id": "NU606335",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "0:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Tretau, Dr. Philip",
+      "id": "NU1840863",
+      "lk": ""
+     },
+     {
+      "name": "Otto, Alexander",
+      "id": "NU594924",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Rakete, Stefan",
+      "id": "NU601312",
+      "lk": ""
+     },
+     {
+      "name": "Wehnke, Matthias",
+      "id": "NU598060",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "6:3",
+     "10:4"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537110": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Hein, Theresa",
+      "id": "NU603814",
+      "lk": "10,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Carrero, Antonia",
+      "id": "NU644707",
+      "lk": "7,9"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Beushausen, Franziska",
+      "id": "NU604588",
+      "lk": "14,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Floris, Giovanna Maria",
+      "id": "NU599278",
+      "lk": "10,9"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "4:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Felchner, Jule",
+      "id": "NU608718",
+      "lk": "15,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Kallinich, Maike",
+      "id": "NU603618",
+      "lk": "11,5"
+     }
+    ],
+    "saetze": [
+     "6:7",
+     "4:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Rienau, Paulina",
+      "id": "NU692356",
+      "lk": "21,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Seibert, Johanna",
+      "id": "NU1918083",
+      "lk": "16,4"
+     }
+    ],
+    "saetze": [
+     "1:6",
+     "6:2",
+     "7:10"
+    ],
+    "mp": "0:1"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Hein, Theresa",
+      "id": "NU603814",
+      "lk": ""
+     },
+     {
+      "name": "Beushausen, Franziska",
+      "id": "NU604588",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Carrero, Antonia",
+      "id": "NU644707",
+      "lk": ""
+     },
+     {
+      "name": "Floris, Giovanna Maria",
+      "id": "NU599278",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Felchner, Jule",
+      "id": "NU608718",
+      "lk": ""
+     },
+     {
+      "name": "Rienau, Paulina",
+      "id": "NU692356",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Kallinich, Maike",
+      "id": "NU603618",
+      "lk": ""
+     },
+     {
+      "name": "Schreiber, Nadine",
+      "id": "NU1023334",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "3:6",
+     "2:6"
+    ],
+    "mp": "0:1"
+   }
+  ]
+ },
+ "12538296": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Mezhuev, Sergey RUS*",
+      "id": "NU2509448",
+      "lk": "20,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Werz, Sigmar",
+      "id": "NU1762246",
+      "lk": "13,8"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "0:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Hoffmann, Stefan",
+      "id": "NU2310270",
+      "lk": "20,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Lindloff, Oliver",
+      "id": "NU600998",
+      "lk": "17,7"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "4:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Gromm, Stefan",
+      "id": "NU597872",
+      "lk": "22,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schmidt-Engelbertz, Dirk",
+      "id": "NU1762247",
+      "lk": "18,6"
+     }
+    ],
+    "saetze": [
+     "0:6",
+     "0:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Reichrath, Ralf",
+      "id": "NU1547844",
+      "lk": "23,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Dr.Humsi, Maik",
+      "id": "NU1546947",
+      "lk": "20,3"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "6:3",
+     "10:4"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Schön, Stefan",
+      "id": "NU1070083",
+      "lk": ""
+     },
+     {
+      "name": "Mezhuev, Sergey RUS*",
+      "id": "NU2509448",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Werz, Sigmar",
+      "id": "NU1762246",
+      "lk": ""
+     },
+     {
+      "name": "Schmidt-Engelbertz, Dirk",
+      "id": "NU1762247",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "1:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Hoffmann, Stefan",
+      "id": "NU2310270",
+      "lk": ""
+     },
+     {
+      "name": "Reichrath, Ralf",
+      "id": "NU1547844",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Polensky, Marcus Peter",
+      "id": "NU612577",
+      "lk": ""
+     },
+     {
+      "name": "Lindloff, Oliver",
+      "id": "NU600998",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "7:6",
+     "3:6",
+     "3:10"
+    ],
+    "mp": "0:1"
+   }
+  ]
+ },
+ "12538056": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Rossdeutscher, Nicki",
+      "id": "NU2960825",
+      "lk": "19,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Breuer, Andreas",
+      "id": "NU2428114",
+      "lk": "19,8"
+     }
+    ],
+    "saetze": [
+     "5:7",
+     "6:2",
+     "10:3"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Kruse, Thorben",
+      "id": "NU2927675",
+      "lk": "19,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schröder, Hubertus",
+      "id": "NU3404923",
+      "lk": "20,8"
+     }
+    ],
+    "saetze": [
+     "7:5",
+     "6:3"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Behring, Arne",
+      "id": "NU2746411",
+      "lk": "21,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Hollstein, Mirko",
+      "id": "NU591718",
+      "lk": "22,3"
+     }
+    ],
+    "saetze": [
+     "1:6",
+     "4:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Rehnström, David",
+      "id": "NU3452486",
+      "lk": "24,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Brameier, Simon",
+      "id": "NU3646487",
+      "lk": "24,0"
+     }
+    ],
+    "saetze": [
+     "0:6",
+     "1:6"
+    ],
+    "mp": "0:1"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Rossdeutscher, Nicki",
+      "id": "NU2960825",
+      "lk": ""
+     },
+     {
+      "name": "Kruse, Thorben",
+      "id": "NU2927675",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Breuer, Andreas",
+      "id": "NU2428114",
+      "lk": ""
+     },
+     {
+      "name": "Brameier, Simon",
+      "id": "NU3646487",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "7:6",
+     "10:4"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Behring, Arne",
+      "id": "NU2746411",
+      "lk": ""
+     },
+     {
+      "name": "Rehnström, David",
+      "id": "NU3452486",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schröder, Hubertus",
+      "id": "NU3404923",
+      "lk": ""
+     },
+     {
+      "name": "Hollstein, Mirko",
+      "id": "NU591718",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "3:6",
+     "8:10"
+    ],
+    "mp": "0:1"
+   }
+  ]
+ },
+ "12537373": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Durovic, Branka BIH*",
+      "id": "NU600480",
+      "lk": "15,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Sandstede, Heike",
+      "id": "NU613149",
+      "lk": "6,5"
+     }
+    ],
+    "saetze": [
+     "0:6",
+     "2:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Neuschl, Diane",
+      "id": "NU2242277",
+      "lk": "15,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Kearsley, Katrin",
+      "id": "NU613230",
+      "lk": "10,2"
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:3"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Vogl, Tanja",
+      "id": "NU595492",
+      "lk": "17,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schmedding, Silke",
+      "id": "NU608705",
+      "lk": "11,7"
+     }
+    ],
+    "saetze": [
+     "0:6",
+     "1:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Bohlens, Griet",
+      "id": "NU2369639",
+      "lk": "17,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Otto, Dorit",
+      "id": "NU600676",
+      "lk": "21,8"
+     }
+    ],
+    "saetze": [
+     "5:7",
+     "1:6"
+    ],
+    "mp": "0:1"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Neuschl, Diane",
+      "id": "NU2242277",
+      "lk": ""
+     },
+     {
+      "name": "Vogl, Tanja",
+      "id": "NU595492",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Sandstede, Heike",
+      "id": "NU613149",
+      "lk": ""
+     },
+     {
+      "name": "Otto, Dorit",
+      "id": "NU600676",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "1:6",
+     "2:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Durovic, Branka BIH*",
+      "id": "NU600480",
+      "lk": ""
+     },
+     {
+      "name": "Bohlens, Griet",
+      "id": "NU2369639",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Kearsley, Katrin",
+      "id": "NU613230",
+      "lk": ""
+     },
+     {
+      "name": "Schmedding, Silke",
+      "id": "NU608705",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "3:6"
+    ],
+    "mp": "0:1"
+   }
+  ]
+ },
+ "12537799": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Bartels, Tobias",
+      "id": "NU608809",
+      "lk": "18,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Mutscher, Jan",
+      "id": "NU2125145",
+      "lk": "7,5"
+     }
+    ],
+    "saetze": [
+     "0:6",
+     "0:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Oellrich, Thees",
+      "id": "NU602145",
+      "lk": "19,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schöneweiß, Bennit",
+      "id": "NU602089",
+      "lk": "9,1"
+     }
+    ],
+    "saetze": [
+     "0:6",
+     "0:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Engel, Jonas",
+      "id": "NU3643155",
+      "lk": "24,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Burkert, Friedrich",
+      "id": "NU2101940",
+      "lk": "14,3"
+     }
+    ],
+    "saetze": [
+     "0:6",
+     "0:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Hark, Bjarne",
+      "id": "NU1920725",
+      "lk": "24,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Spieler/in nicht anwesend k.A.* (-3)",
+      "id": "NU",
+      "lk": ""
+     }
+    ],
+    "saetze": [],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Engel, Jonas",
+      "id": "NU3643155",
+      "lk": ""
+     },
+     {
+      "name": "Hark, Bjarne",
+      "id": "NU1920725",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schöneweiß, Bennit",
+      "id": "NU602089",
+      "lk": ""
+     },
+     {
+      "name": "Burkert, Friedrich",
+      "id": "NU2101940",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "0:6",
+     "1:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Bartels, Tobias",
+      "id": "NU608809",
+      "lk": ""
+     },
+     {
+      "name": "Oellrich, Thees",
+      "id": "NU602145",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Spieler/in nicht anwesend k.A.* (-3)",
+      "id": "NU",
+      "lk": ""
+     },
+     {
+      "name": "Spieler/in nicht anwesend k.A.*",
+      "id": "NU",
+      "lk": ""
+     }
+    ],
+    "saetze": [],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537537": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Knoth, Rena",
+      "id": "NU2105838",
+      "lk": "16,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schick, Ulrike",
+      "id": "NU2848208",
+      "lk": "19,4"
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:2"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Pinck, Isabell",
+      "id": "NU607704",
+      "lk": "16,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Klinger, Inka",
+      "id": "NU2704759",
+      "lk": "20,4"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "4:6",
+     "12:10"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Pape, Carolina",
+      "id": "NU1076762",
+      "lk": "16,9"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Roelcke, Michele",
+      "id": "NU2848211",
+      "lk": "22,7"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Behrend, Andrea",
+      "id": "NU606902",
+      "lk": "20,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Pannecke-Nilsson, Wiebke",
+      "id": "NU3589168",
+      "lk": "24,2"
+     }
+    ],
+    "saetze": [
+     "7:5",
+     "6:0"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Knoth, Rena",
+      "id": "NU2105838",
+      "lk": ""
+     },
+     {
+      "name": "Pape, Carolina",
+      "id": "NU1076762",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schick, Ulrike",
+      "id": "NU2848208",
+      "lk": ""
+     },
+     {
+      "name": "Klinger, Inka",
+      "id": "NU2704759",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "4:6",
+     "9:11"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Pinck, Isabell",
+      "id": "NU607704",
+      "lk": ""
+     },
+     {
+      "name": "Behrend, Andrea",
+      "id": "NU606902",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Roelcke, Michele",
+      "id": "NU2848211",
+      "lk": ""
+     },
+     {
+      "name": "Pannecke-Nilsson, Wiebke",
+      "id": "NU3589168",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "7:5",
+     "6:3"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537923": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Heldermann, Lukas",
+      "id": "NU2678008",
+      "lk": "13,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Helms, Gunnar",
+      "id": "NU604492",
+      "lk": "11,9"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "3:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Priebe, Jörn",
+      "id": "NO489329",
+      "lk": "14,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Streitel, Michael",
+      "id": "NU1838064",
+      "lk": "12,3"
+     }
+    ],
+    "saetze": [
+     "3:6",
+     "0:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Möller, Finn",
+      "id": "NU598591",
+      "lk": "19,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Scheidecker, Lars",
+      "id": "HE198040",
+      "lk": "13,4"
+     }
+    ],
+    "saetze": [
+     "3:6",
+     "6:7"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Breker, Alexander",
+      "id": "NU598580",
+      "lk": "21,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Junghans, Florian",
+      "id": "NU2753093",
+      "lk": "15,7"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "2:6",
+     "10:4"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Barthelmes, Gero",
+      "id": "NU2418810",
+      "lk": ""
+     },
+     {
+      "name": "Priebe, Jörn",
+      "id": "NO489329",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Helms, Gunnar",
+      "id": "NU604492",
+      "lk": ""
+     },
+     {
+      "name": "Scheidecker, Lars",
+      "id": "HE198040",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "6:4",
+     "10:8"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Hasenfuß, Jan",
+      "id": "NU1910949",
+      "lk": ""
+     },
+     {
+      "name": "Möller, Finn",
+      "id": "NU598591",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Streitel, Michael",
+      "id": "NU1838064",
+      "lk": ""
+     },
+     {
+      "name": "Junghans, Florian",
+      "id": "NU2753093",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:2"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12538380": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Mörl, Martin",
+      "id": "NO498022",
+      "lk": "11,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Bernard, Jens",
+      "id": "NO485085",
+      "lk": "6,2"
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "0:6",
+     "10:12"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Tretau, Dr. Philip",
+      "id": "NU1840863",
+      "lk": "13,9"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Boock, Mario",
+      "id": "NU644464",
+      "lk": "10,7"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:4"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Humbert, Martin",
+      "id": "NU607724",
+      "lk": "15,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Kaulins, Ingmar",
+      "id": "NU612595",
+      "lk": "13,5"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "1:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Otto, Alexander",
+      "id": "NU594924",
+      "lk": "15,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Ahrens, Björn",
+      "id": "NU595464",
+      "lk": "16,3"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:1"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Mörl, Martin",
+      "id": "NO498022",
+      "lk": ""
+     },
+     {
+      "name": "Tretau, Dr. Philip",
+      "id": "NU1840863",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Bernard, Jens",
+      "id": "NO485085",
+      "lk": ""
+     },
+     {
+      "name": "Kaulins, Ingmar",
+      "id": "NU612595",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:4",
+     "1:6",
+     "10:7"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Humbert, Martin",
+      "id": "NU607724",
+      "lk": ""
+     },
+     {
+      "name": "Otto, Alexander",
+      "id": "NU594924",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Boock, Mario",
+      "id": "NU644464",
+      "lk": ""
+     },
+     {
+      "name": "Ahrens, Björn",
+      "id": "NU595464",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:4"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12538344": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Behrend, Reinhard",
+      "id": "NU606899",
+      "lk": "14,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Gösch, Joachim",
+      "id": "NU584847",
+      "lk": "14,8"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "2:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Geissler, Thomas",
+      "id": "NU612608",
+      "lk": "15,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Gibhardt, Thomas",
+      "id": "NU605128",
+      "lk": "15,4"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "6:3",
+     "11:9"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Walther, Joachim",
+      "id": "NU612870",
+      "lk": "23,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Lesner, Christoph",
+      "id": "NU1019701",
+      "lk": "15,6"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "4:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Kranefuß, Michael",
+      "id": "NU608723",
+      "lk": "23,8"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Minow, Gero",
+      "id": "NU2850478",
+      "lk": "24,8"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:2"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Behrend, Reinhard",
+      "id": "NU606899",
+      "lk": ""
+     },
+     {
+      "name": "Geissler, Thomas",
+      "id": "NU612608",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Gösch, Joachim",
+      "id": "NU584847",
+      "lk": ""
+     },
+     {
+      "name": "Gibhardt, Thomas",
+      "id": "NU605128",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "7:6"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Walther, Joachim",
+      "id": "NU612870",
+      "lk": ""
+     },
+     {
+      "name": "Kranefuß, Michael",
+      "id": "NU608723",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Minow, Gero",
+      "id": "NU2850478",
+      "lk": ""
+     },
+     {
+      "name": "Heinecke, Oliver",
+      "id": "NU601114",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:0"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537144": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Düwel-Steps, Katrin",
+      "id": "NU607716",
+      "lk": "7,3"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Kreyenbrink, Eva",
+      "id": "NU1679899",
+      "lk": "7,6"
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "3:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Elbrecht, Ines",
+      "id": "NU2565534",
+      "lk": "11,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Wagener, Emily",
+      "id": "NU1783344",
+      "lk": "12,9"
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "3:6",
+     "12:10"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Beushausen, Franziska",
+      "id": "NU604588",
+      "lk": "14,7"
+     }
+    ],
+    "gast": [
+     {
+      "name": "von der Linde, Maxine",
+      "id": "NU600412",
+      "lk": "13,4"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "4:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Rienau, Paulina",
+      "id": "NU692356",
+      "lk": "21,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Schneider, Lilly",
+      "id": "NU1754509",
+      "lk": "16,3"
+     }
+    ],
+    "saetze": [
+     "4:6",
+     "0:6"
+    ],
+    "mp": "0:1"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Düwel-Steps, Katrin",
+      "id": "NU607716",
+      "lk": ""
+     },
+     {
+      "name": "Elbrecht, Ines",
+      "id": "NU2565534",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Kreyenbrink, Eva",
+      "id": "NU1679899",
+      "lk": ""
+     },
+     {
+      "name": "von der Linde, Maxine",
+      "id": "NU600412",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "2:6",
+     "1:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Beushausen, Franziska",
+      "id": "NU604588",
+      "lk": ""
+     },
+     {
+      "name": "Rienau, Paulina",
+      "id": "NU692356",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Wagener, Emily",
+      "id": "NU1783344",
+      "lk": ""
+     },
+     {
+      "name": "Schneider, Lilly",
+      "id": "NU1754509",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "7:5"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537070": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Iseke, Mareike",
+      "id": "NU2308630",
+      "lk": "16,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Sandstede, Heike",
+      "id": "NU613149",
+      "lk": "6,5"
+     }
+    ],
+    "saetze": [
+     "1:6",
+     "0:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Lafferenz, Alexandra",
+      "id": "NU1920049",
+      "lk": "16,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Pape, Carolina",
+      "id": "NU1076762",
+      "lk": "16,9"
+     }
+    ],
+    "saetze": [
+     "0:6",
+     "1:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Rümmler, Donata",
+      "id": "NU2711388",
+      "lk": "18,1"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Rothmann, Inken",
+      "id": "NU3415744",
+      "lk": "17,2"
+     }
+    ],
+    "saetze": [
+     "6:2",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Zillmer, Birthe",
+      "id": "NU602884",
+      "lk": "23,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Glockemann, Maren",
+      "id": "NU2878088",
+      "lk": "19,7"
+     }
+    ],
+    "saetze": [
+     "1:6",
+     "5:7"
+    ],
+    "mp": "0:1"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Iseke, Mareike",
+      "id": "NU2308630",
+      "lk": ""
+     },
+     {
+      "name": "Rümmler, Donata",
+      "id": "NU2711388",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Sandstede, Heike",
+      "id": "NU613149",
+      "lk": ""
+     },
+     {
+      "name": "Pape, Carolina",
+      "id": "NU1076762",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "1:6",
+     "2:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Lafferenz, Alexandra",
+      "id": "NU1920049",
+      "lk": ""
+     },
+     {
+      "name": "Zillmer, Birthe",
+      "id": "NU602884",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Rothmann, Inken",
+      "id": "NU3415744",
+      "lk": ""
+     },
+     {
+      "name": "Dähnhardt, Sabine",
+      "id": "NU605157",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "1:6",
+     "3:6"
+    ],
+    "mp": "0:1"
+   }
+  ]
+ },
+ "12537582": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Kopp, Bennet",
+      "id": "NU2533882",
+      "lk": "5,9"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Brandes, Niklas",
+      "id": "NO352373",
+      "lk": "4,4"
+     }
+    ],
+    "saetze": [
+     "7:5",
+     "4:6",
+     "9:11"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Serve, Noah",
+      "id": "NU621429",
+      "lk": "6,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Cron, Jerome",
+      "id": "NO509853",
+      "lk": "5,6"
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:3"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Wedekämper, Max",
+      "id": "NO218730",
+      "lk": "7,0"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Kreymann, Janek",
+      "id": "NU603168",
+      "lk": "6,9"
+     }
+    ],
+    "saetze": [
+     "1:6",
+     "2:6"
+    ],
+    "mp": "0:1"
+   },
+   {
+    "heim": [
+     {
+      "name": "Bremer, Milo Alexander",
+      "id": "NU2414131",
+      "lk": "7,5"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Mutscher, Jan",
+      "id": "NU2125145",
+      "lk": "7,5"
+     }
+    ],
+    "saetze": [
+     "6:7",
+     "3:6"
+    ],
+    "mp": "0:1"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Kopp, Bennet",
+      "id": "NU2533882",
+      "lk": ""
+     },
+     {
+      "name": "Serve, Noah",
+      "id": "NU621429",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Brandes, Niklas (12)",
+      "id": "NO352373",
+      "lk": ""
+     },
+     {
+      "name": "Cron, Jerome",
+      "id": "NO509853",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "1:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Wedekämper, Max",
+      "id": "NO218730",
+      "lk": ""
+     },
+     {
+      "name": "Bremer, Milo Alexander",
+      "id": "NU2414131",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Kreymann, Janek (20)",
+      "id": "NU603168",
+      "lk": ""
+     },
+     {
+      "name": "Mutscher, Jan",
+      "id": "NU2125145",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "1:0"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ },
+ "12537525": {
+  "einzel": [
+   {
+    "heim": [
+     {
+      "name": "Greving, Anja",
+      "id": "NU2836360",
+      "lk": "14,2"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Adam, Susanne",
+      "id": "NU1953484",
+      "lk": "16,9"
+     }
+    ],
+    "saetze": [
+     "6:1",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Diesing, Petra",
+      "id": "NU598959",
+      "lk": "15,6"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Petersen, Ines",
+      "id": "NU603788",
+      "lk": "18,5"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:0"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Nielsen, Maren",
+      "id": "NU597362",
+      "lk": "16,6"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Simanowski, Regina",
+      "id": "NU613034",
+      "lk": "18,7"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Winschewski, Anke",
+      "id": "NU3411248",
+      "lk": "23,4"
+     }
+    ],
+    "gast": [
+     {
+      "name": "Behrend, Andrea",
+      "id": "NU606902",
+      "lk": "20,7"
+     }
+    ],
+    "saetze": [
+     "6:0",
+     "6:2"
+    ],
+    "mp": "1:0"
+   }
+  ],
+  "doppel": [
+   {
+    "heim": [
+     {
+      "name": "Nielsen, Maren",
+      "id": "NU597362",
+      "lk": ""
+     },
+     {
+      "name": "Schaefer, Ruth",
+      "id": "NU3064069",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Adam, Susanne",
+      "id": "NU1953484",
+      "lk": ""
+     },
+     {
+      "name": "Simanowski, Regina",
+      "id": "NU613034",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "6:3",
+     "6:1"
+    ],
+    "mp": "1:0"
+   },
+   {
+    "heim": [
+     {
+      "name": "Lüdtke, Kerstin",
+      "id": "NU3064068",
+      "lk": ""
+     },
+     {
+      "name": "Winschewski, Anke",
+      "id": "NU3411248",
+      "lk": ""
+     }
+    ],
+    "gast": [
+     {
+      "name": "Petersen, Ines",
+      "id": "NU603788",
+      "lk": ""
+     },
+     {
+      "name": "Behrend, Andrea",
+      "id": "NU606902",
+      "lk": ""
+     }
+    ],
+    "saetze": [
+     "7:6",
+     "6:2"
+    ],
+    "mp": "1:0"
+   }
+  ]
+ }
+}

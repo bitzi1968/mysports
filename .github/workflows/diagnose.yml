@@ -10,13 +10,15 @@ jobs:
           mkdir debug && cd debug
           B="https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa"
           g() { curl -s "$B/$2" -o "$1.html"; sleep 2; }
-          g clubsearch_form "clubSearch?federation=HAM&showSearchForm=1"
-          g clubsearch_leer "clubSearch?federation=HAM&searchFor="
-          g clubsearch_proz "clubSearch?federation=HAM&searchFor=%25"
-          g report "meetingReport?meeting=12939146&federation=TNO&championship=RLNO+Winter+2026%2F27"
-          g team "teamPortrait?targetFed=TNO&team=3733098&championship=RLNO+Winter+2026%2F27"
-          g group "groupPage?targetFed=TNO&championship=RLNO+Winter+2026%2F27&group=31"
-          g report_ham "meetingReport?meeting=13056485&federation=HAM&championship=HAM+Winter+2026%2F27"
+          g s_0 "clubSearch?federation=HAM&region=DE.NO.HAM&showSearchForm=1&searchFor=0"
+          g s_02 "clubSearch?federation=HAM&region=DE.NO.HAM&showSearchForm=1&searchFor=02"
+          g s_e "clubSearch?federation=HAM&region=DE.NO.HAM&showSearchForm=1&searchFor=e"
+          g s_hh "clubSearch?federation=HAM&region=DE.NO.HAM&showSearchForm=1&searchFor=Hamburg"
+          curl -sL "$B/teamPortrait?targetFed=TNO&team=3733098&championship=RLNO+Winter+2026%2F27" -o team.html -w "%{url_effective}\n"; sleep 2
+          curl -sL "$B/groupPage?targetFed=TNO&championship=RLNO+Winter+2026%2F27&group=31" -o group.html -w "%{url_effective}\n"; sleep 2
+          g team_ham "teamPortrait?team=3733060&championship=HAM+Winter+26%2F27"
+          g group_ham "groupPage?championship=HAM+Winter+26%2F27&group=5"
+          g league "leaguePage?championship=HAM+Winter+26%2F27"
           ls -la
           git init -q -b claude/project-thread-lppbat && git add . && git -c user.name=d -c user.email=d@d commit -qm debug
           git push -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" claude/project-thread-lppbat

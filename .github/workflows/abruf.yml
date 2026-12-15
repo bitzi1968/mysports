@@ -20,7 +20,7 @@ concurrency:
 jobs:
   abruf:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 25
     steps:
       - name: Zeitzone prüfen
         id: zeit
@@ -38,7 +38,7 @@ jobs:
 
       - name: nuLiga abrufen
         if: steps.zeit.outputs.laufen == 'ja'
-        run: python3 scraper/abruf.py
+        run: python3 scraper/tennis.py
 
       - name: Daten speichern
         if: steps.zeit.outputs.laufen == 'ja'

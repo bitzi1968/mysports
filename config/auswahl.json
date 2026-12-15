@@ -1,21 +1,60 @@
 {
-  "hinweis": "Ausgewählte Mannschaften (Namen wie bei nuLiga, gelten für alle Saisons). Wird von der Web-App gespeichert und später für Push genutzt.",
-  "mannschaften": [
-    "Damen",
-    "Damen 40",
-    "Damen 40 II",
-    "Damen 50",
-    "Damen 50 II",
-    "Herren II",
-    "Herren III",
-    "Herren 40",
-    "Herren 40 II",
-    "Herren 50",
-    "Herren 50 II",
-    "Herren 55",
-    "Herren 60 II",
-    "Herren 60",
-    "Herren",
-    "Herren 55 II"
-  ]
+  "hinweis": "Auswahl der App. tennis.vereine: nuLiga-Vereins-IDs (werden abgerufen). tennis.mannschaften: je Saison die nuLiga-Team-IDs (für Spielberichte, später Push).",
+  "tennis": {
+    "vereine": [
+      "17902"
+    ],
+    "mannschaften": {
+      "Winter 2025/2026": [
+        "3474296",
+        "3474506",
+        "3474514",
+        "3474363",
+        "3527473",
+        "3438637",
+        "3474099",
+        "3474352",
+        "3474111",
+        "3438628",
+        "3502154",
+        "3474382",
+        "3474576",
+        "3492504"
+      ],
+      "Sommer 2026": [
+        "3613070",
+        "3612186",
+        "3612847",
+        "3612421",
+        "3612113",
+        "3527838",
+        "3612428",
+        "3613105",
+        "3612375",
+        "3612334",
+        "3527773",
+        "3613086",
+        "3612808",
+        "3612827",
+        "3613058"
+      ],
+      "Winter 2026/2027": [
+        "3724125",
+        "3733098",
+        "3733543",
+        "3733628",
+        "3733626",
+        "3733387",
+        "3733176",
+        "3733524",
+        "3733071",
+        "3733338",
+        "3733083",
+        "3733060",
+        "3785772",
+        "3733152",
+        "3790045"
+      ]
+    }
+  }
 }

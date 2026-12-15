@@ -22,7 +22,8 @@
       <button id="zurueck" class="zurueck" hidden aria-label="Zur Startseite">
         <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></svg>
       </button>
-      <h1 class="marke"><a href="#wochenende" id="home">dabei<span>.</span></a></h1>
+      <h1 class="marke"><a href="#start" id="home">dabei<span>.</span></a></h1>
+      <div id="bereich" class="bereich-titel"></div>
     </div>
     <button id="neu" class="rund" aria-label="Aktualisieren" title="Aktualisieren">
       <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" d="M20 11a8 8 0 1 0-2.3 5.7M20 4v7h-7"/></svg>
@@ -37,10 +38,11 @@
 <main id="inhalt" aria-live="polite"></main>
 
 <nav class="leiste" role="tablist">
-  <button data-ansicht="wochenende" role="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11 12 4l8.5 7"/><path d="M6 9.5V20h12V9.5"/><path d="M10 20v-5h4v5"/></svg>Start</button>
-  <button data-ansicht="ergebnisse" role="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Ergebnisse</button>
-  <button data-ansicht="spiele" role="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg>Spiele</button>
-  <button data-ansicht="mannschaften" role="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 20c.8-3.7 3.4-5.5 6.5-5.5s5.7 1.8 6.5 5.5"/><path d="M16 5.3a3.5 3.5 0 0 1 0 6.4M18 14.8c1.8.8 3 2.6 3.5 5.2"/></svg>Teams</button>
+  <button data-tab="uebersicht" role="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Übersicht</button>
+  <button data-tab="ergebnisse" role="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Ergebnisse</button>
+  <button data-tab="spiele" role="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg>Spiele</button>
+  <button data-tab="teams" role="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 20c.8-3.7 3.4-5.5 6.5-5.5s5.7 1.8 6.5 5.5"/><path d="M16 5.3a3.5 3.5 0 0 1 0 6.4M18 14.8c1.8.8 3 2.6 3.5 5.2"/></svg>Teams</button>
+  <button data-tab="spieler" role="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>Spieler</button>
 </nav>
 
 <div id="meldung" class="meldung" hidden></div>

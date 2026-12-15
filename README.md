@@ -8,7 +8,7 @@ Tennis-Mannschaften von Klipper THC (nuLiga Hamburger Tennis-Verband).
 ## Aufbau
 | Teil | Datei |
 |---|---|
-| Abruf von nuLiga (Vereinsseiten *Mannschaften* und *Begegnungen*) | `scraper/abruf.py` (nur Python-Standardbibliothek) |
+| Abruf von nuLiga (Vereinsseiten *Mannschaften* und *Begegnungen*) | `scraper/tennis.py` (nur Python-Standardbibliothek) |
 | Zeitplan: Sa + So 21:00, Do 07:00 Hamburger Zeit, plus manuell | `.github/workflows/abruf.yml` |
 | Ergebnisse und Spielplan je Saison | `data/saison/*.json`, Verzeichnis `data/saisons.json` (vom Abruf geschrieben) |
 | Frühere Saisons (einmalig geholt) | `config/saisons.json` |
@@ -27,6 +27,6 @@ und *Actions: Read and write*. In der App unter *Teams → Einstellungen* einfü
 
 ## Lokal testen
 ```
-python3 scraper/abruf.py
+python3 scraper/tennis.py
 python3 -m http.server   # dann http://localhost:8000
 ```

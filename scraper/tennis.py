@@ -524,7 +524,11 @@ def berichte_abrufen(auswahl):
     rest = MAX_BERICHTE
     ordner = DATEN / "berichte"
     ordner.mkdir(parents=True, exist_ok=True)
-    for saison, ids in auswahl.get("mannschaften", {}).items():
+    # neueste Saison zuerst (Winter 2026/2027 vor Sommer 2026 …)
+    def alter(name):
+        m = re.match(r"(Winter|Sommer) (\d{4})", name)
+        return (int(m[2]), 1 if m[1] == "Winter" else 0) if m else (0, 0)
+    for saison, ids in sorted(auswahl.get("mannschaften", {}).items(), key=lambda x: alter(x[0]), reverse=True):
         ids = set(ids)
         if not ids:
             continue

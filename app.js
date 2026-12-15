@@ -1,22 +1,44 @@
-/* dabei. – Ergebnisdienst, Schritt 1 (Tennis, Klipper THC)
-   Liest data/saisons.json + data/saison/*.json (vom GitHub-Actions-Abruf erzeugt) und config/auswahl.json.
-   Die Mannschaftsauswahl speichert Namen (z. B. "Herren 60"), damit sie für alle Saisons gilt. */
+/* dabei. – Ergebnisdienst
+   Startseite (alle Sportarten) + Tennis-Bereich. Daten: data/tennis/… (vom GitHub-Actions-Abruf),
+   Auswahl: config/auswahl.json (Vereine + Mannschaften je Saison). */
 "use strict";
 
-// GitHub-Projekt aus der Pages-Adresse ableiten (bitzi1968.github.io/mysports)
 const REPO = (() => {
   const h = location.hostname, p = location.pathname.split("/").filter(Boolean);
   if (h.endsWith(".github.io")) return { owner: h.split(".")[0], name: p[0] || h };
   return { owner: "bitzi1968", name: "mysports" };
 })();
 const WORKFLOW = "abruf.yml";
-const SPEICHER = { auswahl: "dabei.auswahl", token: "dabei.token", ansicht: "dabei.ansicht" };
+const SPEICHER = { auswahl: "dabei.auswahl3", token: "dabei.token", sportarten: "dabei.sportarten" };
 
-const zustand = { daten: null, saisons: [], saison: null, auswahl: null, mehr: {}, ansicht: location.hash.slice(1) || "wochenende" };
+// ------------------------------------------------------------ Sportarten
+
+const ICON = {
+  tennis: `<svg class="sport-icon" viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="9.5" cy="9.5" rx="6" ry="6.8" transform="rotate(-45 9.5 9.5)"/><path d="M5.6 9.8l4.1-4.1M7.4 12.6l5.3-5.3M10.2 14.4l4.1-4.1"/><path d="M14.2 14.2l6 6"/><circle cx="19" cy="5" r="1.8"/></svg>`,
+  hockey: `<svg class="sport-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M16.5 2.5 9.8 16.6c-.7 1.6-2.2 2.9-4 2.9H3"/><path d="M3 21.5h3.2"/><circle cx="17.5" cy="19.5" r="2"/></svg>`,
+  padel: `<svg class="sport-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.6 3.2c3.3 0 6.2 2.9 6.2 6.2 0 4-4 7.3-7.6 7.3l-2.7 2.7-3-3 2.7-2.7c0-3.6 3.3-7.6 7.3-7.6"/><path d="M10.4 16.9 5 22.3M7.3 13.8 1.9 19.2"/><circle cx="13.6" cy="8.4" r=".6"/><circle cx="16.2" cy="9.6" r=".6"/><circle cx="14.4" cy="11.4" r=".6"/></svg>`,
+};
+const SPORTARTEN = [
+  { id: "tennis", name: "Tennis", aktiv: true },
+  { id: "hockey", name: "Hockey", aktiv: false },
+  { id: "padel", name: "Padel", aktiv: false },
+];
+
+// ------------------------------------------------------------ Zustand
+
+const zustand = {
+  seite: "start",           // start | tennis
+  tab: "uebersicht",        // uebersicht | ergebnisse | spiele | teams | spieler
+  saison: null,
+  verzeichnis: null,        // data/tennis/saisons.json
+  vereine: null,            // data/tennis/vereine.json (lazy)
+  cache: {},                // zusammengeführte Saisondaten
+  auswahl: null,            // {tennis: {vereine: [], mannschaften: {saison: [ids]}}}
+  mehr: {},
+  suche: "", spieler: null, spielerIndex: null, vereinSuche: "",
+};
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-
-// ------------------------------------------------------------ Daten laden
 
 async function json(pfad) {
   const r = await fetch(`${pfad}?t=${Date.now()}`, { cache: "no-store" });
@@ -24,255 +46,424 @@ async function json(pfad) {
   return r.json();
 }
 
+// ------------------------------------------------------------ Auswahl
+
+const tAuswahl = () => zustand.auswahl.tennis;
+const saisonAuswahl = (saison = zustand.saison) => new Set(tAuswahl().mannschaften[saison] || []);
+function auswahlMerken() {
+  localStorage.setItem(SPEICHER.auswahl, JSON.stringify(zustand.auswahl));
+  auswahlSpeichernSpaeter();
+}
+function sportartenAufStart() {
+  const s = localStorage.getItem(SPEICHER.sportarten);
+  return new Set(s ? JSON.parse(s) : ["tennis"]);
+}
+
+// ------------------------------------------------------------ Laden
+
 async function laden() {
-  try {
-    const v = await json("data/saisons.json");
-    zustand.saisons = v.saisons || [];
-    if (!zustand.saison || !zustand.saisons.some((x) => x.name === zustand.saison)) zustand.saison = v.aktuell;
-    const eintrag = zustand.saisons.find((x) => x.name === zustand.saison);
-    zustand.daten = await json(eintrag.datei);
-  } catch (e) {
-    zustand.daten = null;
-  }
   if (!zustand.auswahl) {
     const lokal = localStorage.getItem(SPEICHER.auswahl);
-    let liste = [];
-    if (lokal) liste = JSON.parse(lokal);
-    else { try { liste = (await json("config/auswahl.json")).mannschaften || []; } catch {} }
-    // Umstellung: früher wurden nuLiga-Team-IDs gespeichert, jetzt Namen
-    if (liste.some((x) => /^\d+$/.test(x)) && zustand.daten) {
-      liste = liste.map((x) => (/^\d+$/.test(x) ? zustand.daten.mannschaften.find((m) => m.id === x)?.name : x)).filter(Boolean);
-      localStorage.setItem(SPEICHER.auswahl, JSON.stringify(liste));
-    }
-    zustand.auswahl = new Set(liste);
+    let a = lokal ? JSON.parse(lokal) : null;
+    if (!a) { try { a = await json("config/auswahl.json"); } catch { a = {}; } }
+    a.tennis = a.tennis || {};
+    a.tennis.vereine = a.tennis.vereine || [];
+    a.tennis.mannschaften = a.tennis.mannschaften || {};
+    zustand.auswahl = { tennis: a.tennis };
   }
-  saisonAuswahl();
+  try {
+    zustand.verzeichnis = await json("data/tennis/saisons.json");
+    zustand.cache = {}; zustand.spielerIndex = null;
+    if (!zustand.saison || !saisonEintrag(zustand.saison)) zustand.saison = zustand.verzeichnis.aktuell;
+    await saisonLaden(zustand.verzeichnis.aktuell);
+    await saisonLaden(zustand.saison);
+  } catch (e) { zustand.verzeichnis = null; }
   zeigen();
 }
 
-function saisonAuswahl() {
-  const sel = $("#saison");
-  sel.innerHTML = zustand.saisons.map((x) => `<option value="${esc(x.name)}" ${x.name === zustand.saison ? "selected" : ""}>${esc(x.name)}${x.aktuell ? " (aktuell)" : ""}</option>`).join("");
-  sel.hidden = !zustand.saisons.length;
+const saisonEintrag = (name) => zustand.verzeichnis?.saisons.find((s) => s.name === name);
+
+async function saisonLaden(name) {
+  if (zustand.cache[name]) return zustand.cache[name];
+  const e = saisonEintrag(name);
+  const d = { saison: name, aktuell: !!e?.aktuell, stand: null, mannschaften: [], spiele: [], vereineMitDaten: new Set() };
+  if (e) {
+    const ids = tAuswahl().vereine.filter((v) => e.vereine[v]);
+    const dateien = await Promise.all(ids.map((v) => json(e.vereine[v].datei).catch(() => null)));
+    const nachSchluessel = new Map();
+    dateien.forEach((f, i) => {
+      if (!f) return;
+      d.vereineMitDaten.add(ids[i]);
+      if (!d.stand || f.stand > d.stand) d.stand = f.stand;
+      for (const t of f.mannschaften) d.mannschaften.push({ ...t, verein: f.verein });
+      for (const s of f.spiele) {
+        const k = s.id || `${s.datum}|${s.heim.name}|${s.gast.name}`;
+        const alt = nachSchluessel.get(k);
+        if (alt) {   // Begegnung zweier gewählter Vereine: zusammenführen
+          alt.mannschaften = [...new Set([...alt.mannschaften, ...s.mannschaften])];
+          if (s.heim.eigen) { alt.heim.eigen = true; alt.heim.id = s.heim.id; }
+          if (s.gast.eigen) { alt.gast.eigen = true; alt.gast.id = s.gast.id; }
+        } else {
+          const kopie = { ...s, heim: { ...s.heim }, gast: { ...s.gast }, mannschaften: [...s.mannschaften] };
+          nachSchluessel.set(k, kopie); d.spiele.push(kopie);
+        }
+      }
+    });
+    d.spiele.sort((a, b) => (a.datum + a.zeit).localeCompare(b.datum + b.zeit));
+  }
+  d.team = new Map(d.mannschaften.map((t) => [t.id, t]));
+  zustand.cache[name] = d;
+  return d;
 }
 
-const istAktuell = () => !!zustand.daten?.aktuell;
+const daten = () => zustand.cache[zustand.saison];
+const aktuelleDaten = () => zustand.cache[zustand.verzeichnis?.aktuell];
 
-// ------------------------------------------------------------ Hilfen
+// ------------------------------------------------------------ Datum
 
 const WT = ["So", "Mo", "Di", "Mi", "Do", "Fr", "Sa"];
 const WT_LANG = ["Sonntag", "Montag", "Dienstag", "Mittwoch", "Donnerstag", "Freitag", "Samstag"];
 const MON = ["Jan.", "Feb.", "März", "Apr.", "Mai", "Juni", "Juli", "Aug.", "Sep.", "Okt.", "Nov.", "Dez."];
-
 function tagDatum(iso) { const [y, m, d] = iso.split("-").map(Number); return new Date(y, m - 1, d); }
 function isoTag(d) { return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`; }
 function heute() { const d = new Date(); d.setHours(0, 0, 0, 0); return d; }
+function plusTage(iso, n) { const d = tagDatum(iso); d.setDate(d.getDate() + n); return isoTag(d); }
 function kurzDatum(iso) { const d = tagDatum(iso); return `${WT[d.getDay()]} ${d.getDate()}.${d.getMonth() + 1}.`; }
 function langDatum(iso) {
-  const d = tagDatum(iso), h = heute(), diff = Math.round((d - h) / 864e5);
+  const d = tagDatum(iso), diff = Math.round((d - heute()) / 864e5);
   const rel = diff === 0 ? "Heute, " : diff === 1 ? "Morgen, " : diff === -1 ? "Gestern, " : "";
   return `${rel}${WT_LANG[d.getDay()]}, ${d.getDate()}. ${MON[d.getMonth()]}`;
 }
-
 function wochenende() {
-  const h = heute(), t = h.getDay();
-  const sa = new Date(h);
+  const h = heute(), t = h.getDay(), sa = new Date(h);
   if (t === 0) sa.setDate(h.getDate() - 1); else sa.setDate(h.getDate() + (6 - t));
-  const so = new Date(sa); so.setDate(sa.getDate() + 1);
-  return [isoTag(sa), isoTag(so)];
+  return [isoTag(sa), plusTage(isoTag(sa), 1)];
 }
 
-const mannschaftNach = (id) => zustand.daten?.mannschaften.find((m) => m.id === id);
-const gewaehlt = (id) => zustand.auswahl.has(mannschaftNach(id)?.name);
-const gespielt = (s) => !!s.matchpunkte || (!!s.status?.trim() && s.datum < isoTag(heute()));
-const meineSpiele = () => (zustand.daten?.spiele || []).filter((s) => s.mannschaften.some(gewaehlt));
+// ------------------------------------------------------------ Spiele
 
-// Sicht einer eigenen Mannschaft auf ein Spiel
+const gespielt = (s) => !!s.matchpunkte || (!!s.status?.trim() && s.datum < isoTag(heute()));
+
+// Jedes Spiel einmal, aus Sicht der ersten gewählten Mannschaft
+function meine(d) {
+  const sel = saisonAuswahl(d.saison);
+  return d.spiele.map((s) => ({ s, id: s.mannschaften.find((i) => sel.has(i)), d })).filter((x) => x.id);
+}
+
 function sicht(s, teamId) {
-  const heimEigen = s.heim.id === teamId || (s.heim.eigen && !s.gast.eigen);
-  const wir = heimEigen ? s.heim : s.gast, die = heimEigen ? s.gast : s.heim;
+  const heim = s.heim.id === teamId || (s.heim.eigen && !s.gast.eigen);
   let klasse = "";
   if (s.matchpunkte) {
-    const [a, b] = s.matchpunkte.split(":").map(Number);
-    const [x, y] = heimEigen ? [a, b] : [b, a];
+    const [a, b] = s.matchpunkte.split(":").map(Number), [x, y] = heim ? [a, b] : [b, a];
     klasse = x > y ? "sieg" : x < y ? "niederlage" : "remis";
-    return { heim: heimEigen, wir, die, klasse, mp: `${x}:${y}`, saetze: dreh(s.saetze, !heimEigen), spiele: dreh(s.spiele, !heimEigen) };
   }
-  return { heim: heimEigen, wir, die, klasse };
-}
-function dreh(e, d) { if (!e || !d) return e; const [a, b] = e.split(":"); return `${b}:${a}`; }
-
-function teamName(id) { const m = mannschaftNach(id); return m ? m.name : ""; }
-
-// ------------------------------------------------------------ Bausteine
-
-function spielZeile(s, teamId, { mitTeam = false, mitDatum = false } = {}) {
-  const v = sicht(s, teamId);
-  const ha = `<span class="marke-ha ${v.heim ? "heim" : "aus"}">${v.heim ? "Heim" : "Auswärts"}</span>`;
-  const team = mitTeam ? `<div class="team-etikett">${esc(teamName(teamId))}</div>` : "";
-  const wann = [mitDatum ? kurzDatum(s.datum) : "", s.zeit].filter(Boolean).join(" · ");
-  let rechts;
-  if (v.mp) {
-    rechts = `<div class="mp ${v.klasse}">${esc(v.mp)}</div><div class="detail">${esc(v.saetze || "")}${v.spiele ? " · " + esc(v.spiele) : ""}</div>`;
-  } else if (s.status?.trim()) {
-    rechts = `<div class="status">${esc(s.status)}</div>`;
-  } else {
-    rechts = `<div class="uhr">${esc(s.zeit || "–")}</div>`;
-  }
-  const meta = [v.mp || s.status?.trim() ? wann : (mitDatum ? kurzDatum(s.datum) : ""), s.halle ? `Halle: ${s.halle}` : ""].filter(Boolean).join(" · ");
-  const tag = s.bericht ? "a" : "div";
-  const href = s.bericht ? ` href="${esc(s.bericht)}" target="_blank" rel="noopener"` : "";
-  return `<${tag} class="spiel"${href}>
-    <div class="links">${team}<div class="gegner">${ha}${esc(v.die.name)}</div><div class="meta">${esc(meta)}${!s.bericht && !v.heim && v.die.adresse ? `${meta ? " · " : ""}<a href="https://maps.apple.com/?daddr=${encodeURIComponent(v.die.adresse)}" target="_blank" rel="noopener">Route</a>` : ""}</div></div>
-    <div class="rechts">${rechts}</div></${tag}>`;
+  return { heim, die: heim ? s.gast : s.heim, klasse };
 }
 
-// Für Listen über alle Mannschaften: ein Eintrag je (Spiel, eigene ausgewählte Mannschaft)
-function eintraege(spiele) {
-  const out = [];
-  for (const s of spiele) for (const id of s.mannschaften) if (gewaehlt(id)) out.push({ s, id });
-  return out;
+function teamLabel(d, id) {
+  const t = d.team.get(id);
+  if (!t) return "";
+  return tAuswahl().vereine.length > 1 ? `${t.name} · ${t.verein.name}` : t.name;
 }
 
-function nachTag(eintr, darstellung) {
-  let html = "", tag = null;
-  for (const { s, id } of eintr) {
-    if (s.datum !== tag) { if (tag) html += "</div>"; tag = s.datum; html += `<h3 class="tag">${esc(langDatum(tag))}</h3><div class="karte">`; }
-    html += spielZeile(s, id, darstellung);
-  }
-  return html + (tag ? "</div>" : "");
-}
-
-function leer(titel, text, knopf = "") { return `<div class="leer"><strong>${esc(titel)}</strong>${text}${knopf}</div>`; }
-const zurAuswahl = `<br><button class="knopf" data-geh="mannschaften">Mannschaften auswählen</button>`;
-
-// Jedes Spiel einmal, aus Sicht der ersten ausgewählten eigenen Mannschaft
-function einmal(spiele) {
-  return spiele.map((s) => ({ s, id: s.mannschaften.find(gewaehlt) }));
-}
-
-// Zeile wie bei nuLiga: Datum/Uhrzeit, Heim – Gast, Ergebnis
-function paarung({ s, id }) {
+function paarung({ s, id, d }, { icon = false } = {}) {
   const v = sicht(s, id);
-  const ergebnis = s.matchpunkte ? `<div class="mp ${v.klasse}">${esc(s.matchpunkte)}</div><div class="detail">${esc(s.saetze)}${s.spiele ? " · " + esc(s.spiele) : ""}</div>`
+  const ergebnis = s.matchpunkte
+    ? `<div class="mp ${v.klasse}">${esc(s.matchpunkte)}</div><div class="detail">${esc(s.saetze)}${s.spiele ? " · " + esc(s.spiele) : ""}</div>`
     : s.status ? `<div class="status">${esc(s.status)}</div>` : "";
-  const info = [teamName(id), s.halle ? `Halle: ${s.halle}` : ""].filter(Boolean).join(" · ");
+  const info = [teamLabel(d, id), s.halle ? `Halle: ${s.halle}` : ""].filter(Boolean).join(" · ");
   const route = !s.bericht && !v.heim && v.die.adresse
-    ? ` · <a href="https://maps.apple.com/?daddr=${encodeURIComponent(v.die.adresse)}" target="_blank" rel="noopener">Route</a>` : "";
+    ? `${info ? " · " : ""}<a href="https://maps.apple.com/?daddr=${encodeURIComponent(v.die.adresse)}" target="_blank" rel="noopener">Route</a>` : "";
   const tag = s.bericht ? "a" : "div";
   const href = s.bericht ? ` href="${esc(s.bericht)}" target="_blank" rel="noopener"` : "";
   return `<${tag} class="paar"${href}>
+    ${icon ? `<div class="paar-icon">${ICON.tennis}</div>` : ""}
     <div class="wann"><div class="dat">${esc(kurzDatum(s.datum))}</div><div class="zeit">${esc(s.zeit)}</div></div>
     <div class="links"><div class="teams"><span class="${s.heim.eigen ? "eigen" : ""}">${esc(s.heim.name)}</span> – <span class="${s.gast.eigen ? "eigen" : ""}">${esc(s.gast.name)}</span></div>
     <div class="meta">${esc(info)}${tag === "div" ? route : ""}</div></div>
     ${ergebnis ? `<div class="rechts">${ergebnis}</div>` : ""}</${tag}>`;
 }
 
-// Liste mit "Mehr anzeigen"
-function liste(schluessel, eintr, anfang) {
+function liste(schluessel, eintr, anfang, opt) {
   const alle = zustand.mehr[schluessel];
-  const sicht = alle ? eintr : eintr.slice(0, anfang);
-  let html = `<div class="karte">${sicht.map(paarung).join("")}`;
+  let html = `<div class="karte">${(alle ? eintr : eintr.slice(0, anfang)).map((e) => paarung(e, opt)).join("")}`;
   if (eintr.length > anfang) html += `<button class="mehr" data-mehr="${schluessel}">${alle ? "Weniger anzeigen" : `Mehr anzeigen (${eintr.length - anfang} weitere)`}</button>`;
   return html + `</div>`;
 }
 
-// ------------------------------------------------------------ Ansichten
+function leer(titel, text = "", knopf = "") { return `<div class="leer"><strong>${esc(titel)}</strong>${text}${knopf}</div>`; }
+const zurAuswahl = `<br><button class="knopf" data-tab="teams">Vereine und Mannschaften wählen</button>`;
 
-const ANSICHTEN = {
-  wochenende() {
-    if (!zustand.auswahl.size) return `<h2 class="titel">Übersicht</h2>` + leer("Noch keine Mannschaften", "Wähle zuerst aus, welche Teams dich interessieren.", zurAuswahl);
-    const meine = einmal(meineSpiele());
+// ------------------------------------------------------------ Startseite (alle Sportarten)
+
+function startseite() {
+  const sichtbar = sportartenAufStart();
+  let html = `<h3 class="tag">Sportarten</h3><div class="karte sportarten">`;
+  for (const sp of SPORTARTEN) {
+    html += `<div class="sport-zeile ${sp.aktiv ? "" : "bald"}">
+      <label class="sport-wahl"><input type="checkbox" data-sport="${sp.id}" ${sp.aktiv && sichtbar.has(sp.id) ? "checked" : ""} ${sp.aktiv ? "" : "disabled"}>
+      ${ICON[sp.id]}<span class="sport-name">${esc(sp.name)}${sp.aktiv ? "" : ` <span class="bald-hinweis">(coming soon)</span>`}</span></label>
+      ${sp.aktiv ? `<button class="pfeil" data-oeffne="${sp.id}" aria-label="${esc(sp.name)} öffnen"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>` : ""}
+    </div>`;
+  }
+  html += `</div>`;
+
+  if (!sichtbar.has("tennis")) return html + leer("Keine Sportart gewählt", "Hake oben an, was du hier sehen willst.");
+  const d = aktuelleDaten();
+  if (!d || !saisonAuswahl(d.saison).size) {
+    return html + leer("Noch keine Teams gewählt", "Wähle im Tennis-Bereich deine Vereine und Mannschaften.",
+      `<br><button class="knopf" data-oeffne="tennis" data-tab="teams">Teams wählen</button>`);
+  }
+  const alle = meine(d);
+  const [sa1, so1] = wochenende(), sa2 = plusTage(sa1, 7), so2 = plusTage(so1, 7);
+  const h = isoTag(heute());
+  const block = (titel, sa, so, eintr) => `<div class="we-kopf"><span>${titel}</span><span class="we-datum">${esc(kurzDatum(sa))} – ${esc(kurzDatum(so))}</span></div>` +
+    (eintr.length ? eintr.map((e) => paarung(e, { icon: true })).join("") : `<div class="woe-frei">spielfrei</div>`);
+  html += `<h3 class="tag">Nächste Spiele deiner Teams</h3><section class="woe">
+    ${block("Dieses Wochenende", sa1, so1, alle.filter((x) => x.s.datum >= h && x.s.datum <= so1))}
+    ${block("Nächstes Wochenende", sa2, so2, alle.filter((x) => x.s.datum > so1 && x.s.datum <= so2))}</section>`;
+  const letzte = alle.filter((x) => (gespielt(x.s) || x.s.status) && x.s.datum < h).reverse();
+  if (letzte.length) html += `<h3 class="tag">Letzte Ergebnisse</h3><div class="sport-titel">${ICON.tennis}Tennis</div>` + liste("start-letzte", letzte, 6, { icon: true });
+  return html;
+}
+
+// ------------------------------------------------------------ Tennis-Bereich
+
+const TABS = {
+  uebersicht() {
+    const d = daten();
+    if (!saisonAuswahl().size) return leer("Noch keine Mannschaften für diese Saison", "", zurAuswahl);
+    const alle = meine(d);
     let html = "";
     let [sa, so] = wochenende();
-    if (istAktuell()) {
-      const we = meine.filter((x) => x.s.datum === sa || x.s.datum === so);
-      html += `<section class="woe"><div class="woe-titel">Dieses Wochenende</div>`;
-      html += we.length ? we.map(paarung).join("")
-        : `<div class="woe-frei"><span class="dat">${esc(kurzDatum(sa))} – ${esc(kurzDatum(so))}</span> spielfrei</div>`;
-      html += `</section>`;
-      const naechste = meine.filter((x) => x.s.datum > so && !gespielt(x.s));
+    if (d.aktuell) {
+      const we = alle.filter((x) => x.s.datum === sa || x.s.datum === so);
+      html += `<section class="woe"><div class="woe-titel">Dieses Wochenende</div>` +
+        (we.length ? we.map((e) => paarung(e)).join("") : `<div class="woe-frei"><span class="dat">${esc(kurzDatum(sa))} – ${esc(kurzDatum(so))}</span> spielfrei</div>`) + `</section>`;
+      const naechste = alle.filter((x) => x.s.datum > so && !gespielt(x.s));
       if (naechste.length) html += `<h3 class="tag">Nächste Spiele bis Saisonende</h3>` + liste("naechste", naechste, 8);
     } else {
-      html += `<h2 class="titel">${esc(zustand.saison)}</h2><p class="untertitel">Abgeschlossene Saison, alle Ergebnisse deiner Mannschaften.</p>`;
+      html += `<p class="untertitel">Alle Ergebnisse deiner Mannschaften in ${esc(d.saison)}.</p>`;
       sa = "9999";
     }
-    const letzte = meine.filter((x) => (gespielt(x.s) || x.s.status) && x.s.datum < sa).reverse();
-    if (letzte.length) html += `<h3 class="tag">${istAktuell() ? "Letzte Ergebnisse" : "Ergebnisse"}</h3>` + liste("letzte", letzte, istAktuell() ? 8 : 20);
-    else if (!istAktuell()) html += leer("Keine Spiele", "Deine Mannschaften haben in dieser Saison nicht gespielt.");
-    if (letzte.length) html += `<div class="zeile-knoepfe"><button class="knopf zweit" data-geh="ergebnisse">Ergebnisse nach Mannschaft</button></div>`;
+    const letzte = alle.filter((x) => (gespielt(x.s) || x.s.status) && x.s.datum < sa).reverse();
+    if (letzte.length) html += `<h3 class="tag">${d.aktuell ? "Letzte Ergebnisse" : "Ergebnisse"}</h3>` + liste("letzte", letzte, d.aktuell ? 8 : 25);
+    else if (!d.aktuell) html += leer("Keine Spiele", "Deine Mannschaften haben in dieser Saison nicht gespielt.");
     return html;
   },
 
   ergebnisse() {
-    let html = `<h2 class="titel">Ergebnisse</h2><p class="untertitel">Neueste zuerst. Tippen öffnet den Spielbericht.</p>`;
-    if (!zustand.auswahl.size) return html + leer("Noch keine Mannschaften", "", zurAuswahl);
-    const teams = (zustand.daten?.mannschaften || []).filter((m) => zustand.auswahl.has(m.name));
-    for (const m of teams) {
-      const sp = zustand.daten.spiele.filter((s) => s.mannschaften.includes(m.id) && gespielt(s)).reverse();
-      const info = [m.rang ? `Platz ${m.rang}` : "", m.punkte ? `${m.punkte} Punkte` : ""].filter(Boolean).join(" · ");
-      html += `<h3 class="tag">${esc(m.gruppe || m.ligaKurz || "")}</h3><div class="karte"><div class="karte-kopf"><h4>${esc(m.name)}</h4><div class="info">${
-        m.tabelle ? `<a href="${esc(m.tabelle)}" target="_blank" rel="noopener">${esc(info || "Tabelle")}</a>` : esc(info)}</div></div>`;
-      html += sp.length ? sp.map((s) => spielZeile(s, m.id, { mitDatum: true })).join("") : `<div class="spiel"><div class="meta">Noch keine Ergebnisse.</div></div>`;
+    const d = daten(), sel = saisonAuswahl();
+    if (!sel.size) return leer("Noch keine Mannschaften für diese Saison", "", zurAuswahl);
+    let html = `<p class="untertitel">Tippen auf ein Spiel öffnet den Spielbericht.</p>`;
+    for (const t of d.mannschaften.filter((m) => sel.has(m.id))) {
+      const sp = d.spiele.filter((s) => s.mannschaften.includes(t.id) && (gespielt(s) || s.status)).reverse();
+      const stand = [t.rang ? `Platz ${t.rang}` : "", t.punkte ? `${t.punkte} Punkte` : ""].filter(Boolean).join(" · ");
+      html += `<div class="karte"><div class="karte-kopf"><div><h4>${esc(t.name)}</h4><div class="info-links">${esc(t.gruppe || t.ligaKurz || "")}${tAuswahl().vereine.length > 1 ? " · " + esc(t.verein.name) : ""}</div></div></div>
+        <div class="tabellen-zeile">
+          ${t.tabelle ? `<a class="tabelle-link" href="${esc(t.tabelle)}" target="_blank" rel="noopener"><span>Tabelle</span><b>${esc(stand || "ansehen")}</b><i>›</i></a>`
+            : `<span class="tabelle-link aus"><span>Tabelle</span><b>${d.aktuell ? "–" : "nur in nuLiga"}</b></span>`}
+          ${t.meldeliste ? `<a class="tabelle-link" href="${esc(t.meldeliste)}" target="_blank" rel="noopener"><span>Meldeliste</span><i>›</i></a>` : ""}
+        </div>`;
+      html += sp.length ? sp.map((s) => paarung({ s, id: t.id, d })).join("") : `<div class="paar"><div class="meta">Noch keine Ergebnisse.</div></div>`;
       html += `</div>`;
     }
     return html;
   },
 
   spiele() {
-    let html = `<h2 class="titel">Kommende Spiele</h2><p class="untertitel">Alle ausgewählten Mannschaften.</p>`;
-    if (!zustand.auswahl.size) return html + leer("Noch keine Mannschaften", "", zurAuswahl);
+    const d = daten();
+    if (!saisonAuswahl().size) return leer("Noch keine Mannschaften für diese Saison", "", zurAuswahl);
     const h = isoTag(heute());
-    const e = eintraege(meineSpiele().filter((s) => s.datum >= h && !gespielt(s)));
-    if (!e.length) return html + leer("Keine Spiele mehr", istAktuell() ? "In dieser Saison stehen keine weiteren Spiele an." : `${esc(zustand.saison)} ist abgeschlossen. Oben kannst du die aktuelle Saison wählen.`);
-    return html + nachTag(e, { mitTeam: true });
+    const e = meine(d).filter((x) => x.s.datum >= h && !gespielt(x.s));
+    if (!e.length) return leer("Keine Spiele mehr", d.aktuell ? "In dieser Saison stehen keine weiteren Spiele an." : `${esc(d.saison)} ist abgeschlossen.`);
+    let html = "", tag = null;
+    for (const x of e) {
+      if (x.s.datum !== tag) { if (tag) html += "</div>"; tag = x.s.datum; html += `<h3 class="tag">${esc(langDatum(tag))}</h3><div class="karte">`; }
+      html += paarung(x);
+    }
+    return html + "</div>";
   },
 
-  mannschaften() {
-    const d = zustand.daten;
-    let html = `<h2 class="titel">Mannschaften</h2><p class="untertitel">${esc(d?.verein?.name || "")}${d?.saison ? " · " + esc(d.saison) : ""}</p>`;
-    if (!d) return html + leer("Noch keine Daten", "Der erste Abruf von nuLiga ist noch nicht gelaufen.");
-    html += `<div class="karte auswahl">`;
-    let bereich = null;
-    for (const m of d.mannschaften) {
-      if (m.bereich && m.bereich !== bereich) { bereich = m.bereich; html += `<div class="bereich">${esc(bereich)}</div>`; }
-      html += `<label><input type="checkbox" value="${esc(m.name)}" ${zustand.auswahl.has(m.name) ? "checked" : ""}>
-        <div><div class="name">${esc(m.name)}</div><div class="gruppe">${esc(m.gruppe)}${m.ligaKurz && m.ligaKurz !== m.gruppe ? " · " + esc(m.ligaKurz) : ""}</div></div></label>`;
+  teams() {
+    const d = daten(), a = tAuswahl(), sel = saisonAuswahl();
+    const vereinName = (id) => zustand.vereine?.find((v) => v.id === id)?.name
+      || d.mannschaften.find((t) => t.verein.id === id)?.verein.name
+      || zustand.verzeichnis.saisons.map((x) => x.vereine[id]?.name).find(Boolean)
+      || `Verein ${id}`;
+    if (!zustand.vereine) json("data/tennis/vereine.json").then((v) => { zustand.vereine = v.vereine; if (zustand.tab === "teams") zeigen(); }).catch(() => {});
+    let html = `<p class="untertitel">Erst Vereine wählen, dann je Saison die Mannschaften. Die Saison wählst du oben.</p>`;
+
+    html += `<h3 class="tag">1. Vereine</h3><div class="karte">`;
+    html += a.vereine.length ? a.vereine.map((v) => `<div class="wahl-zeile"><span class="name">${esc(vereinName(v))}</span>
+        <button class="klein-knopf" data-verein-weg="${esc(v)}">Entfernen</button></div>`).join("") : `<div class="wahl-zeile leise">Noch kein Verein gewählt.</div>`;
+    html += `<div class="suchfeld"><input type="search" id="vereinsuche" placeholder="Verein hinzufügen: Name oder Ort …" value="${esc(zustand.vereinSuche)}" autocomplete="off"></div>
+      <div id="vereintreffer">${vereinTreffer()}</div></div>`;
+
+    html += `<h3 class="tag">2. Mannschaften ${esc(zustand.saison)}</h3>`;
+    if (!a.vereine.length) html += leer("Zuerst einen Verein wählen");
+    for (const v of a.vereine) {
+      const teams = d.mannschaften.filter((t) => t.verein.id === v);
+      html += `<div class="karte auswahl"><div class="bereich">${esc(vereinName(v))}</div>`;
+      if (!d.vereineMitDaten.has(v)) {
+        html += `<div class="wahl-zeile leise">Für diesen Verein liegen noch keine Daten vor. Sie kommen mit dem nächsten Abruf${localStorage.getItem(SPEICHER.token) ? "" : " (Sa/So 21 Uhr, Do 7 Uhr)"}.</div>`;
+      } else if (!teams.length) {
+        html += `<div class="wahl-zeile leise">Keine Mannschaften in dieser Saison.</div>`;
+      }
+      let bereich = null;
+      for (const t of teams) {
+        if (t.bereich && t.bereich !== bereich) { bereich = t.bereich; html += `<div class="unterbereich">${esc(bereich)}</div>`; }
+        html += `<div class="team-zeile"><label><input type="checkbox" data-team="${esc(t.id)}" ${sel.has(t.id) ? "checked" : ""}>
+          <div><div class="name">${esc(t.name)}</div><div class="gruppe">${esc(t.gruppe || t.ligaKurz || "")}</div></div></label>
+          ${t.meldeliste ? `<a class="meldeliste" href="${esc(t.meldeliste)}" target="_blank" rel="noopener">Meldeliste ›</a>` : ""}</div>`;
+      }
+      html += `</div>`;
     }
-    html += `</div><div class="zeile-knoepfe"><button class="knopf" id="speichern">Im Projekt speichern</button></div>`;
+    if (!sel.size && d.mannschaften.length) {
+      const andere = zustand.verzeichnis.saisons.find((s) => s.name !== zustand.saison && (a.mannschaften[s.name] || []).length);
+      if (andere) html += `<div class="zeile-knoepfe"><button class="knopf zweit" data-uebernehmen="${esc(andere.name)}">Gleiche Mannschaften wie ${esc(andere.name)} wählen</button></div>`;
+    }
+
+    html += `<h3 class="tag">Deine Auswahl</h3><div class="karte gesamt">`;
+    if (!a.vereine.length) html += `<div class="wahl-zeile leise">Noch nichts gewählt.</div>`;
+    for (const v of a.vereine) {
+      const namen = d.mannschaften.filter((t) => t.verein.id === v && sel.has(t.id)).map((t) => t.name);
+      html += `<div class="wahl-zeile"><div><div class="name">${esc(vereinName(v))}</div><div class="gruppe">${namen.length ? esc(namen.join(", ")) : "keine Mannschaft in " + esc(zustand.saison)}</div></div></div>`;
+    }
+    const andere = Object.entries(a.mannschaften).filter(([s, ids]) => s !== zustand.saison && ids.length).map(([s, ids]) => `${s}: ${ids.length}`);
+    if (andere.length) html += `<div class="wahl-zeile leise">Andere Saisons: ${esc(andere.join(" · "))} Mannschaften</div>`;
+    html += `</div>`;
+
     const token = localStorage.getItem(SPEICHER.token);
-    html += `<div class="karte"><details><summary>Einstellungen</summary><div class="einstellungen">
-      Die Auswahl gilt sofort auf diesem Gerät. Um sie im Projekt zu speichern und den nuLiga-Abruf per Knopf zu starten,
-      braucht die App einmalig einen GitHub-Schlüssel (fein abgestuftes Token nur für <b>${esc(REPO.owner)}/${esc(REPO.name)}</b>
-      mit „Contents“ und „Actions“: Lesen und Schreiben). Er bleibt nur auf diesem Gerät.
+    html += `<div class="karte"><details ${token ? "" : "open"}><summary>Speichern und Abruf</summary><div class="einstellungen">
+      ${token ? "Deine Auswahl wird automatisch im Projekt gespeichert. Neue Vereine werden sofort abgerufen (dauert ein paar Minuten)."
+        : "Ohne GitHub-Schlüssel gilt die Auswahl nur auf diesem Gerät, und neu gewählte Vereine werden nicht abgerufen. Schlüssel: fein abgestuftes Token nur für <b>" + esc(REPO.owner + "/" + REPO.name) + "</b> mit „Contents“ und „Actions“: Lesen und Schreiben."}
       <input type="password" id="token" placeholder="github_pat_…" value="${token ? "••••••••" : ""}" autocomplete="off">
       <div class="zeile-knoepfe"><button class="knopf zweit" id="token-sichern">Schlüssel sichern</button>
       ${token ? `<button class="knopf zweit" id="token-weg">Entfernen</button>` : ""}</div>
-      Datenquelle: <a href="${esc(d.verein?.quelle || "#")}" target="_blank" rel="noopener">nuLiga HTV</a>.
-      Automatischer Abruf Sa und So 21 Uhr, Do 7 Uhr.
+      Automatischer Abruf Sa und So 21 Uhr, Do 7 Uhr. Quelle: nuLiga Hamburger Tennis-Verband.
     </div></details></div>`;
     return html;
   },
+
+  spieler() {
+    let html = `<div class="suchfeld gross"><input type="search" id="spielersuche" placeholder="Spieler suchen …" value="${esc(zustand.suche)}" autocomplete="off"></div>`;
+    if (!zustand.spielerIndex) {
+      spielerIndexLaden();
+      return html + `<div class="leer">Spielberichte werden geladen …</div>`;
+    }
+    if (zustand.spieler) return html + spielerSeite(zustand.spieler);
+    return html + `<div id="spielertreffer">${spielerTreffer()}</div>`;
+  },
 };
+
+// ------------------------------------------------------------ Vereinssuche
+
+function vereinTreffer() {
+  const q = zustand.vereinSuche.trim().toLowerCase();
+  if (q.length < 2) return "";
+  if (!zustand.vereine) return `<div class="wahl-zeile leise">Lade Vereinsliste …</div>`;
+  const gew = new Set(tAuswahl().vereine);
+  const t = zustand.vereine.filter((v) => `${v.name} ${v.ort} ${v.nr}`.toLowerCase().includes(q)).slice(0, 25);
+  if (!t.length) return `<div class="wahl-zeile leise">Kein Verein gefunden.</div>`;
+  return t.map((v) => `<label class="wahl-zeile treffer"><input type="checkbox" data-verein="${esc(v.id)}" ${gew.has(v.id) ? "checked" : ""}>
+    <div><div class="name">${esc(v.name)}</div><div class="gruppe">${esc(v.ort)} · Nr. ${esc(v.nr)}</div></div></label>`).join("");
+}
+
+// ------------------------------------------------------------ Spielersuche
+
+async function spielerIndexLaden() {
+  if (zustand.indexLaedt) return;
+  zustand.indexLaedt = true;
+  const index = new Map();
+  for (const e of zustand.verzeichnis?.saisons || []) {
+    if (!e.berichte) continue;
+    const [d, b] = await Promise.all([saisonLaden(e.name), json(e.berichte).catch(() => ({}))]);
+    const nachId = new Map(d.spiele.filter((s) => s.id).map((s) => [s.id, s]));
+    for (const [mid, ber] of Object.entries(b)) {
+      const s = nachId.get(mid);
+      if (!s) continue;
+      for (const [art, spiele] of [["Einzel", ber.einzel], ["Doppel", ber.doppel]]) {
+        for (const sp of spiele) {
+          const [a, bb] = (sp.mp || "0:0").split(":").map(Number);
+          for (const seite of ["heim", "gast"]) {
+            const gegen = seite === "heim" ? "gast" : "heim";
+            const sieg = sp.mp ? (seite === "heim" ? a > bb : bb > a) : null;
+            for (const p of sp[seite]) {
+              const key = p.id || p.name;
+              if (!index.has(key)) index.set(key, { key, name: p.name, lk: p.lk, eintraege: [] });
+              const eintrag = index.get(key);
+              eintrag.eintraege.push({
+                saison: e.name, datum: s.datum, art, sieg, bericht: s.bericht, lk: p.lk,
+                team: s[seite].name, gegnerTeam: s[gegen].name,
+                partner: sp[seite].filter((q) => (q.id || q.name) !== key).map((q) => q.name),
+                gegner: sp[gegen].map((q) => q.name),
+                saetze: sp.saetze.map((x) => (seite === "heim" ? x : x.split(":").reverse().join(":"))),
+              });
+            }
+          }
+        }
+      }
+    }
+  }
+  for (const p of index.values()) {
+    p.eintraege.sort((x, y) => y.datum.localeCompare(x.datum));
+    p.lk = p.eintraege.find((x) => x.lk)?.lk || "";
+  }
+  zustand.spielerIndex = [...index.values()].sort((a, b) => a.name.localeCompare(b.name, "de"));
+  zustand.indexLaedt = false;
+  if (zustand.seite === "tennis" && zustand.tab === "spieler") zeigen();
+}
+
+function spielerTreffer() {
+  const q = zustand.suche.trim().toLowerCase();
+  if (!zustand.spielerIndex.length) return leer("Noch keine Spielberichte", "Sie werden beim Abruf für deine gewählten Mannschaften geholt.");
+  if (q.length < 2) return `<p class="untertitel">${zustand.spielerIndex.length} Spieler aus den Spielberichten deiner Mannschaften, alle Saisons. Mindestens zwei Buchstaben eingeben.</p>`;
+  const t = zustand.spielerIndex.filter((p) => p.name.toLowerCase().includes(q)).slice(0, 40);
+  if (!t.length) return `<div class="leer">Niemand gefunden.</div>`;
+  return `<div class="karte">${t.map((p) => {
+    const teams = [...new Set(p.eintraege.map((e) => e.team))];
+    return `<button class="spieler-zeile" data-spieler="${esc(p.key)}"><div><div class="name">${esc(p.name)}</div><div class="gruppe">${esc(teams.slice(0, 3).join(", "))}${p.lk ? " · LK " + esc(p.lk) : ""}</div></div><span class="zahl">${p.eintraege.length}</span><i>›</i></button>`;
+  }).join("")}</div>`;
+}
+
+function spielerSeite(key) {
+  const p = zustand.spielerIndex.find((x) => x.key === key);
+  if (!p) return "";
+  const bilanz = (art) => { const e = p.eintraege.filter((x) => x.art === art && x.sieg !== null); return `${e.filter((x) => x.sieg).length}:${e.filter((x) => !x.sieg).length}`; };
+  let html = `<button class="zurueck-link" data-spieler-weg>‹ Alle Spieler</button>
+    <div class="karte spieler-kopf"><h4>${esc(p.name)}</h4><div class="gruppe">${p.lk ? "LK " + esc(p.lk) + " · " : ""}Siege:Niederlagen Einzel ${bilanz("Einzel")} · Doppel ${bilanz("Doppel")}</div></div>`;
+  let saison = null;
+  for (const e of p.eintraege) {
+    if (e.saison !== saison) { if (saison) html += `</div>`; saison = e.saison; html += `<h3 class="tag">${esc(saison)}</h3><div class="karte">`; }
+    const tag = e.bericht ? "a" : "div";
+    html += `<${tag} class="paar" ${e.bericht ? `href="${esc(e.bericht)}" target="_blank" rel="noopener"` : ""}>
+      <div class="wann"><div class="dat">${esc(kurzDatum(e.datum))}</div><div class="zeit">${e.art}</div></div>
+      <div class="links"><div class="teams">${e.partner.length ? `mit ${esc(e.partner.join(", "))}, ` : ""}gegen ${esc(e.gegner.join(" / "))}</div>
+      <div class="meta">${esc(e.team)} – ${esc(e.gegnerTeam)}</div></div>
+      <div class="rechts"><div class="mp ${e.sieg === null ? "" : e.sieg ? "sieg" : "niederlage"}">${e.sieg === null ? "–" : e.sieg ? "S" : "N"}</div><div class="detail">${esc(e.saetze.join(" "))}</div></div></${tag}>`;
+  }
+  return html + (saison ? `</div>` : "");
+}
 
 // ------------------------------------------------------------ Anzeige
 
 function zeigen() {
-  const d = zustand.daten;
-  if (d?.stand) {
-    const t = new Date(d.stand);
-    $("#stand").textContent = `Stand ${t.toLocaleDateString("de-DE", { day: "numeric", month: "numeric" })}, ${t.toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })} Uhr`;
-  } else $("#stand").textContent = "Noch keine Daten";
-  if (!d && zustand.ansicht !== "mannschaften") {
-    $("#inhalt").innerHTML = leer("Noch keine Daten", "Der erste Abruf von nuLiga ist noch nicht gelaufen. Tippe oben auf Aktualisieren.");
-  } else if (!zustand.auswahl.size && d && zustand.ansicht !== "mannschaften") {
-    zustand.ansicht = "mannschaften"; return zeigen();
-  } else {
-    if (!ANSICHTEN[zustand.ansicht]) zustand.ansicht = "wochenende";
-    $("#inhalt").innerHTML = ANSICHTEN[zustand.ansicht]();
-  }
-  $("#zurueck").hidden = zustand.ansicht === "wochenende";
-  document.querySelectorAll(".leiste button").forEach((b) => b.setAttribute("aria-selected", b.dataset.ansicht === zustand.ansicht));
+  const inTennis = zustand.seite === "tennis";
+  document.body.classList.toggle("start", !inTennis);
+  $("#zurueck").hidden = !inTennis;
+  $("#bereich").innerHTML = inTennis ? `${ICON.tennis}<span>Tennis</span>` : "";
+  const sel = $("#saison");
+  sel.hidden = !inTennis || !zustand.verzeichnis;
+  if (!sel.hidden) sel.innerHTML = zustand.verzeichnis.saisons.map((x) => `<option value="${esc(x.name)}" ${x.name === zustand.saison ? "selected" : ""}>${esc(x.name)}${x.aktuell ? " (aktuell)" : ""}</option>`).join("");
+  const d = inTennis ? daten() : aktuelleDaten();
+  $("#stand").textContent = d?.stand ? `Stand ${new Date(d.stand).toLocaleDateString("de-DE", { day: "numeric", month: "numeric" })}, ${new Date(d.stand).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })} Uhr` : "";
+
+  if (!zustand.verzeichnis) $("#inhalt").innerHTML = leer("Noch keine Daten", "Der erste Abruf ist noch nicht gelaufen.");
+  else if (!inTennis) $("#inhalt").innerHTML = startseite();
+  else if (!d) { $("#inhalt").innerHTML = leer("Lade …"); saisonLaden(zustand.saison).then(zeigen); }
+  else $("#inhalt").innerHTML = (TABS[zustand.tab] || TABS.uebersicht)();
+  document.querySelectorAll(".leiste button").forEach((b) => b.setAttribute("aria-selected", inTennis && b.dataset.tab === zustand.tab));
 }
 
 function melden(text, ms = 3500) {
@@ -280,7 +471,23 @@ function melden(text, ms = 3500) {
   clearTimeout(melden.t); melden.t = setTimeout(() => (m.hidden = true), ms);
 }
 
-// ------------------------------------------------------------ GitHub-Aktionen
+// ------------------------------------------------------------ Navigation
+
+function gehe(seite, tab = zustand.tab, verlauf = true) {
+  if (!TABS[tab]) tab = "uebersicht";
+  zustand.seite = seite; zustand.tab = tab; zustand.mehr = {};
+  if (tab !== "spieler") zustand.spieler = null;
+  if (verlauf) history.pushState({ seite, tab }, "", seite === "start" ? "#start" : `#tennis-${tab}`);
+  zeigen(); window.scrollTo(0, 0);
+}
+function ausHash() {
+  const h = location.hash.slice(1);
+  if (h.startsWith("tennis-") && TABS[h.slice(7)]) return { seite: "tennis", tab: h.slice(7) };
+  return { seite: "start", tab: "uebersicht" };
+}
+window.addEventListener("popstate", (e) => { const z = e.state || ausHash(); gehe(z.seite, z.tab, false); });
+
+// ------------------------------------------------------------ GitHub
 
 async function gh(pfad, opt = {}) {
   const token = localStorage.getItem(SPEICHER.token);
@@ -292,76 +499,111 @@ async function gh(pfad, opt = {}) {
   return r.status === 204 ? null : r.json();
 }
 
-async function auswahlSpeichern() {
-  const ids = [...zustand.auswahl];
-  localStorage.setItem(SPEICHER.auswahl, JSON.stringify(ids));
-  if (!localStorage.getItem(SPEICHER.token)) return melden("Auf diesem Gerät gespeichert. Fürs Projekt fehlt der GitHub-Schlüssel (Einstellungen).", 5000);
+function auswahlSpeichernSpaeter(abrufDanach = false) {
+  if (!localStorage.getItem(SPEICHER.token)) return;
+  clearTimeout(auswahlSpeichernSpaeter.t);
+  auswahlSpeichernSpaeter.abruf ||= abrufDanach;
+  auswahlSpeichernSpaeter.t = setTimeout(async () => {
+    const abruf = auswahlSpeichernSpaeter.abruf; auswahlSpeichernSpaeter.abruf = false;
+    try {
+      const alt = await gh("/contents/config/auswahl.json");
+      const inhalt = JSON.stringify({ hinweis: "Auswahl der App. tennis.vereine: nuLiga-Vereins-IDs (werden abgerufen). tennis.mannschaften: je Saison die nuLiga-Team-IDs (für Spielberichte, später Push).", ...zustand.auswahl }, null, 2) + "\n";
+      await gh("/contents/config/auswahl.json", { method: "PUT", body: JSON.stringify({
+        message: "Auswahl aus der App", sha: alt.sha, content: btoa(String.fromCharCode(...new TextEncoder().encode(inhalt))) }) });
+      if (abruf) await abrufStarten(); else melden("Auswahl gespeichert.", 1800);
+    } catch (e) { melden(`Speichern im Projekt fehlgeschlagen (${e.message}). Auf dem Gerät ist sie gesichert.`, 5000); }
+  }, 1500);
+}
+
+async function abrufStarten() {
+  const knopf = $("#neu"); knopf.classList.add("dreht");
+  const vorher = zustand.verzeichnis?.stand;
   try {
-    const alt = await gh("/contents/config/auswahl.json");
-    const inhalt = JSON.stringify({ hinweis: "Ausgewählte Mannschaften (Namen wie bei nuLiga, gelten für alle Saisons). Wird von der Web-App gespeichert und später für Push genutzt.",
-      mannschaften: ids }, null, 2) + "\n";
-    await gh("/contents/config/auswahl.json", { method: "PUT", body: JSON.stringify({
-      message: "Mannschaftsauswahl aus der App", sha: alt.sha,
-      content: btoa(String.fromCharCode(...new TextEncoder().encode(inhalt))) }) });
-    melden("Auswahl im Projekt gespeichert.");
-  } catch (e) { melden(`Speichern im Projekt fehlgeschlagen (${e.message}). Auf dem Gerät ist sie gesichert.`, 5000); }
+    await gh(`/actions/workflows/${WORKFLOW}/dispatches`, { method: "POST", body: JSON.stringify({ ref: "main" }) });
+    melden("Abruf bei nuLiga gestartet, dauert ein paar Minuten …", 240000);
+    for (let i = 0; i < 40; i++) {
+      await new Promise((r) => setTimeout(r, 15000));
+      try { const v = await json("data/tennis/saisons.json"); if (v.stand !== vorher) { await laden(); melden("Aktuell."); return; } } catch {}
+    }
+    melden("Der Abruf braucht länger. Später nochmal tippen.", 5000);
+  } catch (e) { melden(`Abruf nicht möglich (${e.message}).`, 5000); }
+  finally { knopf.classList.remove("dreht"); }
 }
 
 async function aktualisieren() {
-  const knopf = $("#neu"); knopf.classList.add("dreht");
-  const vorher = zustand.saisons.find((x) => x.aktuell)?.stand;
-  try {
-    if (!localStorage.getItem(SPEICHER.token)) {
-      await laden();
-      melden("Neu geladen. Für einen frischen nuLiga-Abruf den GitHub-Schlüssel in den Einstellungen hinterlegen.", 5000);
-      return;
-    }
-    await gh(`/actions/workflows/${WORKFLOW}/dispatches`, { method: "POST", body: JSON.stringify({ ref: "main" }) });
-    melden("Abruf bei nuLiga gestartet, dauert etwa 1–2 Minuten …", 120000);
-    for (let i = 0; i < 16; i++) {           // bis zu 4 Minuten warten
-      await new Promise((r) => setTimeout(r, 15000));
-      try {
-        const v = await json("data/saisons.json"), akt = v.saisons.find((x) => x.aktuell);
-        if (akt && akt.stand !== vorher) { zustand.saison = v.aktuell; await laden(); melden("Aktuell."); return; }
-      } catch {}
-    }
-    melden("Der Abruf braucht länger. Später nochmal tippen.", 5000);
-  } catch (e) {
-    melden(`Abruf nicht möglich (${e.message}).`, 5000);
-  } finally { knopf.classList.remove("dreht"); }
+  if (!localStorage.getItem(SPEICHER.token)) {
+    const k = $("#neu"); k.classList.add("dreht"); await laden(); k.classList.remove("dreht");
+    return melden("Neu geladen. Für einen frischen nuLiga-Abruf den GitHub-Schlüssel hinterlegen (Tennis → Teams).", 5000);
+  }
+  abrufStarten();
+}
+
+async function vereineNeuLaden() {
+  zustand.cache = {}; zustand.spielerIndex = null;
+  await saisonLaden(zustand.verzeichnis.aktuell); await saisonLaden(zustand.saison);
 }
 
 // ------------------------------------------------------------ Ereignisse
 
-document.querySelector(".leiste").addEventListener("click", (e) => {
-  const b = e.target.closest("button"); if (!b) return;
-  wechseln(b.dataset.ansicht);
-});
-function wechseln(ansicht, verlauf = true) {
-  zustand.ansicht = ansicht; zustand.mehr = {};
-  if (verlauf) history.pushState({ ansicht }, "", "#" + ansicht);
-  zeigen(); window.scrollTo(0, 0);
-}
-window.addEventListener("popstate", (e) => wechseln(e.state?.ansicht || "wochenende", false));
+$(".leiste").addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) gehe("tennis", b.dataset.tab); });
 $("#neu").addEventListener("click", aktualisieren);
-$("#saison").addEventListener("change", async (e) => { zustand.saison = e.target.value; zustand.mehr = {}; await laden(); window.scrollTo(0, 0); });
-$("#zurueck").addEventListener("click", () => wechseln("wochenende"));
-$("#home").addEventListener("click", (e) => { e.preventDefault(); wechseln("wochenende"); });
-$("#inhalt").addEventListener("change", (e) => {
-  if (e.target.type !== "checkbox") return;
-  e.target.checked ? zustand.auswahl.add(e.target.value) : zustand.auswahl.delete(e.target.value);
-  localStorage.setItem(SPEICHER.auswahl, JSON.stringify([...zustand.auswahl]));
+$("#zurueck").addEventListener("click", () => gehe("start"));
+$("#home").addEventListener("click", (e) => { e.preventDefault(); gehe("start"); });
+$("#saison").addEventListener("change", async (e) => {
+  zustand.saison = e.target.value; zustand.mehr = {}; zustand.spieler = null;
+  await saisonLaden(zustand.saison); zeigen(); window.scrollTo(0, 0);
 });
-$("#inhalt").addEventListener("click", (e) => {
+
+$("#inhalt").addEventListener("change", async (e) => {
+  const t = e.target;
+  if (t.dataset.sport) {
+    const s = sportartenAufStart(); t.checked ? s.add(t.dataset.sport) : s.delete(t.dataset.sport);
+    localStorage.setItem(SPEICHER.sportarten, JSON.stringify([...s])); zeigen();
+  } else if (t.dataset.team) {
+    const ids = saisonAuswahl(); t.checked ? ids.add(t.dataset.team) : ids.delete(t.dataset.team);
+    tAuswahl().mannschaften[zustand.saison] = [...ids]; auswahlMerken(); zustand.spielerIndex = null;
+  } else if (t.dataset.verein) {
+    const id = t.dataset.verein;
+    if (t.checked && !tAuswahl().vereine.includes(id)) tAuswahl().vereine.push(id);
+    if (!t.checked) tAuswahl().vereine = tAuswahl().vereine.filter((x) => x !== id);
+    localStorage.setItem(SPEICHER.auswahl, JSON.stringify(zustand.auswahl));
+    auswahlSpeichernSpaeter(t.checked);
+    await vereineNeuLaden(); zustand.vereinSuche = ""; zeigen();
+    if (t.checked) melden(localStorage.getItem(SPEICHER.token) ? "Verein hinzugefügt, Daten werden geholt …" : "Verein hinzugefügt. Daten kommen mit dem nächsten Abruf.", 4000);
+  }
+});
+
+$("#inhalt").addEventListener("input", (e) => {
+  if (e.target.id === "vereinsuche") { zustand.vereinSuche = e.target.value; $("#vereintreffer").innerHTML = vereinTreffer(); }
+  if (e.target.id === "spielersuche") {
+    zustand.suche = e.target.value;
+    const el = $("#spielertreffer");
+    if (el) el.innerHTML = spielerTreffer();
+    else { zustand.spieler = null; zeigen(); const f = $("#spielersuche"); f.focus(); f.setSelectionRange(f.value.length, f.value.length); }
+  }
+});
+
+$("#inhalt").addEventListener("click", async (e) => {
   const t = e.target.closest("button"); if (!t) return;
-  if (t.dataset.geh) wechseln(t.dataset.geh);
+  if (t.dataset.oeffne) gehe("tennis", t.dataset.tab || "uebersicht");
+  else if (t.dataset.tab) gehe("tennis", t.dataset.tab);
   else if (t.dataset.mehr) { zustand.mehr[t.dataset.mehr] = !zustand.mehr[t.dataset.mehr]; zeigen(); }
-  else if (t.id === "speichern") auswahlSpeichern();
+  else if (t.dataset.vereinWeg) {
+    tAuswahl().vereine = tAuswahl().vereine.filter((x) => x !== t.dataset.vereinWeg); auswahlMerken();
+    await vereineNeuLaden(); zeigen();
+  } else if (t.dataset.uebernehmen) {
+    const quelle = await saisonLaden(t.dataset.uebernehmen), d = daten();
+    const namen = new Set(quelle.mannschaften.filter((m) => saisonAuswahl(quelle.saison).has(m.id)).map((m) => m.verein.id + "|" + m.name));
+    tAuswahl().mannschaften[zustand.saison] = d.mannschaften.filter((m) => namen.has(m.verein.id + "|" + m.name)).map((m) => m.id);
+    auswahlMerken(); zeigen();
+  } else if (t.dataset.spieler) { zustand.spieler = t.dataset.spieler; zeigen(); window.scrollTo(0, 0); }
+  else if (t.hasAttribute("data-spieler-weg")) { zustand.spieler = null; zeigen(); }
   else if (t.id === "token-sichern") {
     const v = $("#token").value.trim();
-    if (v && !v.startsWith("•")) { localStorage.setItem(SPEICHER.token, v); melden("Schlüssel gesichert."); zeigen(); }
+    if (v && !v.startsWith("•")) { localStorage.setItem(SPEICHER.token, v); melden("Schlüssel gesichert."); auswahlSpeichernSpaeter(); zeigen(); }
   } else if (t.id === "token-weg") { localStorage.removeItem(SPEICHER.token); melden("Schlüssel entfernt."); zeigen(); }
 });
 document.addEventListener("visibilitychange", () => { if (!document.hidden) laden(); });
 
+{ const z = ausHash(); zustand.seite = z.seite; zustand.tab = z.tab; history.replaceState(z, "", z.seite === "start" ? "#start" : `#tennis-${z.tab}`); }
 laden();

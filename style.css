@@ -124,7 +124,7 @@ details summary { cursor: pointer; padding: 12px 14px; font-weight: 600; }
 
 .leiste {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 6;
-  display: grid; grid-template-columns: repeat(4, 1fr);
+  display: grid; grid-template-columns: repeat(5, 1fr);
   padding: 6px 6px calc(6px + env(safe-area-inset-bottom));
   background: color-mix(in srgb, var(--flaeche) 90%, transparent);
   -webkit-backdrop-filter: saturate(180%) blur(16px); backdrop-filter: saturate(180%) blur(16px);
@@ -168,3 +168,65 @@ a { color: var(--akzent); }
 .paar .mp.sieg { color: var(--sieg); } .paar .mp.niederlage { color: var(--niederlage); } .paar .mp.remis { color: var(--remis); }
 .paar .detail { font-size: 11.5px; color: var(--leise); font-variant-numeric: tabular-nums; white-space: nowrap; }
 .mehr { display: block; width: 100%; border: 0; border-top: 1px solid var(--linie); background: none; padding: 12px; color: var(--akzent); font-weight: 600; cursor: pointer; }
+
+/* Startseite ohne Tab-Leiste */
+body.start .leiste { display: none; }
+body.start { padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
+.bereich-titel { display: flex; align-items: center; gap: 6px; font-weight: 700; font-size: 18px; color: var(--leise); margin-left: 6px; }
+.bereich-titel:empty { display: none; }
+.bereich-titel .sport-icon { width: 20px; height: 20px; }
+.sport-icon { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; flex-shrink: 0; }
+
+.sport-zeile { display: flex; align-items: center; border-top: 1px solid var(--linie); }
+.sport-zeile:first-child { border-top: 0; }
+.sport-wahl { flex: 1; display: flex; align-items: center; gap: 12px; padding: 13px 14px; cursor: pointer; }
+.sport-wahl input { width: 22px; height: 22px; accent-color: var(--akzent); }
+.sport-wahl .sport-icon { color: var(--akzent); }
+.sport-name { font-weight: 600; font-size: 17px; }
+.sport-zeile.bald .sport-name, .sport-zeile.bald .sport-icon { color: var(--leise); }
+.bald-hinweis { font-weight: 400; font-size: 14px; }
+.pfeil { border: 0; background: none; padding: 12px 14px; color: var(--akzent); cursor: pointer; }
+.pfeil svg { width: 22px; height: 22px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; display: block; }
+
+.we-kopf { display: flex; justify-content: space-between; align-items: baseline; padding: 10px 14px 4px; font-size: 13px; text-transform: uppercase; letter-spacing: .06em; font-weight: 700; color: var(--akzent); }
+.we-kopf:not(:first-child) { border-top: 1px solid color-mix(in srgb, var(--akzent) 30%, transparent); margin-top: 4px; }
+.we-datum { text-transform: none; letter-spacing: 0; font-weight: 600; color: var(--leise); }
+.woe .woe-frei { padding: 2px 14px 10px; color: var(--leise); }
+.paar-icon { color: var(--akzent); display: flex; flex-shrink: 0; }
+.paar-icon .sport-icon { width: 18px; height: 18px; }
+.sport-titel { display: flex; align-items: center; gap: 6px; font-weight: 700; margin: 0 6px 6px; color: var(--akzent); }
+.sport-titel .sport-icon { width: 18px; height: 18px; }
+
+.info-links { font-size: 13px; color: var(--leise); }
+.tabellen-zeile { display: flex; gap: 8px; padding: 0 14px 10px; flex-wrap: wrap; }
+.tabelle-link { display: inline-flex; align-items: baseline; gap: 6px; background: var(--akzent-hell); color: var(--akzent); text-decoration: none; border-radius: 10px; padding: 6px 10px; font-size: 13px; }
+.tabelle-link b { color: var(--text); font-weight: 600; }
+.tabelle-link i { font-style: normal; font-weight: 700; }
+.tabelle-link.aus { background: var(--grund); color: var(--leise); }
+
+.wahl-zeile { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 11px 14px; border-top: 1px solid var(--linie); }
+.karte > .wahl-zeile:first-child { border-top: 0; }
+.wahl-zeile.leise { color: var(--leise); font-size: 14px; }
+.wahl-zeile.treffer { justify-content: flex-start; cursor: pointer; }
+.wahl-zeile input, .team-zeile input { width: 22px; height: 22px; accent-color: var(--akzent); flex-shrink: 0; }
+.wahl-zeile .name, .team-zeile .name, .spieler-zeile .name { font-weight: 600; }
+.wahl-zeile .gruppe, .team-zeile .gruppe, .spieler-zeile .gruppe, .spieler-kopf .gruppe { font-size: 13px; color: var(--leise); }
+.klein-knopf { border: 0; background: var(--grund); border-radius: 8px; padding: 5px 10px; font-size: 13px; color: var(--niederlage); cursor: pointer; }
+.suchfeld { padding: 10px 14px; border-top: 1px solid var(--linie); }
+.suchfeld.gross { border: 0; padding: 10px 0 4px; }
+.suchfeld input { width: 100%; font-size: 16px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--linie); background: var(--grund); color: var(--text); font-family: inherit; }
+.suchfeld.gross input { background: var(--flaeche); }
+.team-zeile { display: flex; align-items: center; gap: 8px; border-top: 1px solid var(--linie); padding-right: 14px; }
+.team-zeile label { flex: 1; display: flex; align-items: center; gap: 12px; padding: 11px 0 11px 14px; cursor: pointer; min-width: 0; }
+.meldeliste { font-size: 13px; text-decoration: none; white-space: nowrap; }
+.unterbereich { font-size: 11.5px; text-transform: uppercase; letter-spacing: .05em; color: var(--leise); padding: 10px 14px 4px; border-top: 1px solid var(--linie); }
+.auswahl .bereich { font-weight: 700; font-size: 15px; text-transform: none; letter-spacing: 0; color: var(--text); padding: 12px 14px 8px; }
+
+.spieler-zeile { display: flex; width: 100%; align-items: center; gap: 10px; text-align: left; border: 0; border-top: 1px solid var(--linie); background: none; padding: 11px 14px; cursor: pointer; }
+.karte > .spieler-zeile:first-child { border-top: 0; }
+.spieler-zeile > div { flex: 1; min-width: 0; }
+.spieler-zeile .zahl { font-size: 13px; color: var(--leise); }
+.spieler-zeile i { font-style: normal; color: var(--akzent); font-weight: 700; }
+.spieler-kopf { padding: 12px 14px; }
+.spieler-kopf h4 { margin: 0 0 2px; font-size: 18px; }
+.zurueck-link { border: 0; background: none; color: var(--akzent); font-weight: 600; padding: 10px 2px; cursor: pointer; }

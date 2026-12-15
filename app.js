@@ -9,7 +9,7 @@ const REPO = (() => {
   return { owner: "bitzi1968", name: "mysports" };
 })();
 const WORKFLOW = "abruf.yml";
-const VERSION = "15.12.2026 15:35";   // bei jeder Änderung zusammen mit version.json erhöhen
+const VERSION = "15.12.2026 15:45";   // bei jeder Änderung zusammen mit version.json erhöhen
 
 // Passt die (evtl. zwischengespeicherte) Startseite nicht zu diesem Programmstand, frische Startseite laden.
 if (!document.getElementById("einst") && !sessionStorage.getItem("dabei.html-" + VERSION)) {
@@ -801,7 +801,7 @@ if (!sessionStorage.getItem("dabei.begruesst")) {
   sessionStorage.setItem("dabei.begruesst", "1");
   const b = document.createElement("div");
   b.className = "begruessung";
-  b.innerHTML = `<div class="begruessung-logo">dabei<span>.</span></div><div class="begruessung-text">Herzlich willkommen im richtigen Leben.</div>`;
+  b.innerHTML = `<div class="begruessung-logo">dabei<span>.</span></div><div class="begruessung-text">Mehr erleben. Nichts verpassen.</div>`;
   document.body.appendChild(b);
   b.addEventListener("click", () => b.remove());
   setTimeout(() => b.classList.add("weg"), 2000);

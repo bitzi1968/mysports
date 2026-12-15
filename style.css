@@ -319,3 +319,17 @@ h2.abschnitt.team-titel { color: var(--akzent); font-size: 17px; margin-top: 18p
 .sport-chip .sport-icon { color: var(--akzent); }
 .chip-pfeil { width: 18px; height: 18px; fill: none; stroke: var(--akzent); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
 .sportarten { margin-bottom: 10px; }
+
+/* Iteration 9: Sportarten-Titel als Auswahl, Sport-Kachel */
+.sportwahl-titel { display: inline-flex; align-items: center; gap: 4px; border: 0; background: none; padding: 0; font: inherit; color: inherit; cursor: pointer; }
+.sportwahl-titel svg { width: 22px; height: 22px; fill: none; stroke: var(--akzent); stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.sport-reiter { flex-direction: column; gap: 10px; margin-bottom: 8px; }
+.sport-kachel { display: flex; align-items: center; gap: 14px; width: 100%; text-align: left; border: 0; background: var(--flaeche); box-shadow: 0 1px 3px rgba(0,0,0,.08), 0 0 0 1px var(--linie); border-radius: 16px; padding: 14px 14px 14px 16px; color: var(--text); cursor: pointer; transition: transform .12s ease, box-shadow .12s ease; -webkit-tap-highlight-color: transparent; }
+.sport-kachel:active { transform: scale(.98); box-shadow: 0 0 0 1px var(--linie); }
+.kachel-icon { display: flex; width: 44px; height: 44px; border-radius: 12px; align-items: center; justify-content: center; background: var(--akzent-hell); color: var(--akzent); flex: none; }
+.kachel-icon .sport-icon { width: 26px; height: 26px; }
+.kachel-text { display: flex; flex-direction: column; flex: 1; min-width: 0; }
+.kachel-name { font-size: 20px; font-weight: 800; }
+.kachel-unter { font-size: 14px; color: var(--leise); margin-top: 2px; }
+.kachel-pfeil { display: flex; width: 34px; height: 34px; border-radius: 50%; background: var(--akzent); align-items: center; justify-content: center; flex: none; }
+.kachel-pfeil svg { width: 18px; height: 18px; fill: none; stroke: #fff; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }

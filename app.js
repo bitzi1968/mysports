@@ -9,7 +9,7 @@ const REPO = (() => {
   return { owner: "bitzi1968", name: "mysports" };
 })();
 const WORKFLOW = "abruf.yml";
-const VERSION = "15.12.2026 15:45";   // bei jeder Änderung zusammen mit version.json erhöhen
+const VERSION = "15.12.2026 16:20";   // bei jeder Änderung zusammen mit version.json erhöhen
 
 // Passt die (evtl. zwischengespeicherte) Startseite nicht zu diesem Programmstand, frische Startseite laden.
 if (!document.getElementById("einst") && !sessionStorage.getItem("dabei.html-" + VERSION)) {
@@ -256,8 +256,8 @@ const zurAuswahl = `<br><button class="knopf" data-tab="teams">Vereine und Manns
 function startseite() {
   const sichtbar = sportartenAufStart();
   const offen = zustand.sportwahlOffen;
-  let html = `<div class="abschnitt-zeile"><h2 class="abschnitt">Sportarten</h2>
-    <button class="auswahl-knopf" data-sportwahl>${offen ? "Fertig" : "Auswählen"} <svg viewBox="0 0 24 24" aria-hidden="true"><path d="${offen ? "M6 15l6-6 6 6" : "M6 9l6 6 6-6"}"/></svg></button></div>`;
+  let html = `<h2 class="abschnitt"><button class="sportwahl-titel" data-sportwahl aria-expanded="${offen}">Sportarten
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="${offen ? "M6 15l6-6 6 6" : "M6 9l6 6 6-6"}"/></svg></button></h2>`;
   if (offen) {
     html += `<div class="karte sportarten">`;
     for (const sp of SPORTARTEN) {
@@ -268,10 +268,12 @@ function startseite() {
     html += `</div>`;
   }
   const gewaehlt = SPORTARTEN.filter((sp) => sp.aktiv && sichtbar.has(sp.id));
-  html += `<div class="sport-reiter">${gewaehlt.map((sp) => `<button class="sport-chip" data-oeffne="${sp.id}">${ICON[sp.id]}<span>${esc(sp.name)}</span>
-    <svg class="chip-pfeil" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>`).join("")}</div>`;
+  html += `<div class="sport-reiter">${gewaehlt.map((sp) => `<button class="sport-kachel" data-oeffne="${sp.id}">
+    <span class="kachel-icon">${ICON[sp.id]}</span>
+    <span class="kachel-text"><span class="kachel-name">${esc(sp.name)}</span><span class="kachel-unter">Spielplan, Ergebnisse, Teams</span></span>
+    <span class="kachel-pfeil"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></button>`).join("")}</div>`;
 
-  if (!sichtbar.has("tennis")) return html + leer("Keine Sportart gewählt", "Tippe oben auf „Auswählen“.");
+  if (!sichtbar.has("tennis")) return html + leer("Keine Sportart gewählt", "Tippe oben auf „Sportarten“.");
   const d = aktuelleDaten();
   if (!d || !saisonAuswahl(d.saison).size) {
     return html + leer("Noch keine Teams gewählt", "Wähle im Tennis-Bereich deine Vereine und Mannschaften.",

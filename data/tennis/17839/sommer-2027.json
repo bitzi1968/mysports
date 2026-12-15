@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15T13:53:06+00:00",
+ "stand": "2026-12-15T14:03:40+00:00",
  "saison": "Sommer 2027",
  "verein": {
   "id": "17839",
@@ -62,7 +62,7 @@
    "format": null,
    "ligaKurz": "BL He 30",
    "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=DTB&region=DE&team=3844804&championship=BL+2027",
-   "anzahlSpiele": 3
+   "anzahlSpiele": 5
   }
  ],
  "spiele": [
@@ -95,7 +95,7 @@
   },
   {
    "id": null,
-   "datum": "2027-05-15",
+   "datum": "2027-05-22",
    "zeit": "12:00",
    "halle": "",
    "liga": "BL He 30",
@@ -122,7 +122,7 @@
   },
   {
    "id": null,
-   "datum": "2027-05-15",
+   "datum": "2027-06-05",
    "zeit": "12:00",
    "halle": "",
    "liga": "BL He 30",
@@ -135,6 +135,60 @@
    "gast": {
     "name": "KölnerTHC Stadion RW 1",
     "id": "3787731",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3844804"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-06-12",
+   "zeit": "12:00",
+   "halle": "",
+   "liga": "BL He 30",
+   "heim": {
+    "name": "TC Lese GW Köln 1",
+    "id": "3787701",
+    "adresse": "Friedrich-Schmidt-Str. 99, 50933 Köln-Lindenthal",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC Hamburg",
+    "id": "3844804",
+    "adresse": null,
+    "eigen": true
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3844804"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-06-19",
+   "zeit": "12:00",
+   "halle": "",
+   "liga": "BL He 30",
+   "heim": {
+    "name": "Uhlenhorster HC Hamburg",
+    "id": "3844804",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "LTTC \"Rot-Weiß\" Berlin",
+    "id": "3788901",
     "adresse": null,
     "eigen": false
    },

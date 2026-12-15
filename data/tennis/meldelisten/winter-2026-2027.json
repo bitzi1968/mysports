@@ -1,0 +1,148 @@
+{
+ "3733543": {
+  "stand": "2026-12-15T16:34:01+00:00",
+  "nummer": 1,
+  "schnitt": 18.7,
+  "anzahl": 23,
+  "spieler": [
+   {
+    "rang": "1",
+    "mannschaft": 1,
+    "lk": 6.9,
+    "name": "Düwel-Steps, Katrin"
+   },
+   {
+    "rang": "2",
+    "mannschaft": 1,
+    "lk": 9.7,
+    "name": "Hein, Theresa"
+   },
+   {
+    "rang": "3",
+    "mannschaft": 1,
+    "lk": 11.8,
+    "name": "Elbrecht, Ines"
+   },
+   {
+    "rang": "4",
+    "mannschaft": 1,
+    "lk": 12.4,
+    "name": "Regel, Patricia"
+   },
+   {
+    "rang": "5",
+    "mannschaft": 1,
+    "lk": 12.8,
+    "name": "Dose, Lea"
+   },
+   {
+    "rang": "6",
+    "mannschaft": 1,
+    "lk": 14.3,
+    "name": "Beushausen, Franziska"
+   },
+   {
+    "rang": "7",
+    "mannschaft": 1,
+    "lk": 15.4,
+    "name": "Felchner, Jule"
+   },
+   {
+    "rang": "8",
+    "mannschaft": 1,
+    "lk": 15.6,
+    "name": "Pfeil, Alexandra"
+   },
+   {
+    "rang": "9",
+    "mannschaft": 1,
+    "lk": 18.0,
+    "name": "Helinski, Lisa"
+   },
+   {
+    "rang": "10",
+    "mannschaft": 1,
+    "lk": 18.4,
+    "name": "Rothmann, Inken"
+   },
+   {
+    "rang": "11",
+    "mannschaft": 1,
+    "lk": 18.9,
+    "name": "Nienhaus, Nele"
+   },
+   {
+    "rang": "12",
+    "mannschaft": 1,
+    "lk": 19.9,
+    "name": "Frank, Katharina"
+   },
+   {
+    "rang": "13",
+    "mannschaft": 1,
+    "lk": 19.9,
+    "name": "Rienau, Paulina"
+   },
+   {
+    "rang": "14",
+    "mannschaft": 1,
+    "lk": 20.5,
+    "name": "Martens, Lisa"
+   },
+   {
+    "rang": "15",
+    "mannschaft": 1,
+    "lk": 21.3,
+    "name": "Krawietz, Laura"
+   },
+   {
+    "rang": "16",
+    "mannschaft": 1,
+    "lk": 21.9,
+    "name": "Paschen, Antonia"
+   },
+   {
+    "rang": "17",
+    "mannschaft": 1,
+    "lk": 23.1,
+    "name": "Behrens, Anna"
+   },
+   {
+    "rang": "18",
+    "mannschaft": 1,
+    "lk": 24.2,
+    "name": "Breuer, Anna-Sophie"
+   },
+   {
+    "rang": "19",
+    "mannschaft": 1,
+    "lk": 25.0,
+    "name": "Schmitz, Merle"
+   },
+   {
+    "rang": "20",
+    "mannschaft": 1,
+    "lk": 25.0,
+    "name": "Schmitt, Amelie"
+   },
+   {
+    "rang": "21",
+    "mannschaft": 1,
+    "lk": 25.0,
+    "name": "Sandstede, Jella"
+   },
+   {
+    "rang": "22",
+    "mannschaft": 1,
+    "lk": 25.0,
+    "name": "Humbert, Carolin Pascale"
+   },
+   {
+    "rang": "23",
+    "mannschaft": 1,
+    "lk": 25.0,
+    "name": "Scheutzow, Sophie"
+   }
+  ]
+ }
+}

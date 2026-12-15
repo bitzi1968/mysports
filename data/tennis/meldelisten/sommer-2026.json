@@ -1,0 +1,2678 @@
+{
+ "3612186": {
+  "stand": "2026-12-15T16:33:03+00:00",
+  "nummer": 1,
+  "schnitt": 11.0,
+  "anzahl": 6,
+  "spieler": [
+   {
+    "rang": "1",
+    "mannschaft": 1,
+    "lk": 6.6,
+    "name": "Dr. Sandstede, Heike"
+   },
+   {
+    "rang": "2",
+    "mannschaft": 1,
+    "lk": 10.5,
+    "name": "Kearsley, Katrin"
+   },
+   {
+    "rang": "3",
+    "mannschaft": 1,
+    "lk": 11.6,
+    "name": "Elbrecht, Ines"
+   },
+   {
+    "rang": "4",
+    "mannschaft": 1,
+    "lk": 12.0,
+    "name": "Schmedding, Silke"
+   },
+   {
+    "rang": "5",
+    "mannschaft": 1,
+    "lk": 12.5,
+    "name": "Versemann, Sandra"
+   },
+   {
+    "rang": "6",
+    "mannschaft": 1,
+    "lk": 12.7,
+    "name": "Raulf, Silke"
+   },
+   {
+    "rang": "7",
+    "mannschaft": 2,
+    "lk": 13.0,
+    "name": "Dr. Kölln, Bettina"
+   },
+   {
+    "rang": "8",
+    "mannschaft": 2,
+    "lk": 13.1,
+    "name": "Warnholtz, Ute"
+   },
+   {
+    "rang": "9",
+    "mannschaft": 2,
+    "lk": 14.8,
+    "name": "Pfeil, Alexandra"
+   },
+   {
+    "rang": "10",
+    "mannschaft": 2,
+    "lk": 16.3,
+    "name": "Knoth, Rena"
+   },
+   {
+    "rang": "11",
+    "mannschaft": 2,
+    "lk": 16.5,
+    "name": "Louis-Boysen, Christiane"
+   },
+   {
+    "rang": "12",
+    "mannschaft": 2,
+    "lk": 16.7,
+    "name": "Pape, Carolina"
+   },
+   {
+    "rang": "13",
+    "mannschaft": 2,
+    "lk": 17.3,
+    "name": "Pinck, Isabell"
+   },
+   {
+    "rang": "14",
+    "mannschaft": 2,
+    "lk": 17.3,
+    "name": "Adam, Susanne"
+   },
+   {
+    "rang": "15",
+    "mannschaft": 2,
+    "lk": 17.7,
+    "name": "Rothmann, Inken"
+   },
+   {
+    "rang": "16",
+    "mannschaft": 2,
+    "lk": 18.6,
+    "name": "Meyer, Kathrin"
+   },
+   {
+    "rang": "17",
+    "mannschaft": 2,
+    "lk": 18.9,
+    "name": "Dähnhardt, Sabine"
+   },
+   {
+    "rang": "18",
+    "mannschaft": 2,
+    "lk": 19.0,
+    "name": "Petersen, Ines"
+   },
+   {
+    "rang": "19",
+    "mannschaft": 2,
+    "lk": 19.1,
+    "name": "Simanowski, Regina"
+   },
+   {
+    "rang": "20",
+    "mannschaft": 2,
+    "lk": 19.5,
+    "name": "Waschkeit, Carolin"
+   },
+   {
+    "rang": "21",
+    "mannschaft": 2,
+    "lk": 19.9,
+    "name": "Woo, Naby"
+   },
+   {
+    "rang": "22",
+    "mannschaft": 2,
+    "lk": 19.9,
+    "name": "Frank, Katharina"
+   },
+   {
+    "rang": "23",
+    "mannschaft": 2,
+    "lk": 19.9,
+    "name": "Gmelin, Sonja"
+   },
+   {
+    "rang": "24",
+    "mannschaft": 2,
+    "lk": 20.1,
+    "name": "Wiese, Andrea"
+   },
+   {
+    "rang": "25",
+    "mannschaft": 2,
+    "lk": 20.1,
+    "name": "Glockemann, Maren"
+   },
+   {
+    "rang": "26",
+    "mannschaft": 2,
+    "lk": 20.7,
+    "name": "Otto, Dorit"
+   },
+   {
+    "rang": "27",
+    "mannschaft": 2,
+    "lk": 21.0,
+    "name": "Trox-Walther, Viola"
+   },
+   {
+    "rang": "28",
+    "mannschaft": 2,
+    "lk": 21.2,
+    "name": "Behrend, Andrea"
+   },
+   {
+    "rang": "29",
+    "mannschaft": 2,
+    "lk": 21.2,
+    "name": "Momberger, Saskia"
+   },
+   {
+    "rang": "30",
+    "mannschaft": 2,
+    "lk": 21.7,
+    "name": "Ahnfeld, Linda"
+   }
+  ]
+ },
+ "3613070": {
+  "stand": "2026-12-15T16:33:07+00:00",
+  "nummer": 1,
+  "schnitt": 19.4,
+  "anzahl": 27,
+  "spieler": [
+   {
+    "rang": "1",
+    "mannschaft": 1,
+    "lk": 7.4,
+    "name": "Düwel-Steps, Katrin"
+   },
+   {
+    "rang": "2",
+    "mannschaft": 1,
+    "lk": 11.1,
+    "name": "Hein, Theresa"
+   },
+   {
+    "rang": "3",
+    "mannschaft": 1,
+    "lk": 11.6,
+    "name": "Elbrecht, Ines"
+   },
+   {
+    "rang": "4",
+    "mannschaft": 1,
+    "lk": 12.4,
+    "name": "Regel, Patricia"
+   },
+   {
+    "rang": "5",
+    "mannschaft": 1,
+    "lk": 12.7,
+    "name": "Dose, Lea"
+   },
+   {
+    "rang": "6",
+    "mannschaft": 1,
+    "lk": 14.8,
+    "name": "Pfeil, Alexandra"
+   },
+   {
+    "rang": "7",
+    "mannschaft": 1,
+    "lk": 15.1,
+    "name": "Beushausen, Franziska"
+   },
+   {
+    "rang": "8",
+    "mannschaft": 1,
+    "lk": 15.9,
+    "name": "Felchner, Jule"
+   },
+   {
+    "rang": "9",
+    "mannschaft": 1,
+    "lk": 17.7,
+    "name": "Rothmann, Inken"
+   },
+   {
+    "rang": "10",
+    "mannschaft": 1,
+    "lk": 19.9,
+    "name": "Frank, Katharina"
+   },
+   {
+    "rang": "11",
+    "mannschaft": 1,
+    "lk": 19.9,
+    "name": "Gmelin, Sonja"
+   },
+   {
+    "rang": "12",
+    "mannschaft": 1,
+    "lk": 20.0,
+    "name": "Martens, Lisa"
+   },
+   {
+    "rang": "13",
+    "mannschaft": 1,
+    "lk": 20.1,
+    "name": "Glockemann, Maren"
+   },
+   {
+    "rang": "14",
+    "mannschaft": 1,
+    "lk": 21.1,
+    "name": "Nienhaus, Nele"
+   },
+   {
+    "rang": "15",
+    "mannschaft": 1,
+    "lk": 21.2,
+    "name": "Krawietz, Laura"
+   },
+   {
+    "rang": "16",
+    "mannschaft": 1,
+    "lk": 21.2,
+    "name": "Momberger, Saskia"
+   },
+   {
+    "rang": "17",
+    "mannschaft": 1,
+    "lk": 21.7,
+    "name": "Ahnfeld, Kim"
+   },
+   {
+    "rang": "18",
+    "mannschaft": 1,
+    "lk": 21.9,
+    "name": "Paschen, Antonia"
+   },
+   {
+    "rang": "19",
+    "mannschaft": 1,
+    "lk": 22.0,
+    "name": "Rienau, Paulina"
+   },
+   {
+    "rang": "20",
+    "mannschaft": 1,
+    "lk": 22.3,
+    "name": "Behrens, Anna"
+   },
+   {
+    "rang": "21",
+    "mannschaft": 1,
+    "lk": 23.9,
+    "name": "Aspe, Laetitia"
+   },
+   {
+    "rang": "22",
+    "mannschaft": 1,
+    "lk": 24.0,
+    "name": "Breuer, Anna-Sophie"
+   },
+   {
+    "rang": "23",
+    "mannschaft": 1,
+    "lk": 24.8,
+    "name": "Schmitt, Amelie"
+   },
+   {
+    "rang": "24",
+    "mannschaft": 1,
+    "lk": 25.0,
+    "name": "Sandstede, Jella"
+   },
+   {
+    "rang": "25",
+    "mannschaft": 1,
+    "lk": 25.0,
+    "name": "Humbert, Carolin Pascale"
+   },
+   {
+    "rang": "26",
+    "mannschaft": 1,
+    "lk": 25.0,
+    "name": "Scheutzow, Sophie"
+   },
+   {
+    "rang": "27",
+    "mannschaft": 1,
+    "lk": 25.0,
+    "name": "Meier-Cillien, Magdalena"
+   }
+  ]
+ },
+ "3612827": {
+  "stand": "2026-12-15T16:33:11+00:00",
+  "nummer": 2,
+  "schnitt": 3.1,
+  "anzahl": 6,
+  "spieler": [
+   {
+    "rang": "7",
+    "mannschaft": 2,
+    "lk": 2.1,
+    "name": "Schörner, Leo Kim"
+   },
+   {
+    "rang": "8",
+    "mannschaft": 2,
+    "lk": 2.2,
+    "name": "Barth, Florian"
+   },
+   {
+    "rang": "9",
+    "mannschaft": 2,
+    "lk": 2.5,
+    "name": "Lohse, Fynn Henryk"
+   },
+   {
+    "rang": "10",
+    "mannschaft": 2,
+    "lk": 3.1,
+    "name": "Schütt, Leon"
+   },
+   {
+    "rang": "11",
+    "mannschaft": 2,
+    "lk": 3.8,
+    "name": "Stephan, Bennet"
+   },
+   {
+    "rang": "12",
+    "mannschaft": 2,
+    "lk": 4.6,
+    "name": "Brandes, Niklas"
+   },
+   {
+    "rang": "13",
+    "mannschaft": 3,
+    "lk": 4.7,
+    "name": "Siercke, Percy Vincent"
+   },
+   {
+    "rang": "14",
+    "mannschaft": 3,
+    "lk": 4.8,
+    "name": "Elbrecht, Moritz"
+   },
+   {
+    "rang": "15",
+    "mannschaft": 3,
+    "lk": 5.0,
+    "name": "Parada, Felipe"
+   },
+   {
+    "rang": "16",
+    "mannschaft": 3,
+    "lk": 5.6,
+    "name": "Cron, Jerome"
+   },
+   {
+    "rang": "17",
+    "mannschaft": 3,
+    "lk": 5.8,
+    "name": "Hauschildt, Thorben"
+   },
+   {
+    "rang": "18",
+    "mannschaft": 3,
+    "lk": 6.7,
+    "name": "Saavedra Aldana, Andres Mauricico"
+   },
+   {
+    "rang": "19",
+    "mannschaft": 3,
+    "lk": 6.9,
+    "name": "Hein, Leon Manuel"
+   },
+   {
+    "rang": "20",
+    "mannschaft": 3,
+    "lk": 6.9,
+    "name": "Lahrtz, Ferdinand"
+   },
+   {
+    "rang": "21",
+    "mannschaft": 3,
+    "lk": 7.4,
+    "name": "Kreymann, Janek"
+   },
+   {
+    "rang": "22",
+    "mannschaft": 3,
+    "lk": 7.9,
+    "name": "Mutscher, Jan"
+   },
+   {
+    "rang": "23",
+    "mannschaft": 3,
+    "lk": 8.9,
+    "name": "Clasen, Julius"
+   },
+   {
+    "rang": "24",
+    "mannschaft": 3,
+    "lk": 9.4,
+    "name": "Schöneweiß, Bennit"
+   },
+   {
+    "rang": "25",
+    "mannschaft": 3,
+    "lk": 10.4,
+    "name": "Schlafstein, Joshua"
+   },
+   {
+    "rang": "26",
+    "mannschaft": 3,
+    "lk": 10.7,
+    "name": "Schmedding, Tim Felix"
+   },
+   {
+    "rang": "27",
+    "mannschaft": 3,
+    "lk": 10.7,
+    "name": "Hein, Louis"
+   },
+   {
+    "rang": "28",
+    "mannschaft": 3,
+    "lk": 12.8,
+    "name": "Dockhorn, Maximilian"
+   },
+   {
+    "rang": "29",
+    "mannschaft": 3,
+    "lk": 13.1,
+    "name": "Schlafstein, Benjamin"
+   },
+   {
+    "rang": "30",
+    "mannschaft": 3,
+    "lk": 14.8,
+    "name": "Burkert, Friedrich"
+   },
+   {
+    "rang": "31",
+    "mannschaft": 3,
+    "lk": 15.9,
+    "name": "Hein, Lucas"
+   },
+   {
+    "rang": "32",
+    "mannschaft": 3,
+    "lk": 17.2,
+    "name": "Vietze, Laurenz"
+   },
+   {
+    "rang": "33",
+    "mannschaft": 3,
+    "lk": 18.3,
+    "name": "Mensing, Konstantin"
+   },
+   {
+    "rang": "34",
+    "mannschaft": 3,
+    "lk": 18.6,
+    "name": "Gerick, Tom"
+   },
+   {
+    "rang": "35",
+    "mannschaft": 3,
+    "lk": 19.2,
+    "name": "Vietze, Julius"
+   },
+   {
+    "rang": "36",
+    "mannschaft": 3,
+    "lk": 19.4,
+    "name": "Polensky, Jan"
+   }
+  ]
+ },
+ "3612421": {
+  "stand": "2026-12-15T16:33:15+00:00",
+  "nummer": 1,
+  "schnitt": 10.3,
+  "anzahl": 6,
+  "spieler": [
+   {
+    "rang": "1",
+    "mannschaft": 1,
+    "lk": 6.6,
+    "name": "Dr. Sandstede, Heike"
+   },
+   {
+    "rang": "2",
+    "mannschaft": 1,
+    "lk": 7.4,
+    "name": "Düwel-Steps, Katrin"
+   },
+   {
+    "rang": "3",
+    "mannschaft": 1,
+    "lk": 10.5,
+    "name": "Kearsley, Katrin"
+   },
+   {
+    "rang": "4",
+    "mannschaft": 1,
+    "lk": 12.0,
+    "name": "Schmedding, Silke"
+   },
+   {
+    "rang": "5",
+    "mannschaft": 1,
+    "lk": 12.5,
+    "name": "Versemann, Sandra"
+   },
+   {
+    "rang": "6",
+    "mannschaft": 1,
+    "lk": 12.7,
+    "name": "Raulf, Silke"
+   },
+   {
+    "rang": "7",
+    "mannschaft": 2,
+    "lk": 13.0,
+    "name": "Dr. Kölln, Bettina"
+   },
+   {
+    "rang": "8",
+    "mannschaft": 2,
+    "lk": 13.1,
+    "name": "Warnholtz, Ute"
+   },
+   {
+    "rang": "9",
+    "mannschaft": 2,
+    "lk": 16.3,
+    "name": "Knoth, Rena"
+   },
+   {
+    "rang": "10",
+    "mannschaft": 2,
+    "lk": 16.5,
+    "name": "Louis-Boysen, Christiane"
+   },
+   {
+    "rang": "11",
+    "mannschaft": 2,
+    "lk": 16.7,
+    "name": "Pape, Carolina"
+   },
+   {
+    "rang": "12",
+    "mannschaft": 2,
+    "lk": 17.3,
+    "name": "Pinck, Isabell"
+   },
+   {
+    "rang": "13",
+    "mannschaft": 3,
+    "lk": 17.3,
+    "name": "Adam, Susanne"
+   },
+   {
+    "rang": "14",
+    "mannschaft": 3,
+    "lk": 18.6,
+    "name": "Meyer, Kathrin"
+   },
+   {
+    "rang": "15",
+    "mannschaft": 3,
+    "lk": 18.9,
+    "name": "Dähnhardt, Sabine"
+   },
+   {
+    "rang": "16",
+    "mannschaft": 3,
+    "lk": 19.0,
+    "name": "Petersen, Ines"
+   },
+   {
+    "rang": "17",
+    "mannschaft": 3,
+    "lk": 19.1,
+    "name": "Simanowski, Regina"
+   },
+   {
+    "rang": "18",
+    "mannschaft": 3,
+    "lk": 19.5,
+    "name": "Waschkeit, Carolin"
+   },
+   {
+    "rang": "19",
+    "mannschaft": 3,
+    "lk": 19.9,
+    "name": "Woo, Naby"
+   },
+   {
+    "rang": "20",
+    "mannschaft": 3,
+    "lk": 20.1,
+    "name": "Wiese, Andrea"
+   },
+   {
+    "rang": "21",
+    "mannschaft": 3,
+    "lk": 20.7,
+    "name": "Otto, Dorit"
+   },
+   {
+    "rang": "22",
+    "mannschaft": 3,
+    "lk": 21.0,
+    "name": "Trox-Walther, Viola"
+   },
+   {
+    "rang": "23",
+    "mannschaft": 3,
+    "lk": 21.2,
+    "name": "Behrend, Andrea"
+   },
+   {
+    "rang": "24",
+    "mannschaft": 3,
+    "lk": 21.7,
+    "name": "Ahnfeld, Linda"
+   },
+   {
+    "rang": "25",
+    "mannschaft": 3,
+    "lk": 21.7,
+    "name": "Herbst, Meike"
+   },
+   {
+    "rang": "26",
+    "mannschaft": 3,
+    "lk": 21.9,
+    "name": "Steinhardt, Barbara"
+   },
+   {
+    "rang": "27",
+    "mannschaft": 3,
+    "lk": 22.2,
+    "name": "Geißler, Babette"
+   },
+   {
+    "rang": "28",
+    "mannschaft": 3,
+    "lk": 22.6,
+    "name": "Rosendahl, Christina"
+   },
+   {
+    "rang": "29",
+    "mannschaft": 3,
+    "lk": 22.9,
+    "name": "Breede, Beatrix"
+   },
+   {
+    "rang": "30",
+    "mannschaft": 3,
+    "lk": 25.0,
+    "name": "Ludolph, Katrin"
+   }
+  ]
+ },
+ "3527773": {
+  "stand": "2026-12-15T16:33:20+00:00",
+  "nummer": 1,
+  "schnitt": 15.0,
+  "anzahl": 24,
+  "spieler": [
+   {
+    "rang": "1",
+    "mannschaft": null,
+    "lk": 6.1,
+    "name": "Bartels, Dirk"
+   },
+   {
+    "rang": "2",
+    "mannschaft": null,
+    "lk": 7.4,
+    "name": "Osebold, Volker"
+   },
+   {
+    "rang": "3",
+    "mannschaft": null,
+    "lk": 9.3,
+    "name": "Brandt, Ralph"
+   },
+   {
+    "rang": "4",
+    "mannschaft": null,
+    "lk": 11.2,
+    "name": "Poppelbaum, Oliver"
+   },
+   {
+    "rang": "5",
+    "mannschaft": null,
+    "lk": 9.1,
+    "name": "Seidel, Lars"
+   },
+   {
+    "rang": "6",
+    "mannschaft": null,
+    "lk": 11.4,
+    "name": "Starcke, Michael"
+   },
+   {
+    "rang": "7",
+    "mannschaft": null,
+    "lk": 11.8,
+    "name": "Streitel, Michael"
+   },
+   {
+    "rang": "8",
+    "mannschaft": null,
+    "lk": 11.9,
+    "name": "Mörl, Martin"
+   },
+   {
+    "rang": "9",
+    "mannschaft": null,
+    "lk": 13.7,
+    "name": "Tretau, Dr. Philip"
+   },
+   {
+    "rang": "10",
+    "mannschaft": null,
+    "lk": 14.1,
+    "name": "Werz, Sigmar"
+   },
+   {
+    "rang": "11",
+    "mannschaft": null,
+    "lk": 14.7,
+    "name": "Dr. Behrend, Reinhard"
+   },
+   {
+    "rang": "12",
+    "mannschaft": null,
+    "lk": 14.9,
+    "name": "Polensky, Marcus Peter"
+   },
+   {
+    "rang": "13",
+    "mannschaft": null,
+    "lk": 15.4,
+    "name": "Geissler, Thomas"
+   },
+   {
+    "rang": "14",
+    "mannschaft": null,
+    "lk": 15.5,
+    "name": "Dr. Humbert, Martin"
+   },
+   {
+    "rang": "15",
+    "mannschaft": null,
+    "lk": 15.5,
+    "name": "Otto, Alexander"
+   },
+   {
+    "rang": "16",
+    "mannschaft": null,
+    "lk": 17.9,
+    "name": "Lindloff, Oliver"
+   },
+   {
+    "rang": "17",
+    "mannschaft": null,
+    "lk": 18.2,
+    "name": "Schmidt-Engelbertz, Dirk"
+   },
+   {
+    "rang": "18",
+    "mannschaft": null,
+    "lk": 18.3,
+    "name": "Bechmann, Alexander"
+   },
+   {
+    "rang": "19",
+    "mannschaft": null,
+    "lk": 19.0,
+    "name": "Dr. Schröder, Jens-Sören"
+   },
+   {
+    "rang": "20",
+    "mannschaft": null,
+    "lk": 19.5,
+    "name": "Dr. Dr.Humsi, Maik"
+   },
+   {
+    "rang": "21",
+    "mannschaft": null,
+    "lk": 19.7,
+    "name": "von Buchwaldt, Andreas"
+   },
+   {
+    "rang": "22",
+    "mannschaft": null,
+    "lk": 20.1,
+    "name": "Lahrtz, Christian"
+   },
+   {
+    "rang": "23",
+    "mannschaft": null,
+    "lk": 22.4,
+    "name": "Dr. Steps, Ulf"
+   },
+   {
+    "rang": "24",
+    "mannschaft": null,
+    "lk": 22.9,
+    "name": "Guenther, Thomas"
+   }
+  ]
+ },
+ "3612428": {
+  "stand": "2026-12-15T16:33:23+00:00",
+  "nummer": 1,
+  "schnitt": 9.4,
+  "anzahl": 6,
+  "spieler": [
+   {
+    "rang": "1",
+    "mannschaft": 1,
+    "lk": 5.0,
+    "name": "Parada, Felipe"
+   },
+   {
+    "rang": "2",
+    "mannschaft": 1,
+    "lk": 9.1,
+    "name": "Parada, Carlos"
+   },
+   {
+    "rang": "3",
+    "mannschaft": 1,
+    "lk": 9.1,
+    "name": "Seidel, Lars"
+   },
+   {
+    "rang": "4",
+    "mannschaft": 1,
+    "lk": 10.9,
+    "name": "Pätzmann, Thorsten"
+   },
+   {
+    "rang": "5",
+    "mannschaft": 1,
+    "lk": 11.1,
+    "name": "Helms, Gunnar"
+   },
+   {
+    "rang": "6",
+    "mannschaft": 1,
+    "lk": 11.4,
+    "name": "Starcke, Michael"
+   },
+   {
+    "rang": "7",
+    "mannschaft": 2,
+    "lk": 11.8,
+    "name": "Streitel, Michael"
+   },
+   {
+    "rang": "8",
+    "mannschaft": 2,
+    "lk": 12.9,
+    "name": "Schlafstein, Bernard"
+   },
+   {
+    "rang": "9",
+    "mannschaft": 2,
+    "lk": 13.1,
+    "name": "Scholdei-Kovac, Christian"
+   },
+   {
+    "rang": "10",
+    "mannschaft": 2,
+    "lk": 13.8,
+    "name": "Scheidecker, Lars"
+   },
+   {
+    "rang": "11",
+    "mannschaft": 2,
+    "lk": 14.0,
+    "name": "Steinborn, Dennis"
+   },
+   {
+    "rang": "12",
+    "mannschaft": 2,
+    "lk": 15.9,
+    "name": "Raible, Max"
+   },
+   {
+    "rang": "13",
+    "mannschaft": 2,
+    "lk": 16.0,
+    "name": "Junghans, Florian"
+   },
+   {
+    "rang": "14",
+    "mannschaft": 2,
+    "lk": 17.4,
+    "name": "Pagenkemper, Florian"
+   },
+   {
+    "rang": "15",
+    "mannschaft": 2,
+    "lk": 17.5,
+    "name": "Janßen, Stefan"
+   },
+   {
+    "rang": "16",
+    "mannschaft": 2,
+    "lk": 17.9,
+    "name": "Quast, Florian"
+   },
+   {
+    "rang": "17",
+    "mannschaft": 2,
+    "lk": 18.4,
+    "name": "Bitting, Hubertus"
+   },
+   {
+    "rang": "18",
+    "mannschaft": 2,
+    "lk": 18.9,
+    "name": "Brameier, Simon"
+   },
+   {
+    "rang": "19",
+    "mannschaft": 2,
+    "lk": 18.9,
+    "name": "Greese, Dix Moritz"
+   },
+   {
+    "rang": "20",
+    "mannschaft": 2,
+    "lk": 19.5,
+    "name": "Dr. Hoffmann, Oliver"
+   },
+   {
+    "rang": "21",
+    "mannschaft": 2,
+    "lk": 20.0,
+    "name": "Siemer, Panu"
+   },
+   {
+    "rang": "22",
+    "mannschaft": 2,
+    "lk": 20.0,
+    "name": "Haumer, Fabian"
+   },
+   {
+    "rang": "23",
+    "mannschaft": 2,
+    "lk": 20.0,
+    "name": "Breuer, Andreas"
+   },
+   {
+    "rang": "24",
+    "mannschaft": 2,
+    "lk": 20.1,
+    "name": "Lahrtz, Christian"
+   },
+   {
+    "rang": "25",
+    "mannschaft": 2,
+    "lk": 20.3,
+    "name": "Haensch, Christian"
+   },
+   {
+    "rang": "26",
+    "mannschaft": 2,
+    "lk": 20.4,
+    "name": "Großer, Philipp"
+   },
+   {
+    "rang": "27",
+    "mannschaft": 2,
+    "lk": 20.9,
+    "name": "Gerken, Bastian"
+   },
+   {
+    "rang": "28",
+    "mannschaft": 2,
+    "lk": 21.1,
+    "name": "Schröder, Hubertus"
+   },
+   {
+    "rang": "29",
+    "mannschaft": 2,
+    "lk": 21.4,
+    "name": "Schöneweiß, Lars"
+   },
+   {
+    "rang": "30",
+    "mannschaft": 2,
+    "lk": 22.5,
+    "name": "Dahncke, Jens"
+   }
+  ]
+ },
+ "3527838": {
+  "stand": "2026-12-15T16:33:28+00:00",
+  "nummer": 1,
+  "schnitt": 4.0,
+  "anzahl": 19,
+  "spieler": [
+   {
+    "rang": "1",
+    "mannschaft": null,
+    "lk": 1.4,
+    "name": "Todorov, Maximilian"
+   },
+   {
+    "rang": "2",
+    "mannschaft": null,
+    "lk": 1.5,
+    "name": "Rodriguez, Cristian"
+   },
+   {
+    "rang": "3",
+    "mannschaft": null,
+    "lk": 1.5,
+    "name": "Peralta, Julio"
+   },
+   {
+    "rang": "4",
+    "mannschaft": null,
+    "lk": 1.5,
+    "name": "Vujic, Stefan"
+   },
+   {
+    "rang": "5",
+    "mannschaft": null,
+    "lk": 2.0,
+    "name": "Verbeek, Daniel"
+   },
+   {
+    "rang": "6",
+    "mannschaft": null,
+    "lk": 2.0,
+    "name": "Coste, Emmanuel"
+   },
+   {
+    "rang": "7",
+    "mannschaft": null,
+    "lk": 2.1,
+    "name": "Schörner, Leo Kim"
+   },
+   {
+    "rang": "8",
+    "mannschaft": null,
+    "lk": 2.2,
+    "name": "Barth, Florian"
+   },
+   {
+    "rang": "9",
+    "mannschaft": null,
+    "lk": 2.5,
+    "name": "Lohse, Fynn Henryk"
+   },
+   {
+    "rang": "10",
+    "mannschaft": null,
+    "lk": 3.1,
+    "name": "Schütt, Leon"
+   },
+   {
+    "rang": "11",
+    "mannschaft": null,
+    "lk": 3.8,
+    "name": "Stephan, Bennet"
+   },
+   {
+    "rang": "12",
+    "mannschaft": null,
+    "lk": 4.6,
+    "name": "Brandes, Niklas"
+   },
+   {
+    "rang": "13",
+    "mannschaft": null,
+    "lk": 4.8,
+    "name": "Elbrecht, Moritz"
+   },
+   {
+    "rang": "14",
+    "mannschaft": null,
+    "lk": 5.0,
+    "name": "Parada, Felipe"
+   },
+   {
+    "rang": "15",
+    "mannschaft": null,
+    "lk": 5.6,
+    "name": "Cron, Jerome"
+   },
+   {
+    "rang": "16",
+    "mannschaft": null,
+    "lk": 5.8,
+    "name": "Hauschildt, Thorben"
+   },
+   {
+    "rang": "17",
+    "mannschaft": null,
+    "lk": 7.4,
+    "name": "Kreymann, Janek"
+   },
+   {
+    "rang": "18",
+    "mannschaft": null,
+    "lk": 7.9,
+    "name": "Mutscher, Jan"
+   },
+   {
+    "rang": "19",
+    "mannschaft": null,
+    "lk": 10.7,
+    "name": "Hein, Louis"
+   }
+  ]
+ },
+ "3613086": {
+  "stand": "2026-12-15T16:33:32+00:00",
+  "nummer": 2,
+  "schnitt": 19.2,
+  "anzahl": 30,
+  "spieler": [
+   {
+    "rang": "7",
+    "mannschaft": 2,
+    "lk": 11.8,
+    "name": "Streitel, Michael"
+   },
+   {
+    "rang": "8",
+    "mannschaft": 2,
+    "lk": 11.9,
+    "name": "Mörl, Martin"
+   },
+   {
+    "rang": "9",
+    "mannschaft": 2,
+    "lk": 13.7,
+    "name": "Tretau, Dr. Philip"
+   },
+   {
+    "rang": "10",
+    "mannschaft": 2,
+    "lk": 14.1,
+    "name": "Werz, Sigmar"
+   },
+   {
+    "rang": "11",
+    "mannschaft": 2,
+    "lk": 14.7,
+    "name": "Dr. Behrend, Reinhard"
+   },
+   {
+    "rang": "12",
+    "mannschaft": 2,
+    "lk": 14.9,
+    "name": "Polensky, Marcus Peter"
+   },
+   {
+    "rang": "13",
+    "mannschaft": 2,
+    "lk": 15.4,
+    "name": "Geissler, Thomas"
+   },
+   {
+    "rang": "14",
+    "mannschaft": 2,
+    "lk": 15.5,
+    "name": "Dr. Humbert, Martin"
+   },
+   {
+    "rang": "15",
+    "mannschaft": 2,
+    "lk": 15.5,
+    "name": "Otto, Alexander"
+   },
+   {
+    "rang": "16",
+    "mannschaft": 2,
+    "lk": 17.9,
+    "name": "Lindloff, Oliver"
+   },
+   {
+    "rang": "17",
+    "mannschaft": 2,
+    "lk": 18.2,
+    "name": "Schmidt-Engelbertz, Dirk"
+   },
+   {
+    "rang": "18",
+    "mannschaft": 2,
+    "lk": 18.3,
+    "name": "Bechmann, Alexander"
+   },
+   {
+    "rang": "19",
+    "mannschaft": 2,
+    "lk": 19.0,
+    "name": "Dr. Schröder, Jens-Sören"
+   },
+   {
+    "rang": "20",
+    "mannschaft": 2,
+    "lk": 19.5,
+    "name": "Dr. Dr.Humsi, Maik"
+   },
+   {
+    "rang": "21",
+    "mannschaft": 2,
+    "lk": 19.7,
+    "name": "von Buchwaldt, Andreas"
+   },
+   {
+    "rang": "22",
+    "mannschaft": 2,
+    "lk": 19.9,
+    "name": "Weber, Jan-Ole"
+   },
+   {
+    "rang": "23",
+    "mannschaft": 2,
+    "lk": 21.0,
+    "name": "Prof. Dr. Sandstede, Jörn"
+   },
+   {
+    "rang": "24",
+    "mannschaft": 2,
+    "lk": 21.4,
+    "name": "Dr. Frysch, Jochen"
+   },
+   {
+    "rang": "25",
+    "mannschaft": 2,
+    "lk": 21.4,
+    "name": "Schöneweiß, Lars"
+   },
+   {
+    "rang": "26",
+    "mannschaft": 2,
+    "lk": 21.6,
+    "name": "Stühm, Jan-Henrik"
+   },
+   {
+    "rang": "27",
+    "mannschaft": 2,
+    "lk": 21.9,
+    "name": "Salzmann, Immo"
+   },
+   {
+    "rang": "28",
+    "mannschaft": 2,
+    "lk": 22.2,
+    "name": "Mohrbutter, Jochen"
+   },
+   {
+    "rang": "29",
+    "mannschaft": 2,
+    "lk": 22.4,
+    "name": "Dr. Steps, Ulf"
+   },
+   {
+    "rang": "30",
+    "mannschaft": 2,
+    "lk": 22.4,
+    "name": "Adam, Stefan"
+   },
+   {
+    "rang": "31",
+    "mannschaft": 2,
+    "lk": 22.9,
+    "name": "Guenther, Thomas"
+   },
+   {
+    "rang": "32",
+    "mannschaft": 2,
+    "lk": 23.1,
+    "name": "Walther, Joachim"
+   },
+   {
+    "rang": "33",
+    "mannschaft": 2,
+    "lk": 23.2,
+    "name": "Behrens, Frank"
+   },
+   {
+    "rang": "34",
+    "mannschaft": 2,
+    "lk": 24.0,
+    "name": "Kohrs, Dieter"
+   },
+   {
+    "rang": "35",
+    "mannschaft": 2,
+    "lk": 24.1,
+    "name": "Petersen, Marc"
+   },
+   {
+    "rang": "36",
+    "mannschaft": 2,
+    "lk": 24.2,
+    "name": "Dr. Kranefuß, Michael"
+   }
+  ]
+ },
+ "3612847": {
+  "stand": "2026-12-15T16:33:35+00:00",
+  "nummer": 2,
+  "schnitt": 19.3,
+  "anzahl": 30,
+  "spieler": [
+   {
+    "rang": "7",
+    "mannschaft": 2,
+    "lk": 13.0,
+    "name": "Dr. Kölln, Bettina"
+   },
+   {
+    "rang": "8",
+    "mannschaft": 2,
+    "lk": 13.1,
+    "name": "Warnholtz, Ute"
+   },
+   {
+    "rang": "9",
+    "mannschaft": 2,
+    "lk": 14.8,
+    "name": "Pfeil, Alexandra"
+   },
+   {
+    "rang": "10",
+    "mannschaft": 2,
+    "lk": 16.3,
+    "name": "Knoth, Rena"
+   },
+   {
+    "rang": "11",
+    "mannschaft": 2,
+    "lk": 16.5,
+    "name": "Louis-Boysen, Christiane"
+   },
+   {
+    "rang": "12",
+    "mannschaft": 2,
+    "lk": 16.7,
+    "name": "Pape, Carolina"
+   },
+   {
+    "rang": "13",
+    "mannschaft": 2,
+    "lk": 17.3,
+    "name": "Pinck, Isabell"
+   },
+   {
+    "rang": "14",
+    "mannschaft": 2,
+    "lk": 17.3,
+    "name": "Adam, Susanne"
+   },
+   {
+    "rang": "15",
+    "mannschaft": 2,
+    "lk": 17.7,
+    "name": "Rothmann, Inken"
+   },
+   {
+    "rang": "16",
+    "mannschaft": 2,
+    "lk": 18.6,
+    "name": "Meyer, Kathrin"
+   },
+   {
+    "rang": "17",
+    "mannschaft": 2,
+    "lk": 18.9,
+    "name": "Dähnhardt, Sabine"
+   },
+   {
+    "rang": "18",
+    "mannschaft": 2,
+    "lk": 19.0,
+    "name": "Petersen, Ines"
+   },
+   {
+    "rang": "19",
+    "mannschaft": 2,
+    "lk": 19.1,
+    "name": "Simanowski, Regina"
+   },
+   {
+    "rang": "20",
+    "mannschaft": 2,
+    "lk": 19.5,
+    "name": "Waschkeit, Carolin"
+   },
+   {
+    "rang": "21",
+    "mannschaft": 2,
+    "lk": 19.9,
+    "name": "Woo, Naby"
+   },
+   {
+    "rang": "22",
+    "mannschaft": 2,
+    "lk": 19.9,
+    "name": "Frank, Katharina"
+   },
+   {
+    "rang": "23",
+    "mannschaft": 2,
+    "lk": 19.9,
+    "name": "Gmelin, Sonja"
+   },
+   {
+    "rang": "24",
+    "mannschaft": 2,
+    "lk": 20.1,
+    "name": "Wiese, Andrea"
+   },
+   {
+    "rang": "25",
+    "mannschaft": 2,
+    "lk": 20.1,
+    "name": "Glockemann, Maren"
+   },
+   {
+    "rang": "26",
+    "mannschaft": 2,
+    "lk": 20.7,
+    "name": "Otto, Dorit"
+   },
+   {
+    "rang": "27",
+    "mannschaft": 2,
+    "lk": 21.0,
+    "name": "Trox-Walther, Viola"
+   },
+   {
+    "rang": "28",
+    "mannschaft": 2,
+    "lk": 21.2,
+    "name": "Behrend, Andrea"
+   },
+   {
+    "rang": "29",
+    "mannschaft": 2,
+    "lk": 21.2,
+    "name": "Momberger, Saskia"
+   },
+   {
+    "rang": "30",
+    "mannschaft": 2,
+    "lk": 21.7,
+    "name": "Ahnfeld, Linda"
+   },
+   {
+    "rang": "31",
+    "mannschaft": 2,
+    "lk": 21.7,
+    "name": "Herbst, Meike"
+   },
+   {
+    "rang": "32",
+    "mannschaft": 2,
+    "lk": 21.9,
+    "name": "Steinhardt, Barbara"
+   },
+   {
+    "rang": "33",
+    "mannschaft": 2,
+    "lk": 22.2,
+    "name": "Geißler, Babette"
+   },
+   {
+    "rang": "34",
+    "mannschaft": 2,
+    "lk": 22.6,
+    "name": "Rosendahl, Christina"
+   },
+   {
+    "rang": "35",
+    "mannschaft": 2,
+    "lk": 22.9,
+    "name": "Breede, Beatrix"
+   },
+   {
+    "rang": "36",
+    "mannschaft": 2,
+    "lk": 25.0,
+    "name": "Ludolph, Katrin"
+   }
+  ]
+ },
+ "3612113": {
+  "stand": "2026-12-15T16:33:39+00:00",
+  "nummer": 2,
+  "schnitt": 15.5,
+  "anzahl": 6,
+  "spieler": [
+   {
+    "rang": "7",
+    "mannschaft": 2,
+    "lk": 13.0,
+    "name": "Dr. Kölln, Bettina"
+   },
+   {
+    "rang": "8",
+    "mannschaft": 2,
+    "lk": 13.1,
+    "name": "Warnholtz, Ute"
+   },
+   {
+    "rang": "9",
+    "mannschaft": 2,
+    "lk": 16.3,
+    "name": "Knoth, Rena"
+   },
+   {
+    "rang": "10",
+    "mannschaft": 2,
+    "lk": 16.5,
+    "name": "Louis-Boysen, Christiane"
+   },
+   {
+    "rang": "11",
+    "mannschaft": 2,
+    "lk": 16.7,
+    "name": "Pape, Carolina"
+   },
+   {
+    "rang": "12",
+    "mannschaft": 2,
+    "lk": 17.3,
+    "name": "Pinck, Isabell"
+   },
+   {
+    "rang": "13",
+    "mannschaft": 3,
+    "lk": 17.3,
+    "name": "Adam, Susanne"
+   },
+   {
+    "rang": "14",
+    "mannschaft": 3,
+    "lk": 18.6,
+    "name": "Meyer, Kathrin"
+   },
+   {
+    "rang": "15",
+    "mannschaft": 3,
+    "lk": 18.9,
+    "name": "Dähnhardt, Sabine"
+   },
+   {
+    "rang": "16",
+    "mannschaft": 3,
+    "lk": 19.0,
+    "name": "Petersen, Ines"
+   },
+   {
+    "rang": "17",
+    "mannschaft": 3,
+    "lk": 19.1,
+    "name": "Simanowski, Regina"
+   },
+   {
+    "rang": "18",
+    "mannschaft": 3,
+    "lk": 19.5,
+    "name": "Waschkeit, Carolin"
+   },
+   {
+    "rang": "19",
+    "mannschaft": 3,
+    "lk": 19.9,
+    "name": "Woo, Naby"
+   },
+   {
+    "rang": "20",
+    "mannschaft": 3,
+    "lk": 20.1,
+    "name": "Wiese, Andrea"
+   },
+   {
+    "rang": "21",
+    "mannschaft": 3,
+    "lk": 20.7,
+    "name": "Otto, Dorit"
+   },
+   {
+    "rang": "22",
+    "mannschaft": 3,
+    "lk": 21.0,
+    "name": "Trox-Walther, Viola"
+   },
+   {
+    "rang": "23",
+    "mannschaft": 3,
+    "lk": 21.2,
+    "name": "Behrend, Andrea"
+   },
+   {
+    "rang": "24",
+    "mannschaft": 3,
+    "lk": 21.7,
+    "name": "Ahnfeld, Linda"
+   },
+   {
+    "rang": "25",
+    "mannschaft": 3,
+    "lk": 21.7,
+    "name": "Herbst, Meike"
+   },
+   {
+    "rang": "26",
+    "mannschaft": 3,
+    "lk": 21.9,
+    "name": "Steinhardt, Barbara"
+   },
+   {
+    "rang": "27",
+    "mannschaft": 3,
+    "lk": 22.2,
+    "name": "Geißler, Babette"
+   },
+   {
+    "rang": "28",
+    "mannschaft": 3,
+    "lk": 22.6,
+    "name": "Rosendahl, Christina"
+   },
+   {
+    "rang": "29",
+    "mannschaft": 3,
+    "lk": 22.9,
+    "name": "Breede, Beatrix"
+   },
+   {
+    "rang": "30",
+    "mannschaft": 3,
+    "lk": 25.0,
+    "name": "Ludolph, Katrin"
+   },
+   {
+    "rang": "31",
+    "mannschaft": 3,
+    "lk": 23.2,
+    "name": "Jacob, Silke"
+   },
+   {
+    "rang": "32",
+    "mannschaft": 3,
+    "lk": 24.5,
+    "name": "Schöneweiß, Sabine"
+   },
+   {
+    "rang": "33",
+    "mannschaft": 3,
+    "lk": 24.6,
+    "name": "Dieckmann, Melanie"
+   },
+   {
+    "rang": "34",
+    "mannschaft": 3,
+    "lk": 24.0,
+    "name": "Dr. Aspe-Thomasius, Elisabeth"
+   },
+   {
+    "rang": "35",
+    "mannschaft": 3,
+    "lk": 25.0,
+    "name": "Dr. Ehmann, Meike"
+   },
+   {
+    "rang": "36",
+    "mannschaft": 3,
+    "lk": 23.0,
+    "name": "Deutsch, Petra"
+   }
+  ]
+ },
+ "3612808": {
+  "stand": "2026-12-15T16:33:43+00:00",
+  "nummer": 1,
+  "schnitt": 19.9,
+  "anzahl": 26,
+  "spieler": [
+   {
+    "rang": "1",
+    "mannschaft": 1,
+    "lk": 6.1,
+    "name": "Bartels, Dirk"
+   },
+   {
+    "rang": "2",
+    "mannschaft": 1,
+    "lk": 9.3,
+    "name": "Brandt, Ralph"
+   },
+   {
+    "rang": "3",
+    "mannschaft": 1,
+    "lk": 11.2,
+    "name": "Poppelbaum, Oliver"
+   },
+   {
+    "rang": "4",
+    "mannschaft": 1,
+    "lk": 11.3,
+    "name": "Petersen, Martin Christian"
+   },
+   {
+    "rang": "5",
+    "mannschaft": 1,
+    "lk": 11.9,
+    "name": "Mörl, Martin"
+   },
+   {
+    "rang": "6",
+    "mannschaft": 1,
+    "lk": 14.7,
+    "name": "Dr. Behrend, Reinhard"
+   },
+   {
+    "rang": "7",
+    "mannschaft": 1,
+    "lk": 15.4,
+    "name": "Geissler, Thomas"
+   },
+   {
+    "rang": "8",
+    "mannschaft": 1,
+    "lk": 15.5,
+    "name": "Dr. Humbert, Martin"
+   },
+   {
+    "rang": "9",
+    "mannschaft": 1,
+    "lk": 19.0,
+    "name": "Dr. Schröder, Jens-Sören"
+   },
+   {
+    "rang": "10",
+    "mannschaft": 1,
+    "lk": 19.9,
+    "name": "Weber, Jan-Ole"
+   },
+   {
+    "rang": "11",
+    "mannschaft": 1,
+    "lk": 21.4,
+    "name": "Dr. Frysch, Jochen"
+   },
+   {
+    "rang": "12",
+    "mannschaft": 1,
+    "lk": 22.2,
+    "name": "Mohrbutter, Jochen"
+   },
+   {
+    "rang": "13",
+    "mannschaft": 1,
+    "lk": 22.9,
+    "name": "Guenther, Thomas"
+   },
+   {
+    "rang": "14",
+    "mannschaft": 1,
+    "lk": 23.1,
+    "name": "Walther, Joachim"
+   },
+   {
+    "rang": "15",
+    "mannschaft": 1,
+    "lk": 23.9,
+    "name": "Dr. Moormann, Dr.med., Axel"
+   },
+   {
+    "rang": "16",
+    "mannschaft": 1,
+    "lk": 23.9,
+    "name": "Breede, Knut"
+   },
+   {
+    "rang": "17",
+    "mannschaft": 1,
+    "lk": 24.0,
+    "name": "Kohrs, Dieter"
+   },
+   {
+    "rang": "18",
+    "mannschaft": 1,
+    "lk": 24.1,
+    "name": "Petersen, Marc"
+   },
+   {
+    "rang": "19",
+    "mannschaft": 1,
+    "lk": 24.2,
+    "name": "Dr. Kranefuß, Michael"
+   },
+   {
+    "rang": "20",
+    "mannschaft": 1,
+    "lk": 24.4,
+    "name": "Munstermann, Jürgen"
+   },
+   {
+    "rang": "21",
+    "mannschaft": 1,
+    "lk": 25.0,
+    "name": "Dr. Arndts, Reinhard"
+   },
+   {
+    "rang": "22",
+    "mannschaft": 1,
+    "lk": 25.0,
+    "name": "Nass, Heiko"
+   },
+   {
+    "rang": "23",
+    "mannschaft": 1,
+    "lk": 25.0,
+    "name": "Hennings, Frank"
+   },
+   {
+    "rang": "24",
+    "mannschaft": 1,
+    "lk": 25.0,
+    "name": "Döbler, Ralf Vincent"
+   },
+   {
+    "rang": "25",
+    "mannschaft": 1,
+    "lk": 25.0,
+    "name": "Duncker, Dieter"
+   },
+   {
+    "rang": "26",
+    "mannschaft": 1,
+    "lk": 25.0,
+    "name": "Ode, Sven"
+   }
+  ]
+ },
+ "3612334": {
+  "stand": "2026-12-15T16:33:46+00:00",
+  "nummer": 2,
+  "schnitt": 22.6,
+  "anzahl": 30,
+  "spieler": [
+   {
+    "rang": "7",
+    "mannschaft": 2,
+    "lk": 18.2,
+    "name": "Schmidt-Engelbertz, Dirk"
+   },
+   {
+    "rang": "8",
+    "mannschaft": 2,
+    "lk": 18.3,
+    "name": "Bechmann, Alexander"
+   },
+   {
+    "rang": "9",
+    "mannschaft": 2,
+    "lk": 19.5,
+    "name": "Dr. Dr.Humsi, Maik"
+   },
+   {
+    "rang": "10",
+    "mannschaft": 2,
+    "lk": 19.7,
+    "name": "von Buchwaldt, Andreas"
+   },
+   {
+    "rang": "11",
+    "mannschaft": 2,
+    "lk": 20.0,
+    "name": "Siemer, Panu"
+   },
+   {
+    "rang": "12",
+    "mannschaft": 2,
+    "lk": 20.0,
+    "name": "Haumer, Fabian"
+   },
+   {
+    "rang": "13",
+    "mannschaft": 2,
+    "lk": 20.0,
+    "name": "Breuer, Andreas"
+   },
+   {
+    "rang": "14",
+    "mannschaft": 2,
+    "lk": 20.3,
+    "name": "Haensch, Christian"
+   },
+   {
+    "rang": "15",
+    "mannschaft": 2,
+    "lk": 21.0,
+    "name": "Prof. Dr. Sandstede, Jörn"
+   },
+   {
+    "rang": "16",
+    "mannschaft": 2,
+    "lk": 21.6,
+    "name": "Stühm, Jan-Henrik"
+   },
+   {
+    "rang": "17",
+    "mannschaft": 2,
+    "lk": 21.9,
+    "name": "Salzmann, Immo"
+   },
+   {
+    "rang": "18",
+    "mannschaft": 2,
+    "lk": 22.4,
+    "name": "Dr. Steps, Ulf"
+   },
+   {
+    "rang": "19",
+    "mannschaft": 2,
+    "lk": 22.4,
+    "name": "Adam, Stefan"
+   },
+   {
+    "rang": "20",
+    "mannschaft": 2,
+    "lk": 22.5,
+    "name": "Dahncke, Jens"
+   },
+   {
+    "rang": "21",
+    "mannschaft": 2,
+    "lk": 22.5,
+    "name": "Hollstein, Mirko"
+   },
+   {
+    "rang": "22",
+    "mannschaft": 2,
+    "lk": 22.8,
+    "name": "Thies, Ole"
+   },
+   {
+    "rang": "23",
+    "mannschaft": 2,
+    "lk": 23.9,
+    "name": "Dr. Moormann, Dr.med., Axel"
+   },
+   {
+    "rang": "24",
+    "mannschaft": 2,
+    "lk": 23.9,
+    "name": "Breede, Knut"
+   },
+   {
+    "rang": "25",
+    "mannschaft": 2,
+    "lk": 24.0,
+    "name": "Behrens, Lutz"
+   },
+   {
+    "rang": "26",
+    "mannschaft": 2,
+    "lk": 24.6,
+    "name": "Dr. Ellerbrok, Ralf"
+   },
+   {
+    "rang": "27",
+    "mannschaft": 2,
+    "lk": 24.7,
+    "name": "Knoth, Gerd"
+   },
+   {
+    "rang": "28",
+    "mannschaft": 2,
+    "lk": 25.0,
+    "name": "Brasche, Alexander"
+   },
+   {
+    "rang": "29",
+    "mannschaft": 2,
+    "lk": 25.0,
+    "name": "Schiersmann, Bert"
+   },
+   {
+    "rang": "30",
+    "mannschaft": 2,
+    "lk": 25.0,
+    "name": "Altendorf, Jan-Eric"
+   },
+   {
+    "rang": "31",
+    "mannschaft": 2,
+    "lk": 25.0,
+    "name": "Egge, Hannes"
+   },
+   {
+    "rang": "32",
+    "mannschaft": 2,
+    "lk": 25.0,
+    "name": "Mette, Jan Bastian"
+   },
+   {
+    "rang": "33",
+    "mannschaft": 2,
+    "lk": 25.0,
+    "name": "Gummert, Stephan"
+   },
+   {
+    "rang": "34",
+    "mannschaft": 2,
+    "lk": 24.9,
+    "name": "Yeger, Can"
+   },
+   {
+    "rang": "35",
+    "mannschaft": 2,
+    "lk": 25.0,
+    "name": "Pape, Jens"
+   },
+   {
+    "rang": "36",
+    "mannschaft": 2,
+    "lk": 25.0,
+    "name": "Biermann, Frank"
+   }
+  ]
+ },
+ "3613058": {
+  "stand": "2026-12-15T16:33:50+00:00",
+  "nummer": 3,
+  "schnitt": 13.0,
+  "anzahl": 30,
+  "spieler": [
+   {
+    "rang": "13",
+    "mannschaft": 3,
+    "lk": 4.7,
+    "name": "Siercke, Percy Vincent"
+   },
+   {
+    "rang": "14",
+    "mannschaft": 3,
+    "lk": 4.8,
+    "name": "Elbrecht, Moritz"
+   },
+   {
+    "rang": "15",
+    "mannschaft": 3,
+    "lk": 5.0,
+    "name": "Parada, Felipe"
+   },
+   {
+    "rang": "16",
+    "mannschaft": 3,
+    "lk": 5.6,
+    "name": "Cron, Jerome"
+   },
+   {
+    "rang": "17",
+    "mannschaft": 3,
+    "lk": 5.8,
+    "name": "Hauschildt, Thorben"
+   },
+   {
+    "rang": "18",
+    "mannschaft": 3,
+    "lk": 6.7,
+    "name": "Saavedra Aldana, Andres Mauricico"
+   },
+   {
+    "rang": "19",
+    "mannschaft": 3,
+    "lk": 6.9,
+    "name": "Hein, Leon Manuel"
+   },
+   {
+    "rang": "20",
+    "mannschaft": 3,
+    "lk": 6.9,
+    "name": "Lahrtz, Ferdinand"
+   },
+   {
+    "rang": "21",
+    "mannschaft": 3,
+    "lk": 7.4,
+    "name": "Kreymann, Janek"
+   },
+   {
+    "rang": "22",
+    "mannschaft": 3,
+    "lk": 7.9,
+    "name": "Mutscher, Jan"
+   },
+   {
+    "rang": "23",
+    "mannschaft": 3,
+    "lk": 8.9,
+    "name": "Clasen, Julius"
+   },
+   {
+    "rang": "24",
+    "mannschaft": 3,
+    "lk": 9.4,
+    "name": "Schöneweiß, Bennit"
+   },
+   {
+    "rang": "25",
+    "mannschaft": 3,
+    "lk": 10.4,
+    "name": "Schlafstein, Joshua"
+   },
+   {
+    "rang": "26",
+    "mannschaft": 3,
+    "lk": 10.7,
+    "name": "Schmedding, Tim Felix"
+   },
+   {
+    "rang": "27",
+    "mannschaft": 3,
+    "lk": 10.7,
+    "name": "Hein, Louis"
+   },
+   {
+    "rang": "28",
+    "mannschaft": 3,
+    "lk": 12.8,
+    "name": "Dockhorn, Maximilian"
+   },
+   {
+    "rang": "29",
+    "mannschaft": 3,
+    "lk": 13.1,
+    "name": "Schlafstein, Benjamin"
+   },
+   {
+    "rang": "30",
+    "mannschaft": 3,
+    "lk": 14.8,
+    "name": "Burkert, Friedrich"
+   },
+   {
+    "rang": "31",
+    "mannschaft": 3,
+    "lk": 15.9,
+    "name": "Hein, Lucas"
+   },
+   {
+    "rang": "32",
+    "mannschaft": 3,
+    "lk": 17.2,
+    "name": "Vietze, Laurenz"
+   },
+   {
+    "rang": "33",
+    "mannschaft": 3,
+    "lk": 18.3,
+    "name": "Mensing, Konstantin"
+   },
+   {
+    "rang": "34",
+    "mannschaft": 3,
+    "lk": 18.6,
+    "name": "Gerick, Tom"
+   },
+   {
+    "rang": "35",
+    "mannschaft": 3,
+    "lk": 19.2,
+    "name": "Vietze, Julius"
+   },
+   {
+    "rang": "36",
+    "mannschaft": 3,
+    "lk": 19.4,
+    "name": "Polensky, Jan"
+   },
+   {
+    "rang": "37",
+    "mannschaft": 3,
+    "lk": 20.3,
+    "name": "Haensch, Florian"
+   },
+   {
+    "rang": "38",
+    "mannschaft": 3,
+    "lk": 21.4,
+    "name": "Tetzlaff, Victor"
+   },
+   {
+    "rang": "39",
+    "mannschaft": 3,
+    "lk": 21.6,
+    "name": "Cohrs Sanchez, David"
+   },
+   {
+    "rang": "40",
+    "mannschaft": 3,
+    "lk": 21.7,
+    "name": "Kreuzburg, Alexander"
+   },
+   {
+    "rang": "41",
+    "mannschaft": 3,
+    "lk": 22.2,
+    "name": "Reher, Lukas"
+   },
+   {
+    "rang": "42",
+    "mannschaft": 3,
+    "lk": 23.1,
+    "name": "Gillhoff, Johannes"
+   }
+  ]
+ },
+ "3612375": {
+  "stand": "2026-12-15T16:33:54+00:00",
+  "nummer": 1,
+  "schnitt": 14.3,
+  "anzahl": 6,
+  "spieler": [
+   {
+    "rang": "1",
+    "mannschaft": 1,
+    "lk": 11.3,
+    "name": "Petersen, Martin Christian"
+   },
+   {
+    "rang": "2",
+    "mannschaft": 1,
+    "lk": 13.7,
+    "name": "Tretau, Dr. Philip"
+   },
+   {
+    "rang": "3",
+    "mannschaft": 1,
+    "lk": 13.8,
+    "name": "Scheidecker, Lars"
+   },
+   {
+    "rang": "4",
+    "mannschaft": 1,
+    "lk": 14.1,
+    "name": "Werz, Sigmar"
+   },
+   {
+    "rang": "5",
+    "mannschaft": 1,
+    "lk": 14.9,
+    "name": "Polensky, Marcus Peter"
+   },
+   {
+    "rang": "6",
+    "mannschaft": 1,
+    "lk": 17.9,
+    "name": "Lindloff, Oliver"
+   },
+   {
+    "rang": "7",
+    "mannschaft": 2,
+    "lk": 18.2,
+    "name": "Schmidt-Engelbertz, Dirk"
+   },
+   {
+    "rang": "8",
+    "mannschaft": 2,
+    "lk": 18.3,
+    "name": "Bechmann, Alexander"
+   },
+   {
+    "rang": "9",
+    "mannschaft": 2,
+    "lk": 19.5,
+    "name": "Dr. Dr.Humsi, Maik"
+   },
+   {
+    "rang": "10",
+    "mannschaft": 2,
+    "lk": 19.7,
+    "name": "von Buchwaldt, Andreas"
+   },
+   {
+    "rang": "11",
+    "mannschaft": 2,
+    "lk": 20.0,
+    "name": "Siemer, Panu"
+   },
+   {
+    "rang": "12",
+    "mannschaft": 2,
+    "lk": 20.0,
+    "name": "Haumer, Fabian"
+   },
+   {
+    "rang": "13",
+    "mannschaft": 2,
+    "lk": 20.0,
+    "name": "Breuer, Andreas"
+   },
+   {
+    "rang": "14",
+    "mannschaft": 2,
+    "lk": 20.3,
+    "name": "Haensch, Christian"
+   },
+   {
+    "rang": "15",
+    "mannschaft": 2,
+    "lk": 21.0,
+    "name": "Prof. Dr. Sandstede, Jörn"
+   },
+   {
+    "rang": "16",
+    "mannschaft": 2,
+    "lk": 21.6,
+    "name": "Stühm, Jan-Henrik"
+   },
+   {
+    "rang": "17",
+    "mannschaft": 2,
+    "lk": 21.9,
+    "name": "Salzmann, Immo"
+   },
+   {
+    "rang": "18",
+    "mannschaft": 2,
+    "lk": 22.4,
+    "name": "Dr. Steps, Ulf"
+   },
+   {
+    "rang": "19",
+    "mannschaft": 2,
+    "lk": 22.4,
+    "name": "Adam, Stefan"
+   },
+   {
+    "rang": "20",
+    "mannschaft": 2,
+    "lk": 22.5,
+    "name": "Dahncke, Jens"
+   },
+   {
+    "rang": "21",
+    "mannschaft": 2,
+    "lk": 22.5,
+    "name": "Hollstein, Mirko"
+   },
+   {
+    "rang": "22",
+    "mannschaft": 2,
+    "lk": 22.8,
+    "name": "Thies, Ole"
+   },
+   {
+    "rang": "23",
+    "mannschaft": 2,
+    "lk": 23.9,
+    "name": "Dr. Moormann, Dr.med., Axel"
+   },
+   {
+    "rang": "24",
+    "mannschaft": 2,
+    "lk": 23.9,
+    "name": "Breede, Knut"
+   },
+   {
+    "rang": "25",
+    "mannschaft": 2,
+    "lk": 24.0,
+    "name": "Behrens, Lutz"
+   },
+   {
+    "rang": "26",
+    "mannschaft": 2,
+    "lk": 24.6,
+    "name": "Dr. Ellerbrok, Ralf"
+   },
+   {
+    "rang": "27",
+    "mannschaft": 2,
+    "lk": 24.7,
+    "name": "Knoth, Gerd"
+   },
+   {
+    "rang": "28",
+    "mannschaft": 2,
+    "lk": 25.0,
+    "name": "Brasche, Alexander"
+   },
+   {
+    "rang": "29",
+    "mannschaft": 2,
+    "lk": 25.0,
+    "name": "Schiersmann, Bert"
+   },
+   {
+    "rang": "30",
+    "mannschaft": 2,
+    "lk": 25.0,
+    "name": "Altendorf, Jan-Eric"
+   }
+  ]
+ },
+ "3613105": {
+  "stand": "2026-12-15T16:33:57+00:00",
+  "nummer": 2,
+  "schnitt": 19.1,
+  "anzahl": 30,
+  "spieler": [
+   {
+    "rang": "7",
+    "mannschaft": 2,
+    "lk": 11.8,
+    "name": "Streitel, Michael"
+   },
+   {
+    "rang": "8",
+    "mannschaft": 2,
+    "lk": 12.9,
+    "name": "Schlafstein, Bernard"
+   },
+   {
+    "rang": "9",
+    "mannschaft": 2,
+    "lk": 13.1,
+    "name": "Scholdei-Kovac, Christian"
+   },
+   {
+    "rang": "10",
+    "mannschaft": 2,
+    "lk": 13.8,
+    "name": "Scheidecker, Lars"
+   },
+   {
+    "rang": "11",
+    "mannschaft": 2,
+    "lk": 14.0,
+    "name": "Steinborn, Dennis"
+   },
+   {
+    "rang": "12",
+    "mannschaft": 2,
+    "lk": 15.9,
+    "name": "Raible, Max"
+   },
+   {
+    "rang": "13",
+    "mannschaft": 2,
+    "lk": 16.0,
+    "name": "Junghans, Florian"
+   },
+   {
+    "rang": "14",
+    "mannschaft": 2,
+    "lk": 17.4,
+    "name": "Pagenkemper, Florian"
+   },
+   {
+    "rang": "15",
+    "mannschaft": 2,
+    "lk": 17.5,
+    "name": "Janßen, Stefan"
+   },
+   {
+    "rang": "16",
+    "mannschaft": 2,
+    "lk": 17.9,
+    "name": "Quast, Florian"
+   },
+   {
+    "rang": "17",
+    "mannschaft": 2,
+    "lk": 18.4,
+    "name": "Bitting, Hubertus"
+   },
+   {
+    "rang": "18",
+    "mannschaft": 2,
+    "lk": 18.9,
+    "name": "Brameier, Simon"
+   },
+   {
+    "rang": "19",
+    "mannschaft": 2,
+    "lk": 18.9,
+    "name": "Greese, Dix Moritz"
+   },
+   {
+    "rang": "20",
+    "mannschaft": 2,
+    "lk": 19.5,
+    "name": "Dr. Hoffmann, Oliver"
+   },
+   {
+    "rang": "21",
+    "mannschaft": 2,
+    "lk": 20.0,
+    "name": "Siemer, Panu"
+   },
+   {
+    "rang": "22",
+    "mannschaft": 2,
+    "lk": 20.0,
+    "name": "Haumer, Fabian"
+   },
+   {
+    "rang": "23",
+    "mannschaft": 2,
+    "lk": 20.0,
+    "name": "Breuer, Andreas"
+   },
+   {
+    "rang": "24",
+    "mannschaft": 2,
+    "lk": 20.1,
+    "name": "Lahrtz, Christian"
+   },
+   {
+    "rang": "25",
+    "mannschaft": 2,
+    "lk": 20.3,
+    "name": "Haensch, Christian"
+   },
+   {
+    "rang": "26",
+    "mannschaft": 2,
+    "lk": 20.4,
+    "name": "Großer, Philipp"
+   },
+   {
+    "rang": "27",
+    "mannschaft": 2,
+    "lk": 20.9,
+    "name": "Gerken, Bastian"
+   },
+   {
+    "rang": "28",
+    "mannschaft": 2,
+    "lk": 21.1,
+    "name": "Schröder, Hubertus"
+   },
+   {
+    "rang": "29",
+    "mannschaft": 2,
+    "lk": 21.4,
+    "name": "Schöneweiß, Lars"
+   },
+   {
+    "rang": "30",
+    "mannschaft": 2,
+    "lk": 22.5,
+    "name": "Dahncke, Jens"
+   },
+   {
+    "rang": "31",
+    "mannschaft": 2,
+    "lk": 22.5,
+    "name": "Hollstein, Mirko"
+   },
+   {
+    "rang": "32",
+    "mannschaft": 2,
+    "lk": 22.8,
+    "name": "Thies, Ole"
+   },
+   {
+    "rang": "33",
+    "mannschaft": 2,
+    "lk": 22.9,
+    "name": "Mahlstedt, Klas"
+   },
+   {
+    "rang": "34",
+    "mannschaft": 2,
+    "lk": 23.2,
+    "name": "Behrens, Frank"
+   },
+   {
+    "rang": "35",
+    "mannschaft": 2,
+    "lk": 23.7,
+    "name": "Matthiesen, Jan"
+   },
+   {
+    "rang": "36",
+    "mannschaft": 2,
+    "lk": 24.0,
+    "name": "Behrens, Lutz"
+   }
+  ]
+ }
+}

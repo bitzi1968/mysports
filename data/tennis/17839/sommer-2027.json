@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-15T14:03:40+00:00",
+ "stand": "2026-12-15T16:32:04+00:00",
  "saison": "Sommer 2027",
  "verein": {
   "id": "17839",
@@ -62,7 +62,7 @@
    "format": null,
    "ligaKurz": "BL He 30",
    "meldeliste": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/teamPortrait?federation=DTB&region=DE&team=3844804&championship=BL+2027",
-   "anzahlSpiele": 5
+   "anzahlSpiele": 7
   }
  ],
  "spiele": [
@@ -191,6 +191,60 @@
     "id": "3788901",
     "adresse": null,
     "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3844804"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-06-26",
+   "zeit": "12:00",
+   "halle": "",
+   "liga": "BL He 30",
+   "heim": {
+    "name": "Uhlenhorster HC Hamburg",
+    "id": "3844804",
+    "adresse": null,
+    "eigen": true
+   },
+   "gast": {
+    "name": "Dorstener TC Jüntgen 1",
+    "id": "3844761",
+    "adresse": null,
+    "eigen": false
+   },
+   "matchpunkte": "",
+   "saetze": "",
+   "spiele": "",
+   "status": "",
+   "bericht": null,
+   "mannschaften": [
+    "3844804"
+   ]
+  },
+  {
+   "id": null,
+   "datum": "2027-07-03",
+   "zeit": "12:00",
+   "halle": "",
+   "liga": "BL He 30",
+   "heim": {
+    "name": "DTV Hannover",
+    "id": "3788941",
+    "adresse": "Theodor-Heuss-Platz 6, 30175 Hannover",
+    "eigen": false
+   },
+   "gast": {
+    "name": "Uhlenhorster HC Hamburg",
+    "id": "3844804",
+    "adresse": null,
+    "eigen": true
    },
    "matchpunkte": "",
    "saetze": "",

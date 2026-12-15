@@ -410,12 +410,13 @@ def fenster(name):
     return ("01.09.%d" % j, "31.10.%d" % (j + 1)) if m[1] == "Winter" else ("01.09.%d" % (j - 1), "31.10.%d" % j)
 
 
-def verein_abrufen(verein):
+def verein_abrufen(verein, teil="alles"):
+    """teil: "aktuell" = nur laufende Saison (schneller Knopf), "rest" = kommende/frühere Saisons, "alles" = beides."""
     vid = verein["id"]
     ordner = DATEN / vid
     ordner.mkdir(parents=True, exist_ok=True)
     print(f"Verein {verein['name']} ({vid})")
-    teams_html = holen("clubTeams", club=vid)
+    teams_html = holen("clubTeams", club=vid) if teil != "rest" else None
     meet_html = holen("clubMeetings", club=vid)
     if not meet_html:
         print("  nicht erreichbar, alte Daten bleiben", file=sys.stderr)
@@ -428,8 +429,11 @@ def verein_abrufen(verein):
         print("  keine Saison erkannt", file=sys.stderr)
         return None
     teamlisten = teams_aus_auswahlliste(selects)
-    schreiben(ordner / f"{slug(aktuell)}.json", verein_saison(verein, aktuell, spiele, teamlisten.get(aktuell, []), details))
-    print(f"  {aktuell}: {len(spiele)} Begegnungen")
+    if teil != "rest":
+        schreiben(ordner / f"{slug(aktuell)}.json", verein_saison(verein, aktuell, spiele, teamlisten.get(aktuell, []), details))
+        print(f"  {aktuell}: {len(spiele)} Begegnungen")
+    if teil == "aktuell":
+        return aktuell
     # kommende Saisons (stehen in nuLiga schon zur Auswahl) – automatisch, damit Folgesaisons von selbst erscheinen
     for o in zeitraeume:
         if o["sel"]:
@@ -600,15 +604,21 @@ def schreiben(datei, daten):
 
 
 def main():
+    """Aufruf: tennis.py [--schnell | --rest]
+    --schnell: nur laufende Saison aller Vereine (für den Aktualisieren-Knopf, ca. 1 Minute)
+    --rest:    kommende/frühere Saisons und Spielberichte (läuft direkt danach im Hintergrund)"""
+    teil = "aktuell" if "--schnell" in sys.argv else "rest" if "--rest" in sys.argv else "alles"
     auswahl = json.loads((WURZEL / "config" / "auswahl.json").read_text(encoding="utf-8")).get("tennis", {})
-    vereine_liste = vereine_aktualisieren()
+    vereine_liste = vereine_aktualisieren() if teil != "aktuell" or not (DATEN / "vereine.json").exists() \
+        else json.loads((DATEN / "vereine.json").read_text(encoding="utf-8"))["vereine"]
     nach_id = {v["id"]: v for v in vereine_liste}
     aktuell = {}
     for vid in auswahl.get("vereine", []):
-        name = verein_abrufen(nach_id.get(vid, {"id": vid, "name": vid}))
+        name = verein_abrufen(nach_id.get(vid, {"id": vid, "name": vid}), teil)
         if name:
             aktuell[vid] = name
-    berichte_abrufen(auswahl)
+    if teil != "aktuell":
+        berichte_abrufen(auswahl)
     verzeichnis(vereine_liste, aktuell)
 
 

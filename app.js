@@ -9,6 +9,15 @@ const REPO = (() => {
   return { owner: "bitzi1968", name: "mysports" };
 })();
 const WORKFLOW = "abruf.yml";
+const VERSION = "15.12.2026 13:25";   // bei jeder Änderung zusammen mit version.json erhöhen
+
+// Neuere Version veröffentlicht? Dann Seite mit neuer Adresse laden (umgeht den Zwischenspeicher von index.html)
+fetch(`version.json?t=${Date.now()}`, { cache: "no-store" }).then((r) => r.json()).then((v) => {
+  if (v.version !== VERSION && !sessionStorage.getItem("dabei.neu-" + v.version)) {
+    sessionStorage.setItem("dabei.neu-" + v.version, "1");
+    location.replace(`${location.pathname}?v=${encodeURIComponent(v.version)}${location.hash}`);
+  }
+}).catch(() => {});
 const SPEICHER = { auswahl: "dabei.auswahl3", token: "dabei.token", sportarten: "dabei.sportarten" };
 
 // ------------------------------------------------------------ Sportarten
@@ -363,7 +372,7 @@ const TABS = {
       <input type="password" id="token" placeholder="github_pat_…" value="${token ? "••••••••" : ""}" autocomplete="off">
       <div class="zeile-knoepfe"><button class="knopf zweit" id="token-sichern">Schlüssel sichern</button>
       ${token ? `<button class="knopf zweit" id="token-weg">Entfernen</button>` : ""}</div>
-      Automatischer Abruf Sa und So 21 Uhr, Do 7 Uhr. Quelle: nuLiga Hamburger Tennis-Verband.
+      Automatischer Abruf Sa und So 21 Uhr, Do 7 Uhr. Quelle: nuLiga Hamburger Tennis-Verband.<br>App-Version ${VERSION}
     </div></details></div>`;
     return html;
   },
@@ -681,4 +690,5 @@ $("#inhalt").addEventListener("click", async (e) => {
 document.addEventListener("visibilitychange", () => { if (!document.hidden) laden(); });
 
 { const z = ausHash(); zustand.seite = z.seite; zustand.tab = z.tab; history.replaceState(z, "", z.seite === "start" ? "#start" : `#tennis-${z.tab}`); }
+$("#version").textContent = `Version ${VERSION}`;
 laden();

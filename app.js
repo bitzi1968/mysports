@@ -9,7 +9,7 @@ const REPO = (() => {
   return { owner: "bitzi1968", name: "mysports" };
 })();
 const WORKFLOW = "abruf.yml";
-const VERSION = "15.12.2026 15:00";   // bei jeder Änderung zusammen mit version.json erhöhen
+const VERSION = "15.12.2026 15:20";   // bei jeder Änderung zusammen mit version.json erhöhen
 
 // Passt die (evtl. zwischengespeicherte) Startseite nicht zu diesem Programmstand, frische Startseite laden.
 if (!document.getElementById("einst") && !sessionStorage.getItem("dabei.html-" + VERSION)) {
@@ -57,6 +57,15 @@ const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 
 async function json(pfad) {
+  // Mit GitHub-Schlüssel: Daten direkt aus dem Projekt lesen (sofort aktuell, ohne auf GitHub Pages zu warten)
+  const token = localStorage.getItem("dabei.token");
+  if (token && /^(data|config)\//.test(pfad)) {
+    try {
+      const r = await fetch(`https://api.github.com/repos/${REPO.owner}/${REPO.name}/contents/${pfad}?ref=main&t=${Date.now()}`,
+        { cache: "no-store", headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github.raw+json" } });
+      if (r.ok) return r.json();
+    } catch {}
+  }
   const r = await fetch(`${pfad}?t=${Date.now()}`, { cache: "no-store" });
   if (!r.ok) throw new Error(`${pfad}: ${r.status}`);
   return r.json();
@@ -212,7 +221,7 @@ function frei(datum, icon) {
 function mehrKnoepfe(schluessel, gesamt, n) {
   const mehr = gesamt > n, weniger = (zustand.mehr[schluessel] || 0) > 0;
   if (!mehr && !weniger) return "";
-  return `<div class="mehr-zeile">${mehr ? `<button class="mehr" data-mehr="${schluessel}">${Math.min(5, gesamt - n)} weitere anzeigen</button>` : ""}${
+  return `<div class="mehr-zeile">${mehr ? `<button class="mehr" data-mehr="${schluessel}">Weitere anzeigen</button>` : ""}${
     weniger ? `<button class="mehr leise" data-weniger="${schluessel}">Weniger anzeigen</button>` : ""}</div>`;
 }
 
@@ -294,9 +303,19 @@ const TABS = {
   ergebnisse() {
     const d = daten(), sel = saisonAuswahl();
     if (!sel.size) return leer("Noch keine Mannschaften für diese Saison", "", zurAuswahl);
-    let html = `<p class="untertitel">Tippen auf ein Spiel öffnet den Spielbericht.</p>`;
+    let html = sortierKnoepfe("ergebnisse");
+    if (sortierung("ergebnisse") === "datum") {
+      const alle = meine(d).filter((x) => (gespielt(x.s) || x.s.status) && x.s.datum <= isoTag(heute())).reverse();
+      if (!alle.length) return html + leer("Noch keine Ergebnisse");
+      let tag = null;
+      for (const x of alle) {
+        if (x.s.datum !== tag) { if (tag) html += "</div>"; tag = x.s.datum; html += `<h2 class="abschnitt klein">${esc(langDatum(tag))}</h2><div class="karte">`; }
+        html += paarung(x);
+      }
+      return html + "</div>";
+    }
     for (const t of d.mannschaften.filter((m) => sel.has(m.id))) {
-      const sp = d.spiele.filter((s) => s.mannschaften.includes(t.id) && (gespielt(s) || s.status)).reverse();
+      const sp = d.spiele.filter((s) => s.mannschaften.includes(t.id) && (gespielt(s) || s.status) && s.datum <= isoTag(heute())).reverse();
       const stand = [t.rang ? `Platz ${t.rang}` : "", t.punkte ? `${t.punkte} Punkte` : ""].filter(Boolean).join(" · ");
       const basis = t.name.replace(/\s+(I{1,3}|IV|V|VI{0,3})$/, "");
       const klasse = (t.gruppe || t.ligaKurz || "").replace(new RegExp("^" + basis.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\s*"), "");
@@ -315,7 +334,9 @@ const TABS = {
     const h = isoTag(heute());
     const e = meine(d).filter((x) => x.s.datum >= h && !gespielt(x.s));
     if (!e.length) return leer("Keine Spiele mehr", d.aktuell ? "In dieser Saison stehen keine weiteren Spiele an." : `${esc(d.saison)} ist abgeschlossen.`);
-    let html = "", tag = null;
+    let html = sortierKnoepfe("spiele");
+    if (sortierung("spiele") === "mannschaft") return html + nachMannschaft(d, (t) => e.filter((x) => x.s.mannschaften.includes(t.id)).map((x) => ({ ...x, id: t.id })), "Keine weiteren Spiele.");
+    let tag = null;
     for (const x of e) {
       if (x.s.datum !== tag) { if (tag) html += "</div>"; tag = x.s.datum; html += `<h2 class="abschnitt klein">${esc(langDatum(tag))}</h2><div class="karte">`; }
       html += paarung(x);
@@ -394,6 +415,26 @@ const TABS = {
     return html + `<div id="spielertreffer">${spielerTreffer()}</div>`;
   },
 };
+
+// ------------------------------------------------------------ Sortierung (Spiele/Ergebnisse)
+
+const sortierung = (tab) => localStorage.getItem("dabei.sort-" + tab) || (tab === "spiele" ? "datum" : "mannschaft");
+function sortierKnoepfe(tab) {
+  const s = sortierung(tab);
+  return `<div class="sortierung" role="group" aria-label="Sortierung">
+    <button data-sort="${tab}:datum" class="${s === "datum" ? "an" : ""}">Nach Datum</button>
+    <button data-sort="${tab}:mannschaft" class="${s === "mannschaft" ? "an" : ""}">Nach Mannschaft</button></div>`;
+}
+function nachMannschaft(d, eintraegeVon, leerText) {
+  let html = "";
+  for (const t of d.mannschaften.filter((m) => saisonAuswahl(d.saison).has(m.id))) {
+    const e = eintraegeVon(t);
+    html += `<h2 class="abschnitt team-titel">${esc(t.name)} · ${esc(t.verein.basis || t.verein.name)}</h2><div class="karte">`;
+    html += e.length ? e.map((x) => paarung(x, { ohneTeam: true })).join("") : `<div class="paar"><div class="meta">${esc(leerText)}</div></div>`;
+    html += `</div>`;
+  }
+  return html;
+}
 
 // ------------------------------------------------------------ Vereinssuche
 
@@ -521,6 +562,7 @@ function einstellungen() {
   html += `</div><h2 class="abschnitt">Eigene Farben</h2><div class="karte">
     <label class="farb-wahl">Schrift und Überschriften<input type="color" id="farbe-schrift" value="${esc(f.schrift)}"></label>
     <label class="farb-wahl">Hintergrund<input type="color" id="farbe-grund" value="${esc(f.grund)}"></label></div>
+    <div class="zeile-knoepfe"><button class="knopf zweit" id="farben-zuruecksetzen">Farbeinstellungen zurücksetzen</button></div>
     <p class="untertitel">Im dunklen Modus des iPhones bleiben die dunklen Standardfarben.</p>`;
   return html;
 }
@@ -533,8 +575,8 @@ let teilbar = [];
 const TEILEN_ICON = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20.5 5.3 16A8.5 8.5 0 1 1 8.4 19z"/><path d="M9 9.2c.3 2.6 2.6 5 5.3 5.6l1.2-1.3-1.8-1-1 .8c-.9-.4-1.8-1.3-2.2-2.2l.8-1-1-1.8z" fill="currentColor" stroke="none"/></svg>`;
 const SAETZE = [
   "Moin! Interessiert? Auch Lust, mal eine Weile zuzuschauen?",
-  "Moin! Das spielen wir. Fans sind willkommen!",
-  "Moin! Brauchen Verstärkung. Lust mitzuspielen?",
+  "Moin! Da spielen wir. Fans sind willkommen!",
+  "Moin! Brauchen dringend Verstärkung. Lust mitzuspielen?",
 ];
 
 function teilenOeffnen(e) {
@@ -652,10 +694,10 @@ async function abrufStarten() {
   const vorher = zustand.verzeichnis?.stand;
   try {
     await gh(`/actions/workflows/${WORKFLOW}/dispatches`, { method: "POST", body: JSON.stringify({ ref: "main" }) });
-    melden("Abruf bei nuLiga gestartet, dauert ein paar Minuten …", 240000);
-    for (let i = 0; i < 40; i++) {
-      await new Promise((r) => setTimeout(r, 15000));
-      try { const v = await json("data/tennis/saisons.json"); if (v.stand !== vorher) { await laden(); melden("Aktuell."); return; } } catch {}
+    melden("Hole aktuelle Ergebnisse von nuLiga …", 240000);
+    for (let i = 0; i < 60; i++) {
+      await new Promise((r) => setTimeout(r, 5000));
+      try { const v = await json("data/tennis/saisons.json"); if (v.stand !== vorher) { await laden(); melden("Aktuell. Einzelergebnisse folgen gleich im Hintergrund.", 4000); return; } } catch {}
     }
     melden("Der Abruf braucht länger. Später nochmal tippen.", 5000);
   } catch (e) { melden(`Abruf nicht möglich (${e.message}).`, 5000); }
@@ -721,6 +763,8 @@ $("#inhalt")?.addEventListener("input", (e) => {
 $("#inhalt")?.addEventListener("click", async (e) => {
   const t = e.target.closest("button"); if (!t) return;
   if (t.dataset.farbe) farbenSetzen(FARBEN[+t.dataset.farbe]);
+  else if (t.dataset.sort) { const [tab, art] = t.dataset.sort.split(":"); localStorage.setItem("dabei.sort-" + tab, art); zeigen(); }
+  else if (t.id === "farben-zuruecksetzen") { farbenSetzen(FARBEN[0]); melden("Farben zurückgesetzt."); }
   else if (t.dataset.oeffne) gehe("tennis", t.dataset.tab || "uebersicht");
   else if (t.dataset.tab) gehe("tennis", t.dataset.tab);
   else if (t.dataset.mehr) { zustand.mehr[t.dataset.mehr] = (zustand.mehr[t.dataset.mehr] || 0) + 1; const y = window.scrollY; zeigen(); window.scrollTo(0, y); }
@@ -745,4 +789,15 @@ document.addEventListener("visibilitychange", () => { if (!document.hidden) lade
 
 { const z = ausHash(); zustand.seite = z.seite; zustand.tab = z.tab; history.replaceState(z, "", z.seite === "tennis" ? `#tennis-${z.tab}` : `#${z.seite}`); }
 { const v = $("#version"); if (v) v.textContent = `Version ${VERSION}`; }
+// Begrüßung beim Öffnen (einmal je Sitzung)
+if (!sessionStorage.getItem("dabei.begruesst")) {
+  sessionStorage.setItem("dabei.begruesst", "1");
+  const b = document.createElement("div");
+  b.className = "begruessung";
+  b.innerHTML = `<div class="begruessung-logo">dabei<span>.</span></div><div class="begruessung-text">Herzlich willkommen im richtigen Leben.</div>`;
+  document.body.appendChild(b);
+  b.addEventListener("click", () => b.remove());
+  setTimeout(() => b.classList.add("weg"), 2000);
+  setTimeout(() => b.remove(), 2500);
+}
 laden();

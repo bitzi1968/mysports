@@ -296,3 +296,15 @@ h2.abschnitt.team-titel { color: var(--akzent); font-size: 17px; margin-top: 18p
 .karte-fuss a { color: var(--leise); text-decoration: underline; text-underline-offset: 2px; }
 .saison { background-color: var(--flaeche); box-shadow: 0 0 0 1px color-mix(in srgb, var(--akzent) 35%, transparent);
   background-image: var(--pfeil, url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%232f7d32' stroke-width='2'/%3E%3C/svg%3E")); }
+
+/* Iteration 7: Sortierung, Begrüßung */
+.sortierung { display: flex; background: var(--flaeche); border-radius: 10px; padding: 3px; margin: 8px 0 2px; box-shadow: 0 0 0 1px var(--linie); }
+.sortierung button { flex: 1; border: 0; background: none; padding: 7px 8px; border-radius: 8px; font-size: 14px; color: var(--leise); cursor: pointer; }
+.sortierung button.an { background: var(--akzent-hell); color: var(--akzent); font-weight: 700; }
+.begruessung { position: fixed; inset: 0; z-index: 50; background: var(--grund); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; transition: opacity .45s; }
+.begruessung.weg { opacity: 0; }
+.begruessung-logo { font-size: 64px; font-weight: 800; letter-spacing: -0.04em; animation: aufpoppen 1.6s ease-in-out both; }
+.begruessung-logo span { color: var(--akzent); }
+.begruessung-text { font-size: 17px; color: var(--leise); animation: einblenden .8s .5s both; }
+@keyframes aufpoppen { 0% { transform: scale(.3); opacity: 0; } 40% { transform: scale(1.2); opacity: 1; } 100% { transform: scale(.75); } }
+@keyframes einblenden { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }

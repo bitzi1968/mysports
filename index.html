@@ -14,7 +14,10 @@
 <link rel="apple-touch-icon" href="icons/icon-180.png">
 <link rel="icon" type="image/png" href="icons/icon-180.png">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="style.css">
+<script>
+  // Immer die neueste Version laden (GitHub Pages hält Dateien sonst bis zu 10 Minuten im Zwischenspeicher)
+  document.write('<link rel="stylesheet" href="style.css?v=' + Date.now() + '">');
+</script>
 </head>
 <body>
 <header class="kopf">
@@ -47,6 +50,6 @@
 </nav>
 
 <div id="meldung" class="meldung" hidden></div>
-<script src="app.js"></script>
+<script>document.write('<script src="app.js?v=' + Date.now() + '"><\/script>');</script>
 </body>
 </html>

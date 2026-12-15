@@ -263,3 +263,13 @@ h2.abschnitt.klein { font-size: 16px; margin-top: 16px; }
 .blatt-satz { display: block; width: 100%; text-align: left; border: 0; border-top: 1px solid var(--linie); background: none; padding: 13px 4px; font-size: 16px; cursor: pointer; }
 .blatt-satz.leise { color: var(--leise); }
 .blatt-abbrechen { display: block; width: 100%; margin-top: 8px; border: 0; border-radius: 12px; padding: 12px; background: var(--grund); font-weight: 600; cursor: pointer; }
+
+/* Iteration 4: Ergebnis-Köpfe ruhiger, Tabelle zurückhaltend */
+.karte-kopf h4 { font-size: 17px; }
+.verein-zusatz { font-weight: 700; }
+.info-links { font-size: 13px; color: var(--leise); margin-top: 1px; }
+.info-links a { color: var(--leise); text-decoration: underline; text-underline-offset: 2px; }
+.mehr-zeile { display: flex; border-top: 1px solid var(--linie); }
+.mehr-zeile .mehr { flex: 1; border-top: 0; }
+.mehr-zeile .mehr + .mehr { border-left: 1px solid var(--linie); }
+.mehr.leise { color: var(--leise); font-weight: 500; }

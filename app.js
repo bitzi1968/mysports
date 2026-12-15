@@ -163,7 +163,7 @@ function sicht(s, teamId) {
 function teamLabel(d, id) {
   const t = d.team.get(id);
   if (!t) return "";
-  return tAuswahl().vereine.length > 1 ? `${t.name} · ${t.verein.name}` : t.name;
+  return tAuswahl().vereine.length > 1 ? `${t.name} · ${t.verein.basis || t.verein.name}` : t.name;
 }
 
 // Spielzeile: Datum vorne, Mannschaft deutlich, Paarung wie bei nuLiga, rechts Ergebnis oder Einladen
@@ -193,12 +193,17 @@ function frei(datum, icon) {
     <div class="wann"><div class="dat">${esc(kurzDatum(datum))}</div></div><div class="links"><div class="teams">spielfrei</div></div></div>`;
 }
 
+function mehrKnoepfe(schluessel, gesamt, n) {
+  const mehr = gesamt > n, weniger = (zustand.mehr[schluessel] || 0) > 0;
+  if (!mehr && !weniger) return "";
+  return `<div class="mehr-zeile">${mehr ? `<button class="mehr" data-mehr="${schluessel}">${Math.min(5, gesamt - n)} weitere anzeigen</button>` : ""}${
+    weniger ? `<button class="mehr leise" data-weniger="${schluessel}">Weniger anzeigen</button>` : ""}</div>`;
+}
+
 // Liste mit "5 weitere anzeigen"
 function liste(schluessel, eintr, anfang, opt) {
   const n = anfang + 5 * (zustand.mehr[schluessel] || 0);
-  let html = `<div class="karte">${eintr.slice(0, n).map((e) => paarung(e, opt)).join("")}`;
-  if (eintr.length > n) html += `<button class="mehr" data-mehr="${schluessel}">${Math.min(5, eintr.length - n)} weitere anzeigen</button>`;
-  return html + `</div>`;
+  return `<div class="karte">${eintr.slice(0, n).map((e) => paarung(e, opt)).join("")}${mehrKnoepfe(schluessel, eintr.length, n)}</div>`;
 }
 
 // Kommende Spiele: beide Wochenendtage (sonst "spielfrei"), danach weitere Spiele
@@ -215,8 +220,7 @@ function naechsteSpiele(alle, schluessel, anfang, icon, ohneFrei = false) {
   const danach = offen.filter((x) => x.s.datum > so);
   const n = anfang + 5 * (zustand.mehr[schluessel] || 0);
   html += danach.slice(0, n).map((e) => paarung(e, { icon })).join("");
-  if (danach.length > n) html += `<button class="mehr" data-mehr="${schluessel}">${Math.min(5, danach.length - n)} weitere anzeigen</button>`;
-  return html + `</div>`;
+  return html + mehrKnoepfe(schluessel, danach.length, n) + `</div>`;
 }
 
 function leer(titel, text = "", knopf = "") { return `<div class="leer"><strong>${esc(titel)}</strong>${text}${knopf}</div>`; }
@@ -259,7 +263,7 @@ const TABS = {
     const alle = meine(d);
     let html = "";
     if (d.aktuell) {
-      html += `<h2 class="abschnitt">Nächste Spiele</h2>` + naechsteSpiele(alle, "naechste", 8, false);
+      html += `<h2 class="abschnitt">Nächste Spiele</h2>` + naechsteSpiele(alle, "naechste", zustand.anfang || 8, false, true);
       const h = isoTag(heute());
       const letzte = alle.filter((x) => (gespielt(x.s) || x.s.status) && x.s.datum < h).reverse();
       if (letzte.length) html += `<h2 class="abschnitt">Letzte Ergebnisse</h2>` + liste("letzte", letzte, 8);
@@ -278,12 +282,11 @@ const TABS = {
     for (const t of d.mannschaften.filter((m) => sel.has(m.id))) {
       const sp = d.spiele.filter((s) => s.mannschaften.includes(t.id) && (gespielt(s) || s.status)).reverse();
       const stand = [t.rang ? `Platz ${t.rang}` : "", t.punkte ? `${t.punkte} Punkte` : ""].filter(Boolean).join(" · ");
-      html += `<div class="karte"><div class="karte-kopf"><div><h4>${esc(t.name)}</h4><div class="info-links">${esc(t.gruppe || t.ligaKurz || "")}${tAuswahl().vereine.length > 1 ? " · " + esc(t.verein.name) : ""}</div></div></div>
-        <div class="tabellen-zeile">
-          ${t.tabelle ? `<a class="tabelle-link" href="${esc(t.tabelle)}" target="_blank" rel="noopener"><span>Tabelle</span><b>${esc(stand || "ansehen")}</b><i>›</i></a>`
-            : `<span class="tabelle-link aus"><span>Tabelle</span><b>${d.aktuell ? "–" : "nur in nuLiga"}</b></span>`}
-          ${t.meldeliste ? `<a class="tabelle-link" href="${esc(t.meldeliste)}" target="_blank" rel="noopener"><span>Meldeliste</span><i>›</i></a>` : ""}
-        </div>`;
+      const basis = t.name.replace(/\s+(I{1,3}|IV|V|VI{0,3})$/, "");
+      const klasse = (t.gruppe || t.ligaKurz || "").replace(new RegExp("^" + basis.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\s*"), "");
+      const tabelle = t.tabelle ? `<a href="${esc(t.tabelle)}" target="_blank" rel="noopener">Tabelle</a>` : "Tabelle";
+      html += `<div class="karte"><div class="karte-kopf"><div><h4>${esc(t.name)}<span class="verein-zusatz"> · ${esc(t.verein.basis || t.verein.name)}</span></h4>
+        <div class="info-links">${esc(klasse)}${stand ? ` · ${tabelle}: ${esc(stand)}` : t.tabelle ? ` · ${tabelle}` : ""}</div></div></div>`;
       html += sp.length ? sp.map((s) => paarung({ s, id: t.id, d }, { ohneTeam: true })).join("") : `<div class="paar"><div class="meta">Noch keine Ergebnisse.</div></div>`;
       html += `</div>`;
     }
@@ -517,6 +520,23 @@ function zeigen() {
   else if (!d) { $("#inhalt").innerHTML = leer("Lade …"); saisonLaden(zustand.saison).then(zeigen); }
   else $("#inhalt").innerHTML = (TABS[zustand.tab] || TABS.uebersicht)();
   document.querySelectorAll(".leiste button").forEach((b) => b.setAttribute("aria-selected", inTennis && b.dataset.tab === zustand.tab));
+  if (inTennis && zustand.tab === "uebersicht" && !zustand.mehr.naechste && !zeigen.passt) passendMachen();
+}
+
+// Erste Ansicht der Tennis-Übersicht: so viele Spiele, dass "weitere anzeigen" unten noch zu sehen ist
+function passendMachen() {
+  const unten = window.innerHeight - ($(".leiste")?.offsetHeight || 0) - 8;
+  zeigen.passt = true;
+  try {
+    for (let i = 0; i < 12; i++) {
+      const k = $('[data-mehr="naechste"]');
+      if (!k) break;
+      const r = k.getBoundingClientRect().bottom + window.scrollY;
+      if (r <= unten || (zustand.anfang || 8) <= 2) break;
+      zustand.anfang = (zustand.anfang || 8) - 1;
+      zeigen();
+    }
+  } finally { zeigen.passt = false; }
 }
 
 function melden(text, ms = 3500) {
@@ -641,6 +661,7 @@ $("#inhalt").addEventListener("click", async (e) => {
   if (t.dataset.oeffne) gehe("tennis", t.dataset.tab || "uebersicht");
   else if (t.dataset.tab) gehe("tennis", t.dataset.tab);
   else if (t.dataset.mehr) { zustand.mehr[t.dataset.mehr] = (zustand.mehr[t.dataset.mehr] || 0) + 1; const y = window.scrollY; zeigen(); window.scrollTo(0, y); }
+  else if (t.dataset.weniger) { zustand.mehr[t.dataset.weniger] = 0; zeigen(); }
   else if (t.dataset.teilen) teilenOeffnen(teilbar[+t.dataset.teilen]);
   else if (t.dataset.vereinWeg) {
     tAuswahl().vereine = tAuswahl().vereine.filter((x) => x !== t.dataset.vereinWeg); auswahlMerken();

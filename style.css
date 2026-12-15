@@ -308,3 +308,14 @@ h2.abschnitt.team-titel { color: var(--akzent); font-size: 17px; margin-top: 18p
 .begruessung-text { font-size: 17px; color: var(--leise); animation: einblenden .8s .5s both; }
 @keyframes aufpoppen { 0% { transform: scale(.3); opacity: 0; } 40% { transform: scale(1.2); opacity: 1; } 100% { transform: scale(.75); } }
 @keyframes einblenden { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+/* Iteration 8: kompakte Sportarten-Auswahl */
+.abschnitt-zeile { display: flex; align-items: center; justify-content: space-between; }
+.abschnitt-zeile h2.abschnitt { margin-bottom: 8px; }
+.auswahl-knopf { display: inline-flex; align-items: center; gap: 4px; border: 0; background: var(--flaeche); box-shadow: 0 0 0 1px var(--linie); color: var(--akzent); font-weight: 600; font-size: 14px; border-radius: 99px; padding: 6px 12px; cursor: pointer; margin-top: 10px; }
+.auswahl-knopf svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.sport-reiter { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 4px; }
+.sport-chip { display: inline-flex; align-items: center; gap: 8px; border: 0; background: var(--flaeche); box-shadow: 0 0 0 1px var(--linie); border-radius: 12px; padding: 9px 12px; font-size: 16px; font-weight: 700; color: var(--text); cursor: pointer; }
+.sport-chip .sport-icon { color: var(--akzent); }
+.chip-pfeil { width: 18px; height: 18px; fill: none; stroke: var(--akzent); stroke-width: 2.4; stroke-linecap: round; stroke-linejoin: round; }
+.sportarten { margin-bottom: 10px; }

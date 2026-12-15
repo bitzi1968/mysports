@@ -9,7 +9,7 @@ const REPO = (() => {
   return { owner: "bitzi1968", name: "mysports" };
 })();
 const WORKFLOW = "abruf.yml";
-const VERSION = "15.12.2026 14:50";   // bei jeder Änderung zusammen mit version.json erhöhen
+const VERSION = "15.12.2026 15:00";   // bei jeder Änderung zusammen mit version.json erhöhen
 
 // Passt die (evtl. zwischengespeicherte) Startseite nicht zu diesem Programmstand, frische Startseite laden.
 if (!document.getElementById("einst") && !sessionStorage.getItem("dabei.html-" + VERSION)) {
@@ -301,9 +301,9 @@ const TABS = {
       const basis = t.name.replace(/\s+(I{1,3}|IV|V|VI{0,3})$/, "");
       const klasse = (t.gruppe || t.ligaKurz || "").replace(new RegExp("^" + basis.replace(/[.*+?^${}()|[\]\\]/g, "\\$&") + "\\s*"), "");
       const tabelle = t.tabelle ? `<a href="${esc(t.tabelle)}" target="_blank" rel="noopener">Tabelle</a>` : "Tabelle";
-      html += `<div class="karte"><div class="karte-kopf"><div><h4>${esc(t.name)}<span class="verein-zusatz"> · ${esc(t.verein.basis || t.verein.name)}</span></h4>
-        <div class="info-links">${esc(klasse)}${stand ? ` · ${tabelle}: ${esc(stand)}` : t.tabelle ? ` · ${tabelle}` : ""}</div></div></div>`;
+      html += `<h2 class="abschnitt team-titel">${esc(t.name)} · ${esc(t.verein.basis || t.verein.name)}</h2><div class="karte">`;
       html += sp.length ? sp.map((s) => paarung({ s, id: t.id, d }, { ohneTeam: true })).join("") : `<div class="paar"><div class="meta">Noch keine Ergebnisse.</div></div>`;
+      html += `<div class="karte-fuss">${esc(klasse)}${stand ? ` · ${tabelle}: ${esc(stand)}` : t.tabelle ? ` · ${tabelle}` : ""}</div>`;
       html += `</div>`;
     }
     return html;
@@ -498,9 +498,10 @@ const farben = () => JSON.parse(localStorage.getItem("dabei.farben") || "null") 
 
 function farbenAnwenden(f) {
   const r = document.documentElement.style;
-  if (!f || matchMedia("(prefers-color-scheme: dark)").matches) { ["--akzent", "--grund", "--akzent-hell"].forEach((k) => r.removeProperty(k)); return; }
+  if (!f || matchMedia("(prefers-color-scheme: dark)").matches) { ["--akzent", "--grund", "--akzent-hell", "--pfeil"].forEach((k) => r.removeProperty(k)); return; }
   r.setProperty("--akzent", f.schrift); r.setProperty("--grund", f.grund);
   r.setProperty("--akzent-hell", `color-mix(in srgb, ${f.schrift} 12%, white)`);
+  r.setProperty("--pfeil", `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8'><path d='M1 1l5 5 5-5' fill='none' stroke='${f.schrift}' stroke-width='2'/></svg>`)}")`);
 }
 function farbenSetzen(f) {
   if (f.schrift === FARBEN[0].schrift && f.grund === FARBEN[0].grund) localStorage.removeItem("dabei.farben");

@@ -18,7 +18,8 @@
   try { const f = JSON.parse(localStorage.getItem("dabei.farben") || "null");
     if (f && !matchMedia("(prefers-color-scheme: dark)").matches) { const r = document.documentElement.style;
       r.setProperty("--akzent", f.schrift); r.setProperty("--grund", f.grund);
-      r.setProperty("--akzent-hell", `color-mix(in srgb, ${f.schrift} 12%, white)`); } } catch (e) {}
+      r.setProperty("--akzent-hell", `color-mix(in srgb, ${f.schrift} 12%, white)`);
+      r.setProperty("--pfeil", `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' width='12' height='8'><path d='M1 1l5 5 5-5' fill='none' stroke='${f.schrift}' stroke-width='2'/></svg>`)}")`); } } catch (e) {}
 </script>
 <script>
   // Immer die neueste Version laden (GitHub Pages hält Dateien sonst bis zu 10 Minuten im Zwischenspeicher)
@@ -54,7 +55,7 @@
 <p class="version" id="version"></p>
 
 <nav class="leiste" role="tablist">
-  <button data-tab="uebersicht" role="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Übersicht</button>
+  <button data-tab="uebersicht" role="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Aktuell</button>
   <button data-tab="spiele" role="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7v5l3.5 2"/></svg>Spiele</button>
   <button data-tab="ergebnisse" role="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>Ergebnisse</button>
   <button data-tab="teams" role="tab"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8.5" r="3.5"/><path d="M2.5 20c.8-3.7 3.4-5.5 6.5-5.5s5.7 1.8 6.5 5.5"/><path d="M16 5.3a3.5 3.5 0 0 1 0 6.4M18 14.8c1.8.8 3 2.6 3.5 5.2"/></svg>Teams</button>

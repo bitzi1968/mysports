@@ -230,3 +230,36 @@ body.start { padding-bottom: calc(24px + env(safe-area-inset-bottom)); }
 .spieler-kopf { padding: 12px 14px; }
 .spieler-kopf h4 { margin: 0 0 2px; font-size: 18px; }
 .zurueck-link { border: 0; background: none; color: var(--akzent); font-weight: 600; padding: 10px 2px; cursor: pointer; }
+
+/* --- Iteration 3: ruhigere, einheitliche Darstellung --- */
+.kopf { padding-bottom: 4px; }
+.unterzeile { min-height: 0; margin-top: 2px; }
+body.start .unterzeile { margin-top: 0; }
+main { padding-top: 0; }
+h2.abschnitt { font-size: 19px; font-weight: 750; color: var(--text); margin: 18px 4px 8px; letter-spacing: -0.01em; }
+main > h2.abschnitt:first-child { margin-top: 8px; }
+h2.abschnitt.klein { font-size: 16px; margin-top: 16px; }
+
+.paar { align-items: flex-start; gap: 10px; }
+.paar .wann { width: 62px; padding-top: 1px; }
+.paar .dat { font-size: 15px; font-weight: 700; }
+.paar .zeit { font-size: 13px; }
+.paar .team { font-size: 15.5px; font-weight: 700; color: var(--akzent); line-height: 1.25; }
+.paar .teams { font-size: 14px; line-height: 1.3; color: var(--text); }
+.paar .teams .eigen { font-weight: 600; }
+.paar .meta { font-size: 12.5px; }
+.paar .rechts { align-self: center; }
+.paar-icon { padding-top: 1px; }
+.paar.frei .teams { color: var(--leise); font-size: 15px; }
+.paar.frei .wann { width: 62px; }
+
+.teilen { border: 0; background: var(--akzent-hell); color: var(--akzent); width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; cursor: pointer; }
+.teilen svg { width: 21px; height: 21px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linejoin: round; }
+
+.blatt-hinter { position: fixed; inset: 0; z-index: 20; background: rgba(0,0,0,.35); display: flex; align-items: flex-end; justify-content: center; }
+.blatt { width: 100%; max-width: 560px; background: var(--flaeche); border-radius: 18px 18px 0 0; padding: 16px 16px calc(16px + env(safe-area-inset-bottom)); }
+.blatt-titel { font-weight: 700; font-size: 17px; margin-bottom: 8px; }
+.blatt-vorschau { background: var(--grund); border-radius: 12px; padding: 10px 12px; font-size: 14px; color: var(--leise); margin-bottom: 10px; }
+.blatt-satz { display: block; width: 100%; text-align: left; border: 0; border-top: 1px solid var(--linie); background: none; padding: 13px 4px; font-size: 16px; cursor: pointer; }
+.blatt-satz.leise { color: var(--leise); }
+.blatt-abbrechen { display: block; width: 100%; margin-top: 8px; border: 0; border-radius: 12px; padding: 12px; background: var(--grund); font-weight: 600; cursor: pointer; }

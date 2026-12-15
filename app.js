@@ -166,28 +166,56 @@ function teamLabel(d, id) {
   return tAuswahl().vereine.length > 1 ? `${t.name} · ${t.verein.name}` : t.name;
 }
 
-function paarung({ s, id, d }, { icon = false } = {}) {
-  const v = sicht(s, id);
+// Spielzeile: Datum vorne, Mannschaft deutlich, Paarung wie bei nuLiga, rechts Ergebnis oder Einladen
+function paarung(e, { icon = false, ohneTeam = false } = {}) {
+  const { s, id, d } = e, v = sicht(s, id);
+  const kommend = !s.matchpunkte && !s.status && s.datum >= isoTag(heute());
   const ergebnis = s.matchpunkte
     ? `<div class="mp ${v.klasse}">${esc(s.matchpunkte)}</div><div class="detail">${esc(s.saetze)}${s.spiele ? " · " + esc(s.spiele) : ""}</div>`
-    : s.status ? `<div class="status">${esc(s.status)}</div>` : "";
-  const info = [teamLabel(d, id), s.halle ? `Halle: ${s.halle}` : ""].filter(Boolean).join(" · ");
-  const route = !s.bericht && !v.heim && v.die.adresse
-    ? `${info ? " · " : ""}<a href="https://maps.apple.com/?daddr=${encodeURIComponent(v.die.adresse)}" target="_blank" rel="noopener">Route</a>` : "";
+    : s.status ? `<div class="status">${esc(s.status)}</div>`
+    : kommend ? `<button class="teilen" data-teilen="${teilbar.push(e) - 1}" aria-label="Per WhatsApp einladen">${TEILEN_ICON}</button>` : "";
+  const meta = [s.halle ? `Halle: ${s.halle}` : "", kommend && !v.heim ? "Auswärts" : ""].filter(Boolean).join(" · ");
+  const route = kommend && !v.heim && v.die.adresse
+    ? `${meta ? " · " : ""}<a href="https://maps.apple.com/?daddr=${encodeURIComponent(v.die.adresse)}" target="_blank" rel="noopener">Route</a>` : "";
   const tag = s.bericht ? "a" : "div";
   const href = s.bericht ? ` href="${esc(s.bericht)}" target="_blank" rel="noopener"` : "";
   return `<${tag} class="paar"${href}>
     ${icon ? `<div class="paar-icon">${ICON.tennis}</div>` : ""}
     <div class="wann"><div class="dat">${esc(kurzDatum(s.datum))}</div><div class="zeit">${esc(s.zeit)}</div></div>
-    <div class="links"><div class="teams"><span class="${s.heim.eigen ? "eigen" : ""}">${esc(s.heim.name)}</span> – <span class="${s.gast.eigen ? "eigen" : ""}">${esc(s.gast.name)}</span></div>
-    <div class="meta">${esc(info)}${tag === "div" ? route : ""}</div></div>
+    <div class="links">${ohneTeam ? "" : `<div class="team">${esc(teamLabel(d, id))}</div>`}
+    <div class="teams"><span class="${s.heim.eigen ? "eigen" : ""}">${esc(s.heim.name)}</span> – <span class="${s.gast.eigen ? "eigen" : ""}">${esc(s.gast.name)}</span></div>
+    ${meta || route ? `<div class="meta">${esc(meta)}${tag === "div" ? route : ""}</div>` : ""}</div>
     ${ergebnis ? `<div class="rechts">${ergebnis}</div>` : ""}</${tag}>`;
 }
 
+function frei(datum, icon) {
+  return `<div class="paar frei">${icon ? `<div class="paar-icon">${ICON.tennis}</div>` : ""}
+    <div class="wann"><div class="dat">${esc(kurzDatum(datum))}</div></div><div class="links"><div class="teams">spielfrei</div></div></div>`;
+}
+
+// Liste mit "5 weitere anzeigen"
 function liste(schluessel, eintr, anfang, opt) {
-  const alle = zustand.mehr[schluessel];
-  let html = `<div class="karte">${(alle ? eintr : eintr.slice(0, anfang)).map((e) => paarung(e, opt)).join("")}`;
-  if (eintr.length > anfang) html += `<button class="mehr" data-mehr="${schluessel}">${alle ? "Weniger anzeigen" : `Mehr anzeigen (${eintr.length - anfang} weitere)`}</button>`;
+  const n = anfang + 5 * (zustand.mehr[schluessel] || 0);
+  let html = `<div class="karte">${eintr.slice(0, n).map((e) => paarung(e, opt)).join("")}`;
+  if (eintr.length > n) html += `<button class="mehr" data-mehr="${schluessel}">${Math.min(5, eintr.length - n)} weitere anzeigen</button>`;
+  return html + `</div>`;
+}
+
+// Kommende Spiele: beide Wochenendtage (sonst "spielfrei"), danach weitere Spiele
+function naechsteSpiele(alle, schluessel, anfang, icon) {
+  const [sa, so] = wochenende(), h = isoTag(heute());
+  const offen = alle.filter((x) => x.s.datum >= h && !gespielt(x.s));
+  let html = `<div class="karte">`;
+  html += offen.filter((x) => x.s.datum < sa).map((e) => paarung(e, { icon })).join("");
+  for (const tag of [sa, so]) {
+    if (tag < h) continue;
+    const t = offen.filter((x) => x.s.datum === tag);
+    html += t.length ? t.map((e) => paarung(e, { icon })).join("") : frei(tag, icon);
+  }
+  const danach = offen.filter((x) => x.s.datum > so);
+  const n = anfang + 5 * (zustand.mehr[schluessel] || 0);
+  html += danach.slice(0, n).map((e) => paarung(e, { icon })).join("");
+  if (danach.length > n) html += `<button class="mehr" data-mehr="${schluessel}">${Math.min(5, danach.length - n)} weitere anzeigen</button>`;
   return html + `</div>`;
 }
 
@@ -198,7 +226,7 @@ const zurAuswahl = `<br><button class="knopf" data-tab="teams">Vereine und Manns
 
 function startseite() {
   const sichtbar = sportartenAufStart();
-  let html = `<h3 class="tag">Sportarten</h3><div class="karte sportarten">`;
+  let html = `<h2 class="abschnitt">Sportarten</h2><div class="karte sportarten">`;
   for (const sp of SPORTARTEN) {
     html += `<div class="sport-zeile ${sp.aktiv ? "" : "bald"}">
       <label class="sport-wahl"><input type="checkbox" data-sport="${sp.id}" ${sp.aktiv && sichtbar.has(sp.id) ? "checked" : ""} ${sp.aktiv ? "" : "disabled"}>
@@ -215,15 +243,10 @@ function startseite() {
       `<br><button class="knopf" data-oeffne="tennis" data-tab="teams">Teams wählen</button>`);
   }
   const alle = meine(d);
-  const [sa1, so1] = wochenende(), sa2 = plusTage(sa1, 7), so2 = plusTage(so1, 7);
+  html += `<h2 class="abschnitt">Nächste Spiele deiner Teams</h2>` + naechsteSpiele(alle, "start-naechste", 3, true);
   const h = isoTag(heute());
-  const block = (titel, sa, so, eintr) => `<div class="we-kopf"><span>${titel}</span><span class="we-datum">${esc(kurzDatum(sa))} – ${esc(kurzDatum(so))}</span></div>` +
-    (eintr.length ? eintr.map((e) => paarung(e, { icon: true })).join("") : `<div class="woe-frei">spielfrei</div>`);
-  html += `<h3 class="tag">Nächste Spiele deiner Teams</h3><section class="woe">
-    ${block("Dieses Wochenende", sa1, so1, alle.filter((x) => x.s.datum >= h && x.s.datum <= so1))}
-    ${block("Nächstes Wochenende", sa2, so2, alle.filter((x) => x.s.datum > so1 && x.s.datum <= so2))}</section>`;
   const letzte = alle.filter((x) => (gespielt(x.s) || x.s.status) && x.s.datum < h).reverse();
-  if (letzte.length) html += `<h3 class="tag">Letzte Ergebnisse</h3><div class="sport-titel">${ICON.tennis}Tennis</div>` + liste("start-letzte", letzte, 6, { icon: true });
+  if (letzte.length) html += `<h2 class="abschnitt">Letzte Ergebnisse</h2>` + liste("start-letzte", letzte, 5, { icon: true });
   return html;
 }
 
@@ -235,20 +258,16 @@ const TABS = {
     if (!saisonAuswahl().size) return leer("Noch keine Mannschaften für diese Saison", "", zurAuswahl);
     const alle = meine(d);
     let html = "";
-    let [sa, so] = wochenende();
     if (d.aktuell) {
-      const we = alle.filter((x) => x.s.datum === sa || x.s.datum === so);
-      html += `<section class="woe"><div class="woe-titel">Dieses Wochenende</div>` +
-        (we.length ? we.map((e) => paarung(e)).join("") : `<div class="woe-frei"><span class="dat">${esc(kurzDatum(sa))} – ${esc(kurzDatum(so))}</span> spielfrei</div>`) + `</section>`;
-      const naechste = alle.filter((x) => x.s.datum > so && !gespielt(x.s));
-      if (naechste.length) html += `<h3 class="tag">Nächste Spiele bis Saisonende</h3>` + liste("naechste", naechste, 8);
+      html += `<h2 class="abschnitt">Nächste Spiele</h2>` + naechsteSpiele(alle, "naechste", 8, false);
+      const h = isoTag(heute());
+      const letzte = alle.filter((x) => (gespielt(x.s) || x.s.status) && x.s.datum < h).reverse();
+      if (letzte.length) html += `<h2 class="abschnitt">Letzte Ergebnisse</h2>` + liste("letzte", letzte, 8);
     } else {
-      html += `<p class="untertitel">Alle Ergebnisse deiner Mannschaften in ${esc(d.saison)}.</p>`;
-      sa = "9999";
+      const letzte = alle.filter((x) => gespielt(x.s) || x.s.status).reverse();
+      html += `<h2 class="abschnitt">Ergebnisse ${esc(d.saison)}</h2>`;
+      html += letzte.length ? liste("letzte", letzte, 25) : leer("Keine Spiele", "Deine Mannschaften haben in dieser Saison nicht gespielt.");
     }
-    const letzte = alle.filter((x) => (gespielt(x.s) || x.s.status) && x.s.datum < sa).reverse();
-    if (letzte.length) html += `<h3 class="tag">${d.aktuell ? "Letzte Ergebnisse" : "Ergebnisse"}</h3>` + liste("letzte", letzte, d.aktuell ? 8 : 25);
-    else if (!d.aktuell) html += leer("Keine Spiele", "Deine Mannschaften haben in dieser Saison nicht gespielt.");
     return html;
   },
 
@@ -265,7 +284,7 @@ const TABS = {
             : `<span class="tabelle-link aus"><span>Tabelle</span><b>${d.aktuell ? "–" : "nur in nuLiga"}</b></span>`}
           ${t.meldeliste ? `<a class="tabelle-link" href="${esc(t.meldeliste)}" target="_blank" rel="noopener"><span>Meldeliste</span><i>›</i></a>` : ""}
         </div>`;
-      html += sp.length ? sp.map((s) => paarung({ s, id: t.id, d })).join("") : `<div class="paar"><div class="meta">Noch keine Ergebnisse.</div></div>`;
+      html += sp.length ? sp.map((s) => paarung({ s, id: t.id, d }, { ohneTeam: true })).join("") : `<div class="paar"><div class="meta">Noch keine Ergebnisse.</div></div>`;
       html += `</div>`;
     }
     return html;
@@ -279,7 +298,7 @@ const TABS = {
     if (!e.length) return leer("Keine Spiele mehr", d.aktuell ? "In dieser Saison stehen keine weiteren Spiele an." : `${esc(d.saison)} ist abgeschlossen.`);
     let html = "", tag = null;
     for (const x of e) {
-      if (x.s.datum !== tag) { if (tag) html += "</div>"; tag = x.s.datum; html += `<h3 class="tag">${esc(langDatum(tag))}</h3><div class="karte">`; }
+      if (x.s.datum !== tag) { if (tag) html += "</div>"; tag = x.s.datum; html += `<h2 class="abschnitt klein">${esc(langDatum(tag))}</h2><div class="karte">`; }
       html += paarung(x);
     }
     return html + "</div>";
@@ -294,13 +313,13 @@ const TABS = {
     if (!zustand.vereine) json("data/tennis/vereine.json").then((v) => { zustand.vereine = v.vereine; if (zustand.tab === "teams") zeigen(); }).catch(() => {});
     let html = `<p class="untertitel">Erst Vereine wählen, dann je Saison die Mannschaften. Die Saison wählst du oben.</p>`;
 
-    html += `<h3 class="tag">1. Vereine</h3><div class="karte">`;
+    html += `<h2 class="abschnitt">1. Vereine</h2><div class="karte">`;
     html += a.vereine.length ? a.vereine.map((v) => `<div class="wahl-zeile"><span class="name">${esc(vereinName(v))}</span>
         <button class="klein-knopf" data-verein-weg="${esc(v)}">Entfernen</button></div>`).join("") : `<div class="wahl-zeile leise">Noch kein Verein gewählt.</div>`;
     html += `<div class="suchfeld"><input type="search" id="vereinsuche" placeholder="Verein hinzufügen: Name oder Ort …" value="${esc(zustand.vereinSuche)}" autocomplete="off"></div>
       <div id="vereintreffer">${vereinTreffer()}</div></div>`;
 
-    html += `<h3 class="tag">2. Mannschaften ${esc(zustand.saison)}</h3>`;
+    html += `<h2 class="abschnitt">2. Mannschaften ${esc(zustand.saison)}</h2>`;
     if (!a.vereine.length) html += leer("Zuerst einen Verein wählen");
     for (const v of a.vereine) {
       const teams = d.mannschaften.filter((t) => t.verein.id === v);
@@ -324,7 +343,7 @@ const TABS = {
       if (andere) html += `<div class="zeile-knoepfe"><button class="knopf zweit" data-uebernehmen="${esc(andere.name)}">Gleiche Mannschaften wie ${esc(andere.name)} wählen</button></div>`;
     }
 
-    html += `<h3 class="tag">Deine Auswahl</h3><div class="karte gesamt">`;
+    html += `<h2 class="abschnitt">Deine Auswahl</h2><div class="karte gesamt">`;
     if (!a.vereine.length) html += `<div class="wahl-zeile leise">Noch nichts gewählt.</div>`;
     for (const v of a.vereine) {
       const namen = d.mannschaften.filter((t) => t.verein.id === v && sel.has(t.id)).map((t) => t.name);
@@ -435,7 +454,7 @@ function spielerSeite(key) {
     <div class="karte spieler-kopf"><h4>${esc(p.name)}</h4><div class="gruppe">${p.lk ? "LK " + esc(p.lk) + " · " : ""}Siege:Niederlagen Einzel ${bilanz("Einzel")} · Doppel ${bilanz("Doppel")}</div></div>`;
   let saison = null;
   for (const e of p.eintraege) {
-    if (e.saison !== saison) { if (saison) html += `</div>`; saison = e.saison; html += `<h3 class="tag">${esc(saison)}</h3><div class="karte">`; }
+    if (e.saison !== saison) { if (saison) html += `</div>`; saison = e.saison; html += `<h2 class="abschnitt">${esc(saison)}</h2><div class="karte">`; }
     const tag = e.bericht ? "a" : "div";
     html += `<${tag} class="paar" ${e.bericht ? `href="${esc(e.bericht)}" target="_blank" rel="noopener"` : ""}>
       <div class="wann"><div class="dat">${esc(kurzDatum(e.datum))}</div><div class="zeit">${e.art}</div></div>
@@ -448,7 +467,43 @@ function spielerSeite(key) {
 
 // ------------------------------------------------------------ Anzeige
 
+// ------------------------------------------------------------ Per WhatsApp einladen
+
+let teilbar = [];
+const TEILEN_ICON = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20.5 5.3 16A8.5 8.5 0 1 1 8.4 19z"/><path d="M9 9.2c.3 2.6 2.6 5 5.3 5.6l1.2-1.3-1.8-1-1 .8c-.9-.4-1.8-1.3-2.2-2.2l.8-1-1-1.8z" fill="currentColor" stroke="none"/></svg>`;
+const SAETZE = [
+  "Interessiert? Lust, mal eine Weile zuzuschauen?",
+  "Kommst du zum Anfeuern vorbei?",
+  "Hast du Lust, mitzuspielen?",
+  "Nur zur Info: Da spielen wir.",
+];
+
+function teilenOeffnen(e) {
+  const { s, id, d } = e, v = sicht(s, id);
+  const team = d.team.get(id);
+  const kopf = `🎾 ${kurzDatum(s.datum)}${s.zeit ? ", " + s.zeit + " Uhr" : ""}\n${s.heim.name} – ${s.gast.name}${team ? ` (${team.name})` : ""}` +
+    (s.halle ? `\nHalle: ${s.halle}` : "") + (!v.heim && v.die.adresse ? `\n📍 ${v.die.adresse}` : "");
+  const box = document.createElement("div");
+  box.className = "blatt-hinter";
+  box.innerHTML = `<div class="blatt" role="dialog" aria-label="Per WhatsApp einladen">
+    <div class="blatt-titel">Per WhatsApp einladen</div>
+    <div class="blatt-vorschau">${esc(kopf).replace(/\n/g, "<br>")}</div>
+    ${SAETZE.map((t, i) => `<button class="blatt-satz" data-satz="${i}">${esc(t)}</button>`).join("")}
+    <button class="blatt-satz leise" data-satz="-1">Ohne Satz</button>
+    <button class="blatt-abbrechen">Abbrechen</button></div>`;
+  box.addEventListener("click", (ev) => {
+    const b = ev.target.closest("button");
+    if (ev.target === box || b?.classList.contains("blatt-abbrechen")) return box.remove();
+    if (!b) return;
+    const i = +b.dataset.satz;
+    window.open(`https://wa.me/?text=${encodeURIComponent(kopf + (i >= 0 ? "\n\n" + SAETZE[i] : ""))}`, "_blank");
+    box.remove();
+  });
+  document.body.appendChild(box);
+}
+
 function zeigen() {
+  teilbar = [];
   const inTennis = zustand.seite === "tennis";
   document.body.classList.toggle("start", !inTennis);
   $("#zurueck").hidden = !inTennis;
@@ -587,7 +642,8 @@ $("#inhalt").addEventListener("click", async (e) => {
   const t = e.target.closest("button"); if (!t) return;
   if (t.dataset.oeffne) gehe("tennis", t.dataset.tab || "uebersicht");
   else if (t.dataset.tab) gehe("tennis", t.dataset.tab);
-  else if (t.dataset.mehr) { zustand.mehr[t.dataset.mehr] = !zustand.mehr[t.dataset.mehr]; zeigen(); }
+  else if (t.dataset.mehr) { zustand.mehr[t.dataset.mehr] = (zustand.mehr[t.dataset.mehr] || 0) + 1; const y = window.scrollY; zeigen(); window.scrollTo(0, y); }
+  else if (t.dataset.teilen) teilenOeffnen(teilbar[+t.dataset.teilen]);
   else if (t.dataset.vereinWeg) {
     tAuswahl().vereine = tAuswahl().vereine.filter((x) => x !== t.dataset.vereinWeg); auswahlMerken();
     await vereineNeuLaden(); zeigen();

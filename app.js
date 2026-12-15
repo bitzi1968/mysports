@@ -202,7 +202,7 @@ function liste(schluessel, eintr, anfang, opt) {
 }
 
 // Kommende Spiele: beide Wochenendtage (sonst "spielfrei"), danach weitere Spiele
-function naechsteSpiele(alle, schluessel, anfang, icon) {
+function naechsteSpiele(alle, schluessel, anfang, icon, ohneFrei = false) {
   const [sa, so] = wochenende(), h = isoTag(heute());
   const offen = alle.filter((x) => x.s.datum >= h && !gespielt(x.s));
   let html = `<div class="karte">`;
@@ -210,7 +210,7 @@ function naechsteSpiele(alle, schluessel, anfang, icon) {
   for (const tag of [sa, so]) {
     if (tag < h) continue;
     const t = offen.filter((x) => x.s.datum === tag);
-    html += t.length ? t.map((e) => paarung(e, { icon })).join("") : frei(tag, icon);
+    html += t.length ? t.map((e) => paarung(e, { icon })).join("") : ohneFrei ? "" : frei(tag, icon);
   }
   const danach = offen.filter((x) => x.s.datum > so);
   const n = anfang + 5 * (zustand.mehr[schluessel] || 0);
@@ -243,7 +243,7 @@ function startseite() {
       `<br><button class="knopf" data-oeffne="tennis" data-tab="teams">Teams wählen</button>`);
   }
   const alle = meine(d);
-  html += `<h2 class="abschnitt">Nächste Spiele deiner Teams</h2>` + naechsteSpiele(alle, "start-naechste", 3, true);
+  html += `<h2 class="abschnitt">Nächste Spiele deiner Teams</h2>` + naechsteSpiele(alle, "start-naechste", 3, true, true);
   const h = isoTag(heute());
   const letzte = alle.filter((x) => (gespielt(x.s) || x.s.status) && x.s.datum < h).reverse();
   if (letzte.length) html += `<h2 class="abschnitt">Letzte Ergebnisse</h2>` + liste("start-letzte", letzte, 5, { icon: true });
@@ -472,10 +472,9 @@ function spielerSeite(key) {
 let teilbar = [];
 const TEILEN_ICON = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20.5 5.3 16A8.5 8.5 0 1 1 8.4 19z"/><path d="M9 9.2c.3 2.6 2.6 5 5.3 5.6l1.2-1.3-1.8-1-1 .8c-.9-.4-1.8-1.3-2.2-2.2l.8-1-1-1.8z" fill="currentColor" stroke="none"/></svg>`;
 const SAETZE = [
-  "Interessiert? Lust, mal eine Weile zuzuschauen?",
-  "Kommst du zum Anfeuern vorbei?",
-  "Hast du Lust, mitzuspielen?",
-  "Nur zur Info: Da spielen wir.",
+  "Moin! Interessiert? Auch Lust, mal eine Weile zuzuschauen?",
+  "Moin! Das spielen wir. Fans sind willkommen!",
+  "Moin! Brauchen Verstärkung. Lust mitzuspielen?",
 ];
 
 function teilenOeffnen(e) {
@@ -489,14 +488,13 @@ function teilenOeffnen(e) {
     <div class="blatt-titel">Per WhatsApp einladen</div>
     <div class="blatt-vorschau">${esc(kopf).replace(/\n/g, "<br>")}</div>
     ${SAETZE.map((t, i) => `<button class="blatt-satz" data-satz="${i}">${esc(t)}</button>`).join("")}
-    <button class="blatt-satz leise" data-satz="-1">Ohne Satz</button>
     <button class="blatt-abbrechen">Abbrechen</button></div>`;
   box.addEventListener("click", (ev) => {
     const b = ev.target.closest("button");
     if (ev.target === box || b?.classList.contains("blatt-abbrechen")) return box.remove();
     if (!b) return;
     const i = +b.dataset.satz;
-    window.open(`https://wa.me/?text=${encodeURIComponent(kopf + (i >= 0 ? "\n\n" + SAETZE[i] : ""))}`, "_blank");
+    window.open(`https://wa.me/?text=${encodeURIComponent(SAETZE[i] + "\n\n" + kopf)}`, "_blank");
     box.remove();
   });
   document.body.appendChild(box);

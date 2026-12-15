@@ -9,7 +9,7 @@ const REPO = (() => {
   return { owner: "bitzi1968", name: "mysports" };
 })();
 const WORKFLOW = "abruf.yml";
-const VERSION = "15.12.2026 16:20";   // bei jeder Änderung zusammen mit version.json erhöhen
+const VERSION = "15.12.2026 17:30";   // bei jeder Änderung zusammen mit version.json erhöhen
 
 // Passt die (evtl. zwischengespeicherte) Startseite nicht zu diesem Programmstand, frische Startseite laden.
 if (!document.getElementById("einst") && !sessionStorage.getItem("dabei.html-" + VERSION)) {
@@ -136,6 +136,10 @@ async function saisonLaden(name) {
     });
     d.spiele.sort((a, b) => (a.datum + a.zeit).localeCompare(b.datum + b.zeit));
   }
+  [d.berichte, d.meldelisten] = await Promise.all([
+    e?.berichte ? json(e.berichte).catch(() => ({})) : {},
+    e?.meldelisten ? json(e.meldelisten).catch(() => ({})) : {},
+  ]);
   d.team = new Map(d.mannschaften.map((t) => [t.id, t]));
   zustand.cache[name] = d;
   return d;
@@ -143,6 +147,28 @@ async function saisonLaden(name) {
 
 const daten = () => zustand.cache[zustand.saison];
 const aktuelleDaten = () => zustand.cache[zustand.verzeichnis?.aktuell];
+
+// ------------------------------------------------------------ LK (Leistungsklasse): kleiner = stärker
+
+const lkZahl = (t) => { const n = parseFloat(String(t ?? "").replace(",", ".")); return Number.isFinite(n) ? n : null; };
+const lkText = (n) => n == null ? "–" : n.toFixed(1).replace(".", ",");
+// Ø LK der angetretenen Einzelspieler je Seite, aus dem Spielbericht
+function lkSchnitt(d, s) {
+  const b = s.id && d.berichte?.[s.id];
+  if (!b?.einzel?.length) return null;
+  const schnitt = (seite) => { const l = b.einzel.flatMap((e) => e[seite]).map((p) => lkZahl(p.lk)).filter((x) => x != null); return l.length ? l.reduce((a, c) => a + c, 0) / l.length : null; };
+  const heim = schnitt("heim"), gast = schnitt("gast");
+  return heim == null || gast == null ? null : { heim, gast };
+}
+// Überraschung: Sieger hatte die schlechtere (höhere) Ø LK. Liefert den Abstand, sonst 0.
+function ueberraschung(s, lk) {
+  if (!lk || !s.matchpunkte) return 0;
+  const [a, b] = s.matchpunkte.split(":").map(Number);
+  if (a === b) return 0;
+  const sieger = a > b ? lk.heim : lk.gast, verlierer = a > b ? lk.gast : lk.heim;
+  return sieger - verlierer >= 0.5 ? sieger - verlierer : 0;
+}
+const STERN = `<span class="stern" title="Überraschung nach LK">✦</span>`;
 
 // ------------------------------------------------------------ Datum
 
@@ -195,8 +221,10 @@ function teamLabel(d, id) {
 function paarung(e, { icon = false, ohneTeam = false } = {}) {
   const { s, id, d } = e, v = sicht(s, id);
   const kommend = !s.matchpunkte && !s.status && s.datum >= isoTag(heute());
+  const lk = s.matchpunkte ? lkSchnitt(d, s) : null;
   const ergebnis = s.matchpunkte
-    ? `<div class="mp ${v.klasse}">${esc(s.matchpunkte)}</div><div class="detail">${esc(s.saetze)}${s.spiele ? " · " + esc(s.spiele) : ""}</div>`
+    ? `<div class="erg-zeile"><div><div class="mp ${v.klasse}">${ueberraschung(s, lk) ? STERN : ""}${esc(s.matchpunkte)}</div><div class="detail">${esc(s.saetze)}${s.spiele ? " · " + esc(s.spiele) : ""}</div></div>
+       <button class="teilen klein" data-teilen-erg="${teilbar.push(e) - 1}" aria-label="Per WhatsApp teilen">${TEILEN_ICON}</button></div>`
     : s.status ? `<div class="status">${esc(s.status)}</div>`
     : kommend ? `<button class="teilen" data-teilen="${teilbar.push(e) - 1}" aria-label="Per WhatsApp einladen">${TEILEN_ICON}</button>` : "";
   const meta = [s.halle ? `Halle: ${s.halle}` : "", kommend && !v.heim ? "Auswärts" : ""].filter(Boolean).join(" · ");
@@ -209,7 +237,8 @@ function paarung(e, { icon = false, ohneTeam = false } = {}) {
     <div class="wann"><div class="dat">${esc(kurzDatum(s.datum))}</div><div class="zeit">${esc(s.zeit)}</div></div>
     <div class="links">${ohneTeam ? "" : `<div class="team">${esc(teamLabel(d, id))}</div>`}
     <div class="teams"><span class="${s.heim.eigen ? "eigen" : ""}">${esc(s.heim.name)}</span> – <span class="${s.gast.eigen ? "eigen" : ""}">${esc(s.gast.name)}</span></div>
-    ${meta || route ? `<div class="meta">${esc(meta)}${tag === "div" ? route : ""}</div>` : ""}</div>
+    ${meta || route ? `<div class="meta">${esc(meta)}${tag === "div" ? route : ""}</div>` : ""}
+    ${lk ? `<div class="meta lk">Ø LK ${lkText(lk.heim)} : ${lkText(lk.gast)}</div>` : ""}</div>
     ${ergebnis ? `<div class="rechts">${ergebnis}</div>` : ""}</${tag}>`;
 }
 
@@ -381,7 +410,7 @@ const TABS = {
       for (const t of teams) {
         if (t.bereich && t.bereich !== bereich) { bereich = t.bereich; html += `<div class="unterbereich">${esc(bereich)}</div>`; }
         html += `<div class="team-zeile"><label><input type="checkbox" data-team="${esc(t.id)}" ${sel.has(t.id) ? "checked" : ""}>
-          <div><div class="name">${esc(t.name)}</div><div class="gruppe">${esc(t.gruppe || t.ligaKurz || "")}</div></div></label>
+          <div><div class="name">${esc(t.name)}</div><div class="gruppe">${esc(t.gruppe || t.ligaKurz || "")}${d.meldelisten?.[t.id]?.schnitt != null ? ` · Ø LK ${lkText(d.meldelisten[t.id].schnitt)}` : ""}</div></div></label>
           ${t.meldeliste ? `<a class="meldeliste" href="${esc(t.meldeliste)}" target="_blank" rel="noopener">Meldeliste ›</a>` : ""}</div>`;
       }
       html += `</div>`;
@@ -410,6 +439,71 @@ const TABS = {
       ${token ? `<button class="knopf zweit" id="token-weg">Entfernen</button>` : ""}</div>
       Automatischer Abruf Sa und So 21 Uhr, Do 7 Uhr. Quelle: nuLiga Hamburger Tennis-Verband.<br>App-Version ${VERSION}
     </div></details></div>`;
+    return html;
+  },
+
+  analyse() {
+    const d = daten();
+    if (!saisonAuswahl().size) return leer("Noch keine Mannschaften für diese Saison", "", zurAuswahl);
+    const h = isoTag(heute());
+    const gesp = meine(d).filter((x) => x.s.matchpunkte && x.s.datum <= h);
+    if (!gesp.length) return leer("Noch keine Ergebnisse", "Die Analyse startet mit dem ersten gespielten Spieltag.");
+    const montag = (iso) => { const t = tagDatum(iso); t.setDate(t.getDate() - ((t.getDay() + 6) % 7)); return isoTag(t); };
+    const wochen = [...new Set(gesp.map((x) => montag(x.s.datum)))].sort();
+    const i = Math.min(Math.max(zustand.analyseWoche ?? wochen.length - 1, 0), wochen.length - 1);
+    zustand.analyseWoche = i;
+    const spiele = gesp.filter((x) => montag(x.s.datum) === wochen[i]);
+    const tage = [...new Set(spiele.map((x) => x.s.datum))].sort();
+    const titel = tage.length <= 2 ? tage.map(kurzDatum).join(" und ") : `${kurzDatum(tage[0])} bis ${kurzDatum(tage[tage.length - 1])}`;
+    let html = `<div class="woche-nav">
+      <button data-woche="-1" ${i ? "" : "disabled"} aria-label="Woche davor">‹</button>
+      <div class="woche-titel"><strong>${esc(titel)}</strong><span>${spiele.length} ${spiele.length === 1 ? "Spiel" : "Spiele"} deiner Teams</span></div>
+      <button data-woche="1" ${i < wochen.length - 1 ? "" : "disabled"} aria-label="Woche danach">›</button></div>
+      <p class="untertitel">${STERN} Überraschung: Gewonnen hat, wer nach LK schwächer war. Kleinere LK ist stärker.</p>`;
+
+    const mitLk = spiele.map((x) => ({ x, lk: lkSchnitt(d, x.s) }));
+    if (!mitLk.some((o) => o.lk)) return html + leer("Spielberichte fehlen noch", "Sie kommen mit dem nächsten Abruf.");
+    const paare = (t) => t.split(":").map(Number);
+    const abstand = (t) => { if (!t) return 99; const [a, b] = paare(t); return Math.abs(a - b); };
+    const block = (titel, zeilen, leerText) => `<h2 class="abschnitt">${titel}</h2>` +
+      (zeilen.length ? `<div class="karte">${zeilen.join("")}</div>` : `<div class="karte"><div class="paar"><div class="meta">${esc(leerText)}</div></div></div>`);
+
+    const teamUeb = mitLk.map((o) => ({ ...o, u: ueberraschung(o.x.s, o.lk) })).filter((o) => o.u > 0).sort((a, b) => b.u - a.u).slice(0, 3);
+    html += block("Team-Überraschungen", teamUeb.map((o) => paarung(o.x)), "Diesmal haben alle Favoriten gewonnen.");
+
+    const knappT = [...mitLk].sort((a, b) => abstand(a.x.s.matchpunkte) - abstand(b.x.s.matchpunkte)
+      || abstand(a.x.s.saetze) - abstand(b.x.s.saetze) || abstand(a.x.s.spiele) - abstand(b.x.s.spiele)).slice(0, 3);
+    html += block("Knappste Teamspiele", knappT.map((o) => paarung(o.x)), "Keine Spiele.");
+
+    // Einzel aus den Spielberichten
+    const einzel = [];
+    for (const { x } of mitLk) {
+      for (const e of d.berichte?.[x.s.id]?.einzel || []) {
+        if (!e.mp || !e.heim[0] || !e.gast[0]) continue;
+        const heimSieg = e.mp === "1:0";
+        const sieger = heimSieg ? e.heim[0] : e.gast[0], verlierer = heimSieg ? e.gast[0] : e.heim[0];
+        const ls = lkZahl(sieger.lk), lv = lkZahl(verlierer.lk);
+        const saetze = e.saetze.map(paare);
+        const spielDiff = Math.abs(saetze.slice(0, 2).reduce((a, [p, q]) => a + p - q, 0));
+        einzel.push({ x, e, heimSieg, u: ls != null && lv != null && ls - lv >= 0.5 ? ls - lv : 0, knapp: [saetze.length >= 3 ? 0 : 1, spielDiff] });
+      }
+    }
+    const einzelZeile = (o) => {
+      const { s, id } = o.x, v = sicht(s, id), unsere = v.heim ? "heim" : "gast";
+      const gewonnen = (unsere === "heim") === o.heimSieg;
+      const name = (p) => `${esc(p.name.split(", ").reverse().join(" "))}${p.lk ? ` <span class="lk-wert">LK ${esc(p.lk)}</span>` : ""}`;
+      const tag = s.bericht ? "a" : "div";
+      return `<${tag} class="paar" ${s.bericht ? `href="${esc(s.bericht)}" target="_blank" rel="noopener"` : ""}>
+        <div class="wann"><div class="dat">${esc(kurzDatum(s.datum))}</div><div class="zeit">Einzel</div></div>
+        <div class="links"><div class="team">${esc(teamLabel(o.x.d, id))}</div>
+        <div class="teams"><span class="${o.heimSieg ? "eigen" : ""}">${name(o.e.heim[0])}</span> – <span class="${o.heimSieg ? "" : "eigen"}">${name(o.e.gast[0])}</span></div>
+        <div class="meta">${esc(s.heim.name)} – ${esc(s.gast.name)}</div></div>
+        <div class="rechts"><div class="mp klein ${gewonnen ? "sieg" : "niederlage"}">${o.u ? STERN : ""}${gewonnen ? "Sieg" : "Niederlage"}</div><div class="detail">${esc(o.e.saetze.join(" "))}</div></div></${tag}>`;
+    };
+    const einzelUeb = einzel.filter((o) => o.u > 0).sort((a, b) => b.u - a.u).slice(0, 3);
+    html += block("Einzel-Überraschungen", einzelUeb.map(einzelZeile), "Keine Überraschung im Einzel.");
+    const knappE = [...einzel].sort((a, b) => a.knapp[0] - b.knapp[0] || a.knapp[1] - b.knapp[1]).slice(0, 3);
+    html += block("Knappste Einzel", knappE.map(einzelZeile), "Keine Einzel.");
     return html;
   },
 
@@ -561,7 +655,9 @@ function farbenSetzen(f) {
 
 function einstellungen() {
   const f = farben();
-  let html = `<h2 class="abschnitt">Farben</h2><p class="untertitel">Überschriften in deiner Vereinsfarbe, dazu ein passender Hintergrund.</p><div class="karte">`;
+  let html = `<h2 class="abschnitt">Teams</h2><div class="karte">
+    <button class="einst-zeile" data-tab="teams">${ICON.tennis}<span>Tennis: Vereine und Mannschaften</span><i>›</i></button></div>
+    <h2 class="abschnitt">Farben</h2><p class="untertitel">Überschriften in deiner Vereinsfarbe, dazu ein passender Hintergrund.</p><div class="karte">`;
   for (const [i, v] of FARBEN.entries()) {
     const an = v.schrift === f.schrift && v.grund === f.grund;
     html += `<button class="farb-zeile" data-farbe="${i}"><span class="farb-muster" style="background:${v.grund};border-color:${v.schrift}"><span style="background:${v.schrift}"></span></span>
@@ -571,7 +667,13 @@ function einstellungen() {
     <label class="farb-wahl">Schrift und Überschriften<input type="color" id="farbe-schrift" value="${esc(f.schrift)}"></label>
     <label class="farb-wahl">Hintergrund<input type="color" id="farbe-grund" value="${esc(f.grund)}"></label></div>
     <div class="zeile-knoepfe"><button class="knopf zweit" id="farben-zuruecksetzen">Farbeinstellungen zurücksetzen</button></div>
-    <p class="untertitel">Im dunklen Modus des iPhones bleiben die dunklen Standardfarben.</p>`;
+    <p class="untertitel">Im dunklen Modus des iPhones bleiben die dunklen Standardfarben.</p>
+    <h2 class="abschnitt">Über dabei.</h2><div class="karte ueber">
+      <p><strong>dabei.</strong> bringt Menschen im Amateursport zusammen. Für alle, die ihren Verein lieben, am Platz stehen und nichts verpassen wollen.</p>
+      <p>Spielpläne und Ergebnisse deiner Mannschaften auf einen Blick, damit du öfter dabei bist: als Fan, als Familie, als Teamkollegin oder Teamkollege. Die Leidenschaft gehört den Vereinen und den vielen Ehrenamtlichen, die Sport vor Ort möglich machen.</p></div>
+    <h2 class="abschnitt">Impressum</h2><div class="karte ueber">
+      <p>Andreas von Buchwaldt<br>Nur zur privaten Nutzung. Jede Haftung ist ausgeschlossen.</p>
+      <p class="leise">Daten: nuLiga, Hamburger Tennis-Verband. Alle Angaben ohne Gewähr.</p></div>`;
   return html;
 }
 
@@ -581,30 +683,38 @@ function einstellungen() {
 
 let teilbar = [];
 const TEILEN_ICON = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20.5 5.3 16A8.5 8.5 0 1 1 8.4 19z"/><path d="M9 9.2c.3 2.6 2.6 5 5.3 5.6l1.2-1.3-1.8-1-1 .8c-.9-.4-1.8-1.3-2.2-2.2l.8-1-1-1.8z" fill="currentColor" stroke="none"/></svg>`;
+const SAETZE_ERGEBNIS = [
+  "Moin! Starkes Ergebnis, Glückwunsch!",
+  "Moin! Knapp war's, nächstes Mal!",
+  "Moin! Hast du's gesehen?",
+];
 const SAETZE = [
   "Moin! Interessiert? Auch Lust, mal eine Weile zuzuschauen?",
   "Moin! Da spielen wir. Fans sind willkommen!",
   "Moin! Brauchen dringend Verstärkung. Lust mitzuspielen?",
 ];
 
-function teilenOeffnen(e) {
+function teilenOeffnen(e, ergebnis = false) {
   const { s, id, d } = e, v = sicht(s, id);
   const team = d.team.get(id);
-  const kopf = `🎾 ${kurzDatum(s.datum)}${s.zeit ? ", " + s.zeit + " Uhr" : ""}\n${s.heim.name} – ${s.gast.name}${team ? ` (${team.name})` : ""}` +
-    (s.halle ? `\nHalle: ${s.halle}` : "") + (!v.heim && v.die.adresse ? `\n📍 ${v.die.adresse}` : "");
+  const saetze = ergebnis ? SAETZE_ERGEBNIS : SAETZE;
+  const kopf = ergebnis
+    ? `🎾 ${kurzDatum(s.datum)}\n${s.heim.name} – ${s.gast.name}${team ? ` (${team.name})` : ""}\nErgebnis ${s.matchpunkte}${s.saetze ? ` (Sätze ${s.saetze}${s.spiele ? ", Spiele " + s.spiele : ""})` : ""}`
+    : `🎾 ${kurzDatum(s.datum)}${s.zeit ? ", " + s.zeit + " Uhr" : ""}\n${s.heim.name} – ${s.gast.name}${team ? ` (${team.name})` : ""}` +
+      (s.halle ? `\nHalle: ${s.halle}` : "") + (!v.heim && v.die.adresse ? `\n📍 ${v.die.adresse}` : "");
   const box = document.createElement("div");
   box.className = "blatt-hinter";
-  box.innerHTML = `<div class="blatt" role="dialog" aria-label="Per WhatsApp einladen">
-    <div class="blatt-titel">Per WhatsApp einladen</div>
+  box.innerHTML = `<div class="blatt" role="dialog" aria-label="Per WhatsApp ${ergebnis ? "teilen" : "einladen"}">
+    <div class="blatt-titel">Per WhatsApp ${ergebnis ? "teilen" : "einladen"}</div>
     <div class="blatt-vorschau">${esc(kopf).replace(/\n/g, "<br>")}</div>
-    ${SAETZE.map((t, i) => `<button class="blatt-satz" data-satz="${i}">${esc(t)}</button>`).join("")}
+    ${saetze.map((t, i) => `<button class="blatt-satz" data-satz="${i}">${esc(t)}</button>`).join("")}
     <button class="blatt-abbrechen">Abbrechen</button></div>`;
   box.addEventListener("click", (ev) => {
     const b = ev.target.closest("button");
     if (ev.target === box || b?.classList.contains("blatt-abbrechen")) return box.remove();
     if (!b) return;
     const i = +b.dataset.satz;
-    window.open(`https://wa.me/?text=${encodeURIComponent(SAETZE[i] + "\n\n" + kopf)}`, "_blank");
+    window.open(`https://wa.me/?text=${encodeURIComponent(saetze[i] + "\n\n" + kopf)}`, "_blank");
     box.remove();
   });
   document.body.appendChild(box);
@@ -715,7 +825,7 @@ async function abrufStarten() {
 async function aktualisieren() {
   if (!localStorage.getItem(SPEICHER.token)) {
     const k = $("#neu"); k.classList.add("dreht"); await laden(); k.classList.remove("dreht");
-    return melden("Neu geladen. Für einen frischen nuLiga-Abruf den GitHub-Schlüssel hinterlegen (Tennis → Teams).", 5000);
+    return melden("Neu geladen. Für einen frischen nuLiga-Abruf den GitHub-Schlüssel hinterlegen (Einstellungen → Teams).", 5000);
   }
   abrufStarten();
 }
@@ -730,10 +840,10 @@ async function vereineNeuLaden() {
 $(".leiste")?.addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) gehe("tennis", b.dataset.tab); });
 $("#neu")?.addEventListener("click", aktualisieren);
 $("#einst")?.addEventListener("click", () => gehe("einstellungen", "uebersicht"));
-$("#zurueck")?.addEventListener("click", () => gehe("start"));
+$("#zurueck")?.addEventListener("click", () => (zustand.seite === "tennis" && zustand.tab === "teams" ? gehe("einstellungen", "uebersicht") : gehe("start")));
 $("#home")?.addEventListener("click", (e) => { e.preventDefault(); gehe("start"); });
 $("#saison")?.addEventListener("change", async (e) => {
-  zustand.saison = e.target.value; zustand.mehr = {}; zustand.spieler = null;
+  zustand.saison = e.target.value; zustand.mehr = {}; zustand.spieler = null; zustand.analyseWoche = null;
   await saisonLaden(zustand.saison); zeigen(); window.scrollTo(0, 0);
 });
 
@@ -778,7 +888,9 @@ $("#inhalt")?.addEventListener("click", async (e) => {
   else if (t.dataset.tab) gehe("tennis", t.dataset.tab);
   else if (t.dataset.mehr) { zustand.mehr[t.dataset.mehr] = (zustand.mehr[t.dataset.mehr] || 0) + 1; const y = window.scrollY; zeigen(); window.scrollTo(0, y); }
   else if (t.dataset.weniger) { zustand.mehr[t.dataset.weniger] = 0; zeigen(); }
-  else if (t.dataset.teilen) teilenOeffnen(teilbar[+t.dataset.teilen]);
+  else if (t.dataset.teilen) { e.preventDefault(); teilenOeffnen(teilbar[+t.dataset.teilen]); }
+  else if (t.dataset.teilenErg) { e.preventDefault(); teilenOeffnen(teilbar[+t.dataset.teilenErg], true); }
+  else if (t.dataset.woche) { zustand.analyseWoche += +t.dataset.woche; zeigen(); }
   else if (t.dataset.vereinWeg) {
     tAuswahl().vereine = tAuswahl().vereine.filter((x) => x !== t.dataset.vereinWeg); auswahlMerken();
     await vereineNeuLaden(); zeigen();

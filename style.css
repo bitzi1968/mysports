@@ -333,3 +333,25 @@ h2.abschnitt.team-titel { color: var(--akzent); font-size: 17px; margin-top: 18p
 .kachel-unter { font-size: 14px; color: var(--leise); margin-top: 2px; }
 .kachel-pfeil { display: flex; width: 34px; height: 34px; border-radius: 50%; background: var(--akzent); align-items: center; justify-content: center; flex: none; }
 .kachel-pfeil svg { width: 18px; height: 18px; fill: none; stroke: #fff; stroke-width: 2.8; stroke-linecap: round; stroke-linejoin: round; }
+
+/* Iteration 10: Analyse, Ø LK, Teilen von Ergebnissen, Über dabei. */
+.erg-zeile { display: flex; align-items: center; gap: 8px; }
+.teilen.klein { width: 30px; height: 30px; }
+.teilen.klein svg { width: 16px; height: 16px; }
+.meta.lk { font-variant-numeric: tabular-nums; }
+.stern { color: var(--akzent); font-size: .8em; margin-right: 3px; vertical-align: 1px; }
+.mp.klein { font-size: 14px; }
+.lk-wert { font-weight: 400; color: var(--leise); font-size: 13px; white-space: nowrap; }
+.woche-nav { display: flex; align-items: center; gap: 10px; background: var(--flaeche); box-shadow: 0 0 0 1px var(--linie); border-radius: 14px; padding: 8px; margin: 12px 0 6px; }
+.woche-nav button { width: 40px; height: 40px; border-radius: 50%; border: 0; background: var(--akzent-hell); color: var(--akzent); font-size: 24px; line-height: 1; cursor: pointer; flex: none; }
+.woche-nav button:disabled { opacity: .35; cursor: default; }
+.woche-titel { flex: 1; text-align: center; display: flex; flex-direction: column; }
+.woche-titel strong { font-size: 17px; }
+.woche-titel span { font-size: 13px; color: var(--leise); }
+.einst-zeile { display: flex; align-items: center; gap: 12px; width: 100%; border: 0; background: none; padding: 14px 16px; font-size: 16px; font-weight: 600; color: var(--text); text-align: left; cursor: pointer; }
+.einst-zeile .sport-icon { color: var(--akzent); width: 22px; height: 22px; }
+.einst-zeile span { flex: 1; }
+.einst-zeile i { font-style: normal; color: var(--akzent); font-size: 22px; }
+.ueber { padding: 4px 16px; }
+.ueber p { margin: 12px 0; line-height: 1.45; }
+.ueber .leise { color: var(--leise); font-size: 14px; }

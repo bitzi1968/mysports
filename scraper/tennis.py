@@ -562,13 +562,90 @@ def berichte_abrufen(auswahl):
         print("Grenze für Spielberichte erreicht, Rest folgt beim nächsten Abruf.")
 
 
+# ================================================================= Meldelisten (LK der gemeldeten Spieler)
+
+MAX_MELDELISTEN = 30          # Seitenabrufe je Lauf
+ROEMISCH = {"I": 1, "II": 2, "III": 3, "IV": 4, "V": 5, "VI": 6, "VII": 7, "VIII": 8, "IX": 9, "X": 10}
+
+
+def lk_zahl(text):
+    m = re.search(r"(\d+(?:,\d+)?)", text or "")
+    return float(m[1].replace(",", ".")) if m else None
+
+
+def parse_meldeliste(html):
+    p = zerlegen(html)
+    nummer = 1
+    spieler_ = []
+    for t in p.tabellen:
+        kopf = None
+        for zeile in t["zeilen"]:
+            texte = [norm(z["text"]) for z in zeile]
+            if len(texte) == 2 and texte[0] == "Mannschaft":
+                m = re.search(r"\s([IVX]+)$", texte[1])
+                nummer = ROEMISCH.get(m[1], 1) if m else 1
+            if any(z["tag"] == "th" for z in zeile):
+                kopf = texte
+                continue
+            if not kopf or "LK" not in kopf or "Name, Vorname" not in kopf:
+                continue
+            zellen = [norm(z["text"]) for z in ausklappen(zeile)]
+            if len(zellen) != len(kopf):
+                continue
+            k = {n: i for i, n in enumerate(kopf)}
+            name = re.sub(r"\s*\(\d{4}\)\s*$", "", zellen[k["Name, Vorname"]])
+            mannschaft = int(zellen[k["Mannschaft"]]) if "Mannschaft" in k and zellen[k["Mannschaft"]].isdigit() else None
+            spieler_.append({"rang": zellen[k.get("Rang", 0)], "mannschaft": mannschaft,
+                             "lk": lk_zahl(zellen[k["LK"]]), "name": name})
+    stamm = [x["lk"] for x in spieler_ if x["mannschaft"] == nummer and x["lk"] is not None]
+    if not stamm:
+        stamm = [x["lk"] for x in spieler_ if x["lk"] is not None]
+    return {"nummer": nummer, "schnitt": round(sum(stamm) / len(stamm), 1) if stamm else None,
+            "anzahl": len(stamm), "spieler": spieler_}
+
+
+def meldelisten_abrufen(auswahl, aktuelle_saisons):
+    """Nur gewählte Mannschaften. Laufende Saison höchstens wöchentlich neu, andere Saisons einmal."""
+    rest = MAX_MELDELISTEN
+    ordner = DATEN / "meldelisten"
+    ordner.mkdir(parents=True, exist_ok=True)
+    grenze = (datetime.now(timezone.utc) - timedelta(days=7)).isoformat(timespec="seconds")
+    for saison, ids in auswahl.get("mannschaften", {}).items():
+        ids = set(ids)
+        datei = ordner / f"{slug(saison)}.json"
+        cache = json.loads(datei.read_text(encoding="utf-8")) if datei.exists() else {}
+        neu = 0
+        for vid in auswahl.get("vereine", []):
+            f = DATEN / vid / f"{slug(saison)}.json"
+            if not f.exists():
+                continue
+            for t in json.loads(f.read_text(encoding="utf-8"))["mannschaften"]:
+                if t["id"] not in ids or not t.get("meldeliste"):
+                    continue
+                alt = cache.get(t["id"])
+                if alt and (saison not in aktuelle_saisons or alt["stand"] > grenze):
+                    continue
+                if rest <= 0:
+                    break
+                html = holen(t["meldeliste"])
+                rest -= 1
+                if html:
+                    m = parse_meldeliste(html)
+                    if m["spieler"]:
+                        cache[t["id"]] = {"stand": jetzt(), **m}
+                        neu += 1
+        if neu:
+            schreiben(datei, cache)
+            print(f"Meldelisten {saison}: {neu} neu, {len(cache)} gesamt")
+
+
 # ================================================================= Verzeichnis
 
 def verzeichnis(vereine_liste, aktuell_je_verein):
     namen = {v["id"]: v["name"] for v in vereine_liste}
     saisons = {}
     for f in DATEN.glob("*/*.json"):
-        if f.parent.name in ("berichte",) or not f.parent.name.isdigit():
+        if not f.parent.name.isdigit():
             continue
         d = json.loads(f.read_text(encoding="utf-8"))
         e = saisons.setdefault(d["saison"], {"name": d["saison"], "beginn": "9999", "vereine": {}})
@@ -581,6 +658,8 @@ def verzeichnis(vereine_liste, aktuell_je_verein):
             e["beginn"] = f"{m[2]}-{'10' if m[1] == 'Winter' else '05'}-01"
         b = DATEN / "berichte" / f"{slug(e['name'])}.json"
         e["berichte"] = f"data/tennis/berichte/{b.name}" if b.exists() else None
+        ml = DATEN / "meldelisten" / f"{slug(e['name'])}.json"
+        e["meldelisten"] = f"data/tennis/meldelisten/{ml.name}" if ml.exists() else None
     aktuell = max(aktuell_je_verein.values(), key=lambda n: saisons.get(n, {}).get("beginn", ""), default=None) \
         if aktuell_je_verein else None
     if not aktuell:
@@ -619,6 +698,7 @@ def main():
             aktuell[vid] = name
     if teil != "aktuell":
         berichte_abrufen(auswahl)
+        meldelisten_abrufen(auswahl, set(aktuell.values()))
     verzeichnis(vereine_liste, aktuell)
 
 

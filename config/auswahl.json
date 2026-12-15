@@ -1,8 +1,6 @@
 {
   "hinweis": "Ausgewählte Mannschaften (Namen wie bei nuLiga, gelten für alle Saisons). Wird von der Web-App gespeichert und später für Push genutzt.",
   "mannschaften": [
-    "Herren",
-    "Herren 60",
     "Damen",
     "Damen 40",
     "Damen 40 II",
@@ -15,6 +13,9 @@
     "Herren 50",
     "Herren 50 II",
     "Herren 55",
-    "Herren 60 II"
+    "Herren 60 II",
+    "Herren 60",
+    "Herren",
+    "Herren 55 II"
   ]
 }

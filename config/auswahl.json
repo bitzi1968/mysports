@@ -2,7 +2,8 @@
   "hinweis": "Auswahl der App. tennis.vereine: nuLiga-Vereins-IDs (werden abgerufen). tennis.mannschaften: je Saison die nuLiga-Team-IDs (für Spielberichte, später Push).",
   "tennis": {
     "vereine": [
-      "17902"
+      "17902",
+      "17839"
     ],
     "mannschaften": {
       "Winter 2025/2026": [

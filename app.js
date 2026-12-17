@@ -9,7 +9,7 @@ const REPO = (() => {
   return { owner: "bitzi1968", name: "mysports" };
 })();
 const WORKFLOW = "abruf.yml";
-const VERSION = "17.12.2026 21:00";   // bei jeder Änderung zusammen mit version.json erhöhen
+const VERSION = "17.12.2026 22:00";   // bei jeder Änderung zusammen mit version.json erhöhen
 
 // Passt die (evtl. zwischengespeicherte) Startseite nicht zu diesem Programmstand, frische Startseite laden.
 if (!document.getElementById("einst") && !sessionStorage.getItem("dabei.html-" + VERSION)) {
@@ -50,7 +50,7 @@ const zustand = {
   vereine: null,            // data/tennis/vereine.json (lazy)
   cache: {},                // zusammengeführte Saisondaten
   auswahl: null,            // {tennis: {vereine: [], mannschaften: {saison: [ids]}}}
-  mehr: {},
+  mehr: {}, news: null, newsTyp: "alle",
   suche: "", spieler: null, spielerIndex: null, vereinSuche: "",
 };
 const $ = (s) => document.querySelector(s);
@@ -323,12 +323,61 @@ function startseite() {
   const h = isoTag(heute());
   const letzte = alle.filter((x) => (gespielt(x.s) || x.s.status) && x.s.datum < h).reverse();
   if (letzte.length) html += `<h2 class="abschnitt">Letzte Ergebnisse</h2>` + liste("start-letzte", letzte, 5, { icon: true });
-  return html;
+  return html + newsStart();
+}
+
+
+// ------------------------------------------------------------ News
+
+async function newsLaden() {
+  if (zustand.news) return;
+  zustand.news = "laedt";
+  try { zustand.news = (await json("data/news/tennis.json")).eintraege || []; } catch { zustand.news = []; }
+  if (zustand.seite === "start" || (zustand.seite === "tennis" && zustand.tab === "news")) zeigen();
+}
+function newsDatum(iso) {
+  const d = new Date(iso), jetzt = new Date(), h = (jetzt - d) / 36e5;
+  if (h < 1) return "gerade eben";
+  if (h < 24) return `vor ${Math.floor(h)} Std.`;
+  return d.toLocaleDateString("de-DE", { day: "numeric", month: "short" });
+}
+function newsZeile(n, mitAnriss = true) {
+  return `<a class="news" href="${esc(n.link)}" target="_blank" rel="noopener">
+    <div class="news-kopf">${esc(n.quelle)} · ${newsDatum(n.datum)}${n.sprache === "en" ? " · EN" : ""}</div>
+    <div class="news-titel">${esc(n.titel)}</div>${mitAnriss && n.anriss ? `<div class="news-text">${esc(n.anriss)}</div>` : ""}</a>`;
+}
+// zuerst 10 deutsche, darunter englische
+function newsSortiert(typ) {
+  const l = (zustand.news || []).filter((n) => typ === "alle" || n.typ === typ);
+  return [...l.filter((n) => n.sprache === "de"), ...l.filter((n) => n.sprache !== "de")];
+}
+function newsStart() {
+  newsLaden();
+  if (!Array.isArray(zustand.news) || !zustand.news.length) return "";
+  const de = newsSortiert("alle").slice(0, 3);
+  return `<h2 class="abschnitt">Tennis-News</h2><div class="karte">${de.map((n) => newsZeile(n, false)).join("")}</div>
+    <div class="mehr-zeile"><button class="mehr" data-oeffne="tennis" data-tab="news">Mehr anzeigen</button></div>`;
+}
+function newsTab() {
+  newsLaden();
+  if (zustand.news === "laedt" || !zustand.news) return leer("Lade News …");
+  if (!zustand.news.length) return leer("Noch keine News", "Der Abruf läuft dreimal täglich.");
+  const t = zustand.newsTyp;
+  let html = `<div class="umschalter">${[["alle", "Alle"], ["profi", "Profi"], ["amateur", "Amateur"]].map(([k, n]) =>
+    `<button data-news-typ="${k}" class="${t === k ? "an" : ""}">${n}</button>`).join("")}</div>`;
+  const l = newsSortiert(t), de = l.filter((n) => n.sprache === "de"), en = l.filter((n) => n.sprache !== "de");
+  const nd = 10 + 10 * (zustand.mehr.newsde || 0), ne = 10 + 10 * (zustand.mehr.newsen || 0);
+  const kopf = (s) => `<h2 class="abschnitt klein">${s}</h2>`;
+  const mehr = (k, rest) => rest > 0 ? `<div class="mehr-zeile"><button class="mehr" data-mehr="${k}">Weitere anzeigen</button></div>` : "";
+  html += kopf("Deutsch") + (de.length ? `<div class="karte">${de.slice(0, nd).map((n) => newsZeile(n)).join("")}</div>` + mehr("newsde", de.length - nd) : leer("Keine Meldungen"));
+  if (en.length) html += kopf("English") + `<div class="karte">${en.slice(0, ne).map((n) => newsZeile(n)).join("")}</div>` + mehr("newsen", en.length - ne);
+  return html + `<p class="untertitel">Nur Schlagzeilen mit Link zur Original-Seite.</p>`;
 }
 
 // ------------------------------------------------------------ Tennis-Bereich
 
 const TABS = {
+  news: newsTab,
   uebersicht() {
     const d = daten();
     if (!saisonAuswahl().size) return leer("Noch keine Mannschaften für diese Saison", "", zurAuswahl);
@@ -891,6 +940,7 @@ $("#inhalt")?.addEventListener("input", (e) => {
 $("#inhalt")?.addEventListener("click", async (e) => {
   const t = e.target.closest("button"); if (!t) return;
   if (t.dataset.farbe) farbenSetzen(FARBEN[+t.dataset.farbe]);
+  else if (t.dataset.newsTyp) { zustand.newsTyp = t.dataset.newsTyp; zeigen(); }
   else if (t.dataset.sort) { const [tab, art] = t.dataset.sort.split(":"); localStorage.setItem("dabei.sort-" + tab, art); zeigen(); }
   else if (t.id === "farben-zuruecksetzen") { farbenSetzen(FARBEN[0]); melden("Farben zurückgesetzt."); }
   else if (t.hasAttribute("data-sportwahl")) { zustand.sportwahlOffen = !zustand.sportwahlOffen; zeigen(); }

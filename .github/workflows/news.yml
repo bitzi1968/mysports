@@ -2,11 +2,11 @@ name: News-Abruf
 
 on:
   schedule:
-    - cron: "15 5,11,17 * * *"   # dreimal täglich (UTC)
+    # Hamburger Zeit: 7, 10, 14, 18, 23 Uhr. Je ein Eintrag für Winterzeit (MEZ) und Sommerzeit (MESZ);
+    # der Schritt "Zeit prüfen" lässt nur den passenden laufen.
+    - cron: "5 6,9,13,17,22 * * *"   # MEZ
+    - cron: "5 5,8,12,16,21 * * *"   # MESZ
   workflow_dispatch: {}
-  push:
-    branches: [claude/project-thread-614nwu]
-    paths: [scraper/news.py, config/news.json, .github/workflows/news.yml]
 
 permissions:
   contents: write
@@ -20,9 +20,18 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
+      - name: Zeit prüfen
+        id: zeit
+        run: |
+          if [ "${{ github.event_name }}" != "schedule" ]; then echo "laufen=ja" >> "$GITHUB_OUTPUT"; exit 0; fi
+          h=$(TZ=Europe/Berlin date +%-H)
+          case " 7 10 14 18 23 " in *" $h "*) echo "laufen=ja" >> "$GITHUB_OUTPUT" ;; *) echo "laufen=nein" >> "$GITHUB_OUTPUT"; echo "Stunde $h Hamburg: nicht zuständig." ;; esac
       - uses: actions/checkout@v4
+        if: steps.zeit.outputs.laufen == 'ja'
       - run: python3 scraper/news.py
-      - run: |
+        if: steps.zeit.outputs.laufen == 'ja'
+      - if: steps.zeit.outputs.laufen == 'ja'
+        run: |
           git config user.name "News-Abruf"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A data/news

@@ -1,0 +1,83 @@
+{
+ "hinweis": "News-Quellen (RSS). typ: profi | amateur. sprache: de | en. Nicht erreichbare Feeds werden übersprungen.",
+ "quellen": [
+  {
+   "name": "tennisnet",
+   "url": "https://www.tennisnet.com/feed",
+   "sprache": "de",
+   "typ": "profi"
+  },
+  {
+   "name": "Tennis Magazin",
+   "url": "https://www.tennismagazin.de/feed/",
+   "sprache": "de",
+   "typ": "profi"
+  },
+  {
+   "name": "tennis.de (DTB)",
+   "url": "https://www.tennis.de/feed",
+   "sprache": "de",
+   "typ": "amateur"
+  },
+  {
+   "name": "Google News: Tennis Hamburg",
+   "url": "https://news.google.com/rss/search?q=Tennis+Hamburg+Verein+OR+Mannschaft+OR+Tennisverband&hl=de&gl=DE&ceid=DE:de",
+   "sprache": "de",
+   "typ": "amateur"
+  },
+  {
+   "name": "Google News: Tennis Breitensport",
+   "url": "https://news.google.com/rss/search?q=Tennis+Medenspiele+OR+Punktspiele+OR+Tennisclub&hl=de&gl=DE&ceid=DE:de",
+   "sprache": "de",
+   "typ": "amateur"
+  },
+  {
+   "name": "Google News: Tennis",
+   "url": "https://news.google.com/rss/search?q=Tennis+ATP+OR+WTA+OR+Grand+Slam&hl=de&gl=DE&ceid=DE:de",
+   "sprache": "de",
+   "typ": "profi"
+  },
+  {
+   "name": "BBC Sport",
+   "url": "https://feeds.bbci.co.uk/sport/tennis/rss.xml",
+   "sprache": "en",
+   "typ": "profi"
+  },
+  {
+   "name": "The Guardian",
+   "url": "https://www.theguardian.com/sport/tennis/rss",
+   "sprache": "en",
+   "typ": "profi"
+  },
+  {
+   "name": "ESPN",
+   "url": "https://www.espn.com/espn/rss/tennis/news",
+   "sprache": "en",
+   "typ": "profi"
+  },
+  {
+   "name": "Tennis.com",
+   "url": "https://www.tennis.com/rss",
+   "sprache": "en",
+   "typ": "profi"
+  },
+  {
+   "name": "LTA (Great Britain)",
+   "url": "https://www.lta.org.uk/feed/",
+   "sprache": "en",
+   "typ": "amateur"
+  },
+  {
+   "name": "Google News: Tennis (EN)",
+   "url": "https://news.google.com/rss/search?q=tennis+ATP+OR+WTA+OR+%22Grand+Slam%22&hl=en-US&gl=US&ceid=US:en",
+   "sprache": "en",
+   "typ": "profi"
+  },
+  {
+   "name": "Google News: Club Tennis (EN)",
+   "url": "https://news.google.com/rss/search?q=tennis+club+OR+league+OR+junior+OR+amateur&hl=en-GB&gl=GB&ceid=GB:en",
+   "sprache": "en",
+   "typ": "amateur"
+  }
+ ]
+}

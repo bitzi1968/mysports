@@ -9,7 +9,7 @@ const REPO = (() => {
   return { owner: "bitzi1968", name: "mysports" };
 })();
 const WORKFLOW = "abruf.yml";
-const VERSION = "15.12.2026 17:45";   // bei jeder Änderung zusammen mit version.json erhöhen
+const VERSION = "17.12.2026 21:00";   // bei jeder Änderung zusammen mit version.json erhöhen
 
 // Passt die (evtl. zwischengespeicherte) Startseite nicht zu diesem Programmstand, frische Startseite laden.
 if (!document.getElementById("einst") && !sessionStorage.getItem("dabei.html-" + VERSION)) {

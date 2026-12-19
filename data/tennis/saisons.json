@@ -1,20 +1,20 @@
 {
- "stand": "2026-12-17T06:54:28+00:00",
+ "stand": "2026-12-19T20:28:14+00:00",
  "aktuell": "Winter 2026/2027",
  "saisons": [
   {
    "name": "Sommer 2027",
    "beginn": "2027-05-15",
    "vereine": {
-    "17902": {
-     "datei": "data/tennis/17902/sommer-2027.json",
-     "stand": "2026-12-17T06:53:24+00:00",
-     "name": "Klipper THC e.V."
-    },
     "17839": {
      "datei": "data/tennis/17839/sommer-2027.json",
      "stand": "2026-12-17T06:53:32+00:00",
      "name": "Uhlenhorster Hockey - Club e.V."
+    },
+    "17902": {
+     "datei": "data/tennis/17902/sommer-2027.json",
+     "stand": "2026-12-17T06:53:24+00:00",
+     "name": "Klipper THC e.V."
     }
    },
    "berichte": null,
@@ -25,15 +25,15 @@
    "name": "Winter 2026/2027",
    "beginn": "2026-11-07",
    "vereine": {
-    "17902": {
-     "datei": "data/tennis/17902/winter-2026-2027.json",
-     "stand": "2026-12-17T06:53:04+00:00",
-     "name": "Klipper THC e.V."
-    },
     "17839": {
      "datei": "data/tennis/17839/winter-2026-2027.json",
-     "stand": "2026-12-17T06:53:14+00:00",
+     "stand": "2026-12-19T20:28:14+00:00",
      "name": "Uhlenhorster Hockey - Club e.V."
+    },
+    "17902": {
+     "datei": "data/tennis/17902/winter-2026-2027.json",
+     "stand": "2026-12-19T20:28:06+00:00",
+     "name": "Klipper THC e.V."
     }
    },
    "berichte": "data/tennis/berichte/winter-2026-2027.json",
@@ -44,15 +44,15 @@
    "name": "Sommer 2026",
    "beginn": "2026-04-25",
    "vereine": {
-    "17902": {
-     "datei": "data/tennis/17902/sommer-2026.json",
-     "stand": "2026-12-15T10:41:40+00:00",
-     "name": "Klipper THC e.V."
-    },
     "17839": {
      "datei": "data/tennis/17839/sommer-2026.json",
      "stand": "2026-12-15T11:45:22+00:00",
      "name": "Uhlenhorster Hockey - Club e.V."
+    },
+    "17902": {
+     "datei": "data/tennis/17902/sommer-2026.json",
+     "stand": "2026-12-15T10:41:40+00:00",
+     "name": "Klipper THC e.V."
     }
    },
    "berichte": "data/tennis/berichte/sommer-2026.json",
@@ -63,15 +63,15 @@
    "name": "Winter 2025/2026",
    "beginn": "2025-11-08",
    "vereine": {
-    "17902": {
-     "datei": "data/tennis/17902/winter-2025-2026.json",
-     "stand": "2026-12-15T10:41:45+00:00",
-     "name": "Klipper THC e.V."
-    },
     "17839": {
      "datei": "data/tennis/17839/winter-2025-2026.json",
      "stand": "2026-12-15T11:45:27+00:00",
      "name": "Uhlenhorster Hockey - Club e.V."
+    },
+    "17902": {
+     "datei": "data/tennis/17902/winter-2025-2026.json",
+     "stand": "2026-12-15T10:41:45+00:00",
+     "name": "Klipper THC e.V."
     }
    },
    "berichte": "data/tennis/berichte/winter-2025-2026.json",

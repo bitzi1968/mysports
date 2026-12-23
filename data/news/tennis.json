@@ -1,6 +1,56 @@
 {
- "stand": "2026-12-23T09:45:12Z",
+ "stand": "2026-12-23T13:53:20Z",
  "eintraege": [
+  {
+   "titel": "He was the first player to win a professional tennis match in the Open Era",
+   "quelle": "Tennishead",
+   "datum": "2026-12-23T12:00:00Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNjZfb2UxSnJMWDB0MVI2b3RqMFkyeTdBWmZNaUxRdHN4SlFWT1B3d1hxTEV5azRTVlQ3STdTOFRFekFkNnZhS2pacU1vWXM5NGd3X0RoTWNuNDJEU1M0cVdUYWtKcHBzdk8taFRHVjhEMGxYOWlvMVQ2d3E3Tmdab2F2ZHhjMktJY2F0YWgwMW9tTTJaYmtrYktLaHBVdWs?oc=5",
+   "sprache": "en",
+   "typ": "profi",
+   "feed": "Google News: Tennis (EN)"
+  },
+  {
+   "titel": "Woman's Hour",
+   "quelle": "BBC Sport",
+   "datum": "2026-12-23T11:32:00Z",
+   "anriss": "The tennis legend and fearless campaigner for equality, Billie Jean King joins Nuala",
+   "link": "https://www.bbc.co.uk/sounds/play/m0035srg?at_medium=RSS&at_campaign=rss",
+   "sprache": "en",
+   "typ": "profi",
+   "feed": "BBC Sport"
+  },
+  {
+   "titel": "Tennis: Marvin Möller bei den Australian Open - Grand-Slam-Debüt mit 27",
+   "quelle": "NDR.de",
+   "datum": "2026-12-23T10:57:34Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQU1KTUJUR1o5UW5nS044SlNQRGp0S0Q4UVZtbXJEWmFrVEJZSHljVWw2NTVrMm5IVjZCLUtEWl9LN0xrRTRuRW9VSUp1Qi10TzdhWXJmV2JtSG51TzFUZ2NpY3hGZ2U1VzZnc1Z0SjdZQ2ltVkJJd29nMnRiZkFaekhNbnhpUGlwUXYtQVZIODlpR0hXYVRvTWlWZU5nY3RiNmxXc0lyMGpyc1JqU3J2UUM3TDFOWmoyTUpGSE42WVhoRkdNdTVDc1h0MDFCZ0gyLWNlZGVrel8wZw?oc=5",
+   "sprache": "de",
+   "typ": "profi",
+   "feed": "Google News: Tennis"
+  },
+  {
+   "titel": "Fun for all as tennis club spreads festive cheer",
+   "quelle": "The Spalding and South Holland Voice",
+   "datum": "2026-12-23T09:51:03Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUkF0UFFGaThMYmh5Y0lHU0pid2xwSkdTMk13bzI4ZnNUUUs4MUYwUDE4dmJjNHR3YkRnMVJ0R1dscmhnTnRIa2RRUzhJTGY3d2xXcGJ0dHItRThUQW5la1NWZTlpTUJyUlJoVVpxc2U2d0NqaFMtdlYtNzYzV0c5TkFmcw?oc=5",
+   "sprache": "en",
+   "typ": "amateur",
+   "feed": "Google News: Club Tennis (EN)"
+  },
+  {
+   "titel": "Alex Eala’s crosscourt forehand winner in Washington named WTA Shot of the Year",
+   "quelle": "Yahoo Sports",
+   "datum": "2026-12-23T09:00:07Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYi1QNEZkUUExSVUzSXVMWjItQUJ5Q1N3ZmJFOVgtYjhpRTFEQkhaV0FIWEowNXBNVHJpYVdzdkFTWU5VRVp1M3h4R2l4a3VBOElFR0tvUEY5aVVWUlFmZnNzZUJ5VmdIdTZyUlRfVE84eV9JSXA2UmZBbUtkbVFaOWxoaFRIZUVZN29oaU1wRzYxQmQ5S3FV?oc=5",
+   "sprache": "en",
+   "typ": "profi",
+   "feed": "Google News: Tennis (EN)"
+  },
   {
    "titel": "Santillan given record ban for doping offences",
    "quelle": "BBC Sport",
@@ -20,6 +70,16 @@
    "sprache": "de",
    "typ": "profi",
    "feed": "Google News: Tennis"
+  },
+  {
+   "titel": "2026 Shot of the Year: Alex Eala's crosscourt forehand winner",
+   "quelle": "WTA Tennis",
+   "datum": "2026-12-23T06:49:32Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT21aZ1hCLWhWVG84M1VfSW9zTmhybkNIVEdORjZhTG80Wk00clJnTll2ZWo2UDBJY09qMXFyemVhRnBpOE9ZTGJIQWtpZDFTR04tX0RsbWdHcC1RY3NoUWJwYlRHVi1pa0dfaV9CUDUzUWZDVmFyOHVSV3JScUdSVXRvalpwRHU2dm12NmR5Z0lVTklEZlZBMkd1Z3B1T0tKOVE?oc=5",
+   "sprache": "en",
+   "typ": "profi",
+   "feed": "Google News: Tennis (EN)"
   },
   {
    "titel": "Former Australia tennis prodigy Akira Santillan handed record seven-year doping ban",
@@ -72,16 +132,6 @@
    "feed": "Google News: Tennis (EN)"
   },
   {
-   "titel": "„Wenn ich jetzt sage, dass ich nach Hause gehe, meine ich damit Düsseldorf“",
-   "quelle": "RP Online",
-   "datum": "2026-12-22T16:00:00Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOaUdYS1otZlktdTdmOU0tVFEwa1RydldVb19TYUtuaEhhZUk0d2xUdEZON2RTbURFYmVodzRkWWZtNVdjQkUtdV9aRHJEZjRrUm1Ta0tzNkhjTjNlQkNiM1B4UkZrQmh1aFg5NVZ6U1RvbzB6M0pQUUpOSkNfZlNCaXN4NnBHdVJsTHVwU0JlWmpfTF9rTVJaLU1WbFFLOGlYdGFYZUJBazE0YzBQWHZhYXVn?oc=5",
-   "sprache": "de",
-   "typ": "profi",
-   "feed": "Google News: Tennis"
-  },
-  {
    "titel": "By The Numbers: 2026 ATP Challenger season",
    "quelle": "ATP Tour",
    "datum": "2026-12-22T15:58:29Z",
@@ -90,16 +140,6 @@
    "sprache": "en",
    "typ": "profi",
    "feed": "Google News: Tennis (EN)"
-  },
-  {
-   "titel": "Campaigners consider taking fight against Wimbledon tennis expansion to Supreme Court",
-   "quelle": "London Evening Standard",
-   "datum": "2026-12-22T15:36:49Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRzNDallUT3dOc3ZQdE9nclI2NGl6aEdPNDhWZThWVVp6SGQzellFT1E5X1UtNVZLR2JqOEpISE9MMXhmU253LUphZjBJRU81b1JDWE5PN2RhSUtaTV8wY2J3RmdaZi1GZjJGZ3VWbUlnaVNBN2txWTlkRm9DUkFUNWxIZUhIa0liUm1xV1dUUm9nb2VvT1hOdHZKUzFIREVYeXhz?oc=5",
-   "sprache": "en",
-   "typ": "amateur",
-   "feed": "Google News: Club Tennis (EN)"
   },
   {
    "titel": "Best of 2026 Rivalries: Shelton vs. Fritz",
@@ -162,6 +202,16 @@
    "feed": "Google News: Tennis Breitensport"
   },
   {
+   "titel": "Campaigners consider taking fight against Wimbledon tennis expansion to Supreme Court",
+   "quelle": "London Evening Standard",
+   "datum": "2026-12-22T11:36:49Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRzNDallUT3dOc3ZQdE9nclI2NGl6aEdPNDhWZThWVVp6SGQzellFT1E5X1UtNVZLR2JqOEpISE9MMXhmU253LUphZjBJRU81b1JDWE5PN2RhSUtaTV8wY2J3RmdaZi1GZjJGZ3VWbUlnaVNBN2txWTlkRm9DUkFUNWxIZUhIa0liUm1xV1dUUm9nb2VvT1hOdHZKUzFIREVYeXhz?oc=5",
+   "sprache": "en",
+   "typ": "amateur",
+   "feed": "Google News: Club Tennis (EN)"
+  },
+  {
    "titel": "Six Kings Slam 2026: Spielplan, Teilnehmer, Preisgeld und Übertragung im TV und Stream",
    "quelle": "swp.de",
    "datum": "2026-12-22T11:08:59Z",
@@ -172,11 +222,11 @@
    "feed": "Google News: Tennis"
   },
   {
-   "titel": "Tennis | Mit 27 Jahren: DTB-Profi bekommt erste Grand-Slam-Chance",
+   "titel": "Tennis | DTB-Profi bekommt erste Grand-Slam-Chance",
    "quelle": "Sport.de",
    "datum": "2026-12-22T11:05:00Z",
    "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOVFIRHFZLXRuRHJUUGd5dGhpTHcxMXVpVlJidXhrbGlWaTh5Ny1JZ292NzZpY0tha0hYMWR2eEpuTl9aMHZlUkRLLXpERTdDMWVtMTFuVDdpSndvT1RFYzRTRDJBUXVMV0xhc0tVOUl1MFV4WFhET3F1a3FJbjVyVEY3Y3czSHc2aTBWLW9rSG16R2tLenpnR0dRSFBwRjNuYmhv?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPc2ExemVZNTFHZ2l3WkxjV0VTcWdzQmxzRFoxMjZWOXFDWHVTU29PZlRGLThINXUtQS1EUG1fdjdyZHRPRFZMWHdOUHpPbzBEYTJMaWREZDZDVzNNMmVWaGNpeURJRFpDcll2QzdESDZlS3loZUo3OXBiYnNkX2hFWTF4OXJHVEU3Z000UmhzeEQ?oc=5",
    "sprache": "de",
    "typ": "profi",
    "feed": "Google News: Tennis"
@@ -220,6 +270,16 @@
    "sprache": "de",
    "typ": "amateur",
    "feed": "Google News: Tennis Breitensport"
+  },
+  {
+   "titel": "Jessica Pegula bestätigt: Ihre Grand-Slam-Träume hat sie mit Blick auf 2027 nicht aufgegeben",
+   "quelle": "Tennis World DE",
+   "datum": "2026-12-22T02:15:01Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQS1RfTmZiZy1GTWV5alRsa0VtS1FHLVNmemtXQnBqMVJfaFl5VGd6U2tnVHZ3Qm9qN1F2OVIwWXJ5Tm5QUzAzVWhEQWpoZ214SGVadk05WVMwTjY5bGF3dENFd3VrcGhXTXFmUVpDZzdFUzhLemRfLXNaNEF6RUhPa19Pb2VqTU5MTnFXTGphOC1fWUI3Qnk5SDluU01xYXZ4aWZxTFp6R0dpR0NlUWY5a2JLSHJ4enh5Y2RxRmdHRlViM0l4VzRYcGdkMzdZOG5RZnpkZFhYSEJDdw?oc=5",
+   "sprache": "de",
+   "typ": "profi",
+   "feed": "Google News: Tennis"
   },
   {
    "titel": "Everglades Tennis Club (1968) by Slim Aarons - For Sale",
@@ -277,16 +337,6 @@
    "datum": "2026-12-21T14:59:26Z",
    "anriss": "",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPM3ZsLUx3ODZQUUFVMVUzekt5RjZXN1c3TGdBbmVhQlV3TFJLNWp0OEtGdnBRazFSR2dqOEZaTmQ4cmJTWkVkY0VyQWZxdzN2MWhzZ0JVdHFtcVM3V0xuY29vaHRYckxZUFpfTm1MWlJOd0tzOU55bjJlZS1GUlp4Y2ltVVFaRmYxTUQzSU9JcGp3TDdmRGU4MU1yR1VwN05fQ1E1eUpR?oc=5",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "Google News: Tennis (EN)"
-  },
-  {
-   "titel": "Joan Pennello, one of WTA's earliest employees, retires after 46 remarkable years",
-   "quelle": "WTA Tennis",
-   "datum": "2026-12-21T14:27:43Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNbWVsU1lEMkVMLW02SkNkakJIc3RmVENZZ1RtLTFsUGVnUE4xZUhSemtfRDJOZTFNUmZjY0FyckFjZWNuc0c4RTR1SVBlNXZpd2hELUQweXVQQjVNNUZjZzlUblZsWnBtMWc3M0Vra0paQnNaMXN3ekV6S0VXcTdDNE5tSjF4Y2JkaGpaQk9aNHl0T25yYUZZeV9aUmNZN0tzN1pTcHdqei1iUDhBb3N3X1BXZkx4SndC?oc=5",
    "sprache": "en",
    "typ": "profi",
    "feed": "Google News: Tennis (EN)"
@@ -392,11 +442,11 @@
    "feed": "Google News: Tennis (EN)"
   },
   {
-   "titel": "Tennisstar Alexander Zverev ist Sportler des Jahres 2026",
-   "quelle": "NDR.de",
-   "datum": "2026-12-20T21:34:33Z",
+   "titel": "Grand-Slam-Sieger und Nummer eins: Wird Zverev „Sportler des Jahres“? Das spricht für und gegen den Tennisstar",
+   "quelle": "RP Online",
+   "datum": "2026-12-20T18:00:00Z",
    "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPTWpLbW5GME1NOG1VaGJrOTY5ZW4xclEtTllFMEF4N2NWRmNoYk1KZ01xZTktcHhhQ3F3QUlvTmZuTHJpRUQtTzFkaTBjX0c0RmtJLXhhVnd5VUVyeVRKd0ZYZFRuUXFSLWo3MmN2bXZlbGNLTnB3R1lFeEM3eExTS3ItUVFyQ3hsTHJCUXhNT1pXbkJPQkFRakIyOXlvdw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNUmNmZWVvc0ROajZvaklucGZEUWZRRFJPaXF2OUgzRnh5ejBWT3dPMkV3WTlRcWZkUG5xQ0lDdVBpNTROb3daV3VrX2JsMGJaWElBNGlQQmlGdC0wdFdOdlFfVGcwZG4tU0RLOFN3Ylh3NUo1elhYOFlJMF9RcnBRN1Y5akdDaEgybU1aWk1vTTRFWUVOSlN2MktWVGs2R2pTeUl6bUNJaVlXU2hmbUNxM1BWbktOYUF0T3dBZ2x0cw?oc=5",
    "sprache": "de",
    "typ": "profi",
    "feed": "Google News: Tennis"
@@ -407,36 +457,6 @@
    "datum": "2026-12-20T16:00:00Z",
    "anriss": "",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOekZJcUdfVXoxQTVCNUxudzlXUUt3TVJzdDdEYmdjakpHVDhCZGNWcG9Ub2VjcWc1Uy0yeDZ1T3dnVzFYOWZvTEpleWpmR3pCTnhtc0h5UHF4eDgyWEVhVmRKdW05bElocFVudEVHckl3UTVmaUtIRXBmYjhGTnBnWmpKSQ?oc=5",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "Google News: Tennis (EN)"
-  },
-  {
-   "titel": "How did ATP stars serve philanthropically in 2026?",
-   "quelle": "ATP Tour",
-   "datum": "2026-12-19T16:16:58Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE52TzdfSlpIVWNXaVpRY29vaEh4LXByNXZCYndzOHlaOWFKZy13Q2E0R3BPOHcxUnlqenVUMm5RSWZMWjFWU0xTdTBIODlxWl93a1RoMXMyWFkwb0FubWM4UXJR?oc=5",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "Google News: Tennis (EN)"
-  },
-  {
-   "titel": "World Tennis League preview: Nick Kyrgios returns, full lineup and how to watch",
-   "quelle": "Yahoo Sports",
-   "datum": "2026-12-18T21:00:00Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVlZhTW92WkkwcnNrSGc1MDE0czl3ZWpYelFUcUhmbEFaeE5nWGVoZmtkZG9iWjhfLW5tandIOHJwTWlmWHBsdFR2MWVzSUR6MWhBUENxd1VORWVZNnlWa1l1Tm9YR2VqNWl4b3pjUWw4cW1zcS1uekFPTmlsRHFRZ2tEWTQ5cWVqUjc3U2paWWJxUQ?oc=5",
-   "sprache": "en",
-   "typ": "amateur",
-   "feed": "Google News: Club Tennis (EN)"
-  },
-  {
-   "titel": "Berrettini withdraws from the Australian Open",
-   "quelle": "ATP Tour",
-   "datum": "2026-12-18T20:23:07Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBQTDFXU001Q1FqbmZHdmwxY2VpVDBwVEFTbWRYRTlBSmNlS3pvYlZvZjNBaG53YmJkNlBMZ002QUV4ZjZRM3BuVEp5bFNpYlI4SXN1akw1SVhBRXRDSFcteXVLdi1ib3dJZ1E3dEpUcU1OTk5YVWZQMnZZcW5NVEU?oc=5",
    "sprache": "en",
    "typ": "profi",
    "feed": "Google News: Tennis (EN)"
@@ -482,16 +502,6 @@
    "feed": "Google News: Tennis"
   },
   {
-   "titel": "Mit 18 Jahren - Sohn von Tennis-Legende vor Grand-Slam-Debüt",
-   "quelle": "Kronen Zeitung",
-   "datum": "2026-12-17T12:57:12Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5FQVBuaFBkM1lRdnlfQ09GTjFUMUR2SU9TVW9OMlpqckhBaTdJaHN5em9ZMnJ4NUpSZVlSNk5EcTB1YkJNdE1B?oc=5",
-   "sprache": "de",
-   "typ": "profi",
-   "feed": "Google News: Tennis"
-  },
-  {
    "titel": "My son’s tennis recruitment showed me why US college sports need a cap on international players | Tim Joyce",
    "quelle": "The Guardian",
    "datum": "2026-12-17T09:00:08Z",
@@ -500,6 +510,16 @@
    "sprache": "en",
    "typ": "profi",
    "feed": "The Guardian"
+  },
+  {
+   "titel": "Alsfelder Tennis Club baut ersten Outdoor-Padelcourt – Land zahlt 28.500 Euro",
+   "quelle": "Oberhessische Zeitung",
+   "datum": "2026-12-16T16:17:43Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUkFXSmlIZXhTNUtVZDItUkxFQVh4U0lGM3hvcUUxbzVWNGhzS01qMWJIaWVFNjVFTWJHTWpwNVVCMjRMX3pWbUliMFdkajM0bnFJTmNockZ6UWoxNDdwN0gyRlI5d0RKcFlsRDl0OUdoem5rWnpac3FMazM4VWNBSXB3Rkx0dWt4WUtXR053a0FCdWZmVy1jYklaWkI0dWp4Z1B6c3RjX3BNeTc0eFMzc2RfMDNVbDB5Z3pMQWFETzBjOXBMdk9kN1JXeHhSQjFQc0xHbmJodEhKdmRTaVYtY2dlc3Q?oc=5",
+   "sprache": "de",
+   "typ": "amateur",
+   "feed": "Google News: Tennis Breitensport"
   },
   {
    "titel": "Mega-ATP-Bonus: Magische Marke für Zverev?",
@@ -672,16 +692,6 @@
    "feed": "Google News: Tennis Breitensport"
   },
   {
-   "titel": "Tennisclub Villefranchois: Trio erreicht Orange-Cup-Finale gegen Millau",
-   "quelle": "懂球帝",
-   "datum": "2026-12-09T16:19:00Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5oNkduWm1UQS1HTFF5THJzamw5b09abnZJMXJUNGw3c1ExZnByTG0tZERUNldFdmNEX3Q3V0JXazR3TDNubWtaMzltaDY0Nzg?oc=5",
-   "sprache": "de",
-   "typ": "amateur",
-   "feed": "Google News: Tennis Breitensport"
-  },
-  {
    "titel": "Raducanu set for Grand Slam return in Australia",
    "quelle": "BBC Sport",
    "datum": "2026-12-09T10:36:09Z",
@@ -810,16 +820,6 @@
    "sprache": "en",
    "typ": "profi",
    "feed": "The Guardian"
-  },
-  {
-   "titel": "'Best in world' Alcaraz stars for Spain as GB miss out on Davis Cup final",
-   "quelle": "BBC Sport",
-   "datum": "2026-11-28T14:43:43Z",
-   "anriss": "Carlos Alcaraz says playing in the Davis Cup final will be \"one of the most important days in my life\" after Spain beat Great Britain 2-0.",
-   "link": "https://www.bbc.co.uk/sport/tennis/articles/cr0jxq709ngxo?at_medium=RSS&at_campaign=rss",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "BBC Sport"
   },
   {
    "titel": "Sports quiz of the week: champions, finals, goals, arguments and animals",

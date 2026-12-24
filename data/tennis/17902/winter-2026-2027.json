@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T20:46:23+00:00",
+ "stand": "2026-12-24T06:58:12+00:00",
  "saison": "Winter 2026/2027",
  "verein": {
   "id": "17902",
@@ -211,7 +211,7 @@
    "gruppe": "Junioren U12 Klasse III Gr. 126",
    "bereich": "HAM Winter 2026/2027",
    "rang": "2",
-   "punkte": "4:0",
+   "punkte": "4:2",
    "tabelle": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/groupPage?championship=HAM+Winter+26%2F27&group=126",
    "anzahlSpiele": 5
   },
@@ -959,7 +959,7 @@
    ]
   },
   {
-   "id": null,
+   "id": "13056644",
    "datum": "2026-12-19",
    "zeit": "16:00",
    "halle": "",
@@ -976,11 +976,11 @@
     "adresse": null,
     "eigen": true
    },
-   "matchpunkte": "",
-   "saetze": "",
-   "spiele": "",
+   "matchpunkte": "6:0",
+   "saetze": "12:0",
+   "spiele": "75:31",
    "status": "",
-   "bericht": null,
+   "bericht": "https://hamburg.liga.nu/cgi-bin/WebObjects/nuLigaTENDE.woa/wa/meetingReport?meeting=13056644&federation=HAM&championship=HAM+Winter+26%2F27",
    "mannschaften": [
     "3733462"
    ]

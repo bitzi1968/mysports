@@ -1,32 +1,92 @@
 {
- "stand": "2026-12-23T22:34:27Z",
+ "stand": "2026-12-24T06:53:20Z",
  "eintraege": [
+  {
+   "titel": "Are female athletes being left behind in battle for brand power?",
+   "quelle": "BBC Sport",
+   "datum": "2026-12-24T06:15:01Z",
+   "anriss": "Just 16 of SportsPro's annual list of 50 most marketable athletes were women - BBC Sport looks at why that is and what can be done to close the gap.",
+   "link": "https://www.bbc.co.uk/sport/tennis/articles/c61k9lmw8m38o?at_medium=RSS&at_campaign=rss",
+   "sprache": "en",
+   "typ": "profi",
+   "feed": "BBC Sport"
+  },
+  {
+   "titel": "The 2026 sports time capsule: 20 stories we want to remember",
+   "quelle": "The Guardian",
+   "datum": "2026-12-24T06:00:55Z",
+   "anriss": "Fried chicken, stolen towels, bonfires and ice socks: We seal our time capsule with the best sporting tales of 2026. The summer’s defining slice of plastic. Sent off for a studs-up tackle in the …",
+   "link": "https://www.theguardian.com/sport/2026/dec/24/the-2026-sports-time-capsule-20-stories-we-want-to-remember",
+   "sprache": "en",
+   "typ": "profi",
+   "feed": "The Guardian"
+  },
+  {
+   "titel": "Iga Świątek erzählt, wie sie nach ihrem ersten Grand-Slam-Triumph nachts weinte",
+   "quelle": "Tennis World DE",
+   "datum": "2026-12-24T01:45:01Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQQmpNSzEtcUpuT3lPVVRVZFhHV25aOEE5TkJXeXZBUEdVTExtNXhRN3FjekZ2ZzUxUF9ETG05NWVhaUlRd3BRbDJSa1NGcGVaU0NHLWJoNFRrbFZ1UTNtdzB5bzlfZTJ0bnV3enZrMUcxVXRFYXRVbWRQNlZNa0FuQkdsOUVjclBQbmtwNnJXYXFYd19WSmhmck0yZ0EzSjhBTUFsWmlvY0dTQUZpelBKdF9CUHJ4NEExQ0hhanNMd0tyLTYtMXJ2MUNfLVhsQjNkelNrbFhmNl8tQQ?oc=5",
+   "sprache": "de",
+   "typ": "profi",
+   "feed": "Google News: Tennis"
+  },
+  {
+   "titel": "Paris Olympics doubles gold medalist Peers to retire from tennis after the Australian Open",
+   "quelle": "Yahoo Sports",
+   "datum": "2026-12-24T00:24:00Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPLW45OFZ2YWI1SnNaYkU4b1RHSHAtZElVLTlCVlE5SzZmSmtETGVlQVRkN0VtU1RRQ1NFdVo3UXkydVUybjZTR3FZc0xzNFc1QmpKelJvdmZDTGROOXJZZUttb0R2SHNhaHV3dE43R1VGSm5sRVJqWGpsTXJGYnVoZWFoR3duUTYyU0lnNEN5cEFhV3VwSUxj?oc=5",
+   "sprache": "en",
+   "typ": "profi",
+   "feed": "Google News: Tennis (EN)"
+  },
+  {
+   "titel": "She won the Australian Open despite being ranked 110th on the WTA circuit",
+   "quelle": "Yahoo Sports",
+   "datum": "2026-12-24T00:00:00Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVFNEbDBEa3VLOGtneVVSWkNWQ1FqVVh0WkpUNThHN0FRMXBzemJYb2JNZlNQZ2tTbHJHU1NjaXJmN3NZSFJBaURPVFIxWkdleUxXTG9MYkYxbENJNGozSlpPSDNiSVFRZ09uNl9iRzBXR3hhaGUyeVhQdDNLeFo5dHZmWjNteDJmTkV5Vm03VUY?oc=5",
+   "sprache": "en",
+   "typ": "profi",
+   "feed": "Google News: Tennis (EN)"
+  },
+  {
+   "titel": "Ballymena Lawn Tennis Club have a ball at celebration night!",
+   "quelle": "www.ballymenanow.co.uk",
+   "datum": "2026-12-23T22:50:00Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYjJoemZocVNMdGRfM1pES2VOcDNEUV9MRFNyamZhcTRDRVlKZWpEWkhrNGE5R0xJeVA2M3pjcm1SWHBPUTN6dHdEcUpGaW5vV0NYZVlnQU83MmF1RzJtcWtYaFFUT1RzSVBHXzVKVUpVcm9EY1V4TGo3WmJiaGpBUmhFNzFjZnVsdnFKcm1NX0hTdlhmUkY2UXlwVjVjaVVjcS01blJ3?oc=5",
+   "sprache": "en",
+   "typ": "amateur",
+   "feed": "Google News: Club Tennis (EN)"
+  },
+  {
+   "titel": "Pickleball offers hope for struggling outback tennis club",
+   "quelle": "ABC News & Headlines – Australian Broadcasting Corporation",
+   "datum": "2026-12-23T22:37:33Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOeW9CYnYzUTdOeEh6ZGRwQlVHN2tIOWU2WWV5eV9fUnAzUEs2R1MzVE02Yi1PUlZmeGtVb25Zd0pWVUVHTHVDV0l5ZnF3QXVhNUh6NFNDMUtabzNmWllOZEIyUklrbkFvNkNwdnM0Slc5MDZ4aUFPT2hiZ3NKSVUwWHBn?oc=5",
+   "sprache": "en",
+   "typ": "amateur",
+   "feed": "Google News: Club Tennis (EN)"
+  },
+  {
+   "titel": "MTEN Adds Juan Manuel La Serna to 2027 Roster",
+   "quelle": "BaylorBears.com",
+   "datum": "2026-12-23T21:48:41Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOdjZpT2dGT21XeC1TeE8wZmQ5VkdIV05FMmVpNHJkT0tkUUR0dEdGd3RpSm5yUVRvclVzZWk5R2VyWEV5ODFZdDJfUHlzMU5xYmZZWkMyRTFDcDNOSXN6TlMzMzhzS2YyZzRPeWE3ZDNLNXV0SWcwaGhFUDd5Y19wUURMUExnWUs0SG10S3ZXY0kyM0VTRXZmc0dRZ2t6Zw?oc=5",
+   "sprache": "en",
+   "typ": "profi",
+   "feed": "Google News: Tennis (EN)"
+  },
   {
    "titel": "Fonseca withdraws from Brisbane, provides update on recovery",
    "quelle": "ATP Tour",
    "datum": "2026-12-23T21:33:29Z",
    "anriss": "",
    "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NMXJoOG5fOHRST0NQZ3Y3ZG5QR0Q2Y0p6NTUxbWhrYWNDMmFBYjdSYTV6bkxvZDI0amdaUEUwVjZiVWc5dlRRSlVDYV9DbTFvdUNiX2tuS0FJNW1yWXBtaVZ3eHZXOElFcUE?oc=5",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "Google News: Tennis (EN)"
-  },
-  {
-   "titel": "Costa Rica Coffee Bowl J300, Traralgon J300 Acceptance Lists; World Tennis Junior Snapshot 2026",
-   "quelle": "ZooTennis",
-   "datum": "2026-12-23T21:06:27Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNVcwSS1DNGJzT0tUSUU3am41Y3RNQmR0TEdnYjRVT2VaRmRpR3hDR0JfQldCSXlCdTE3ZzM4QXNjLTVvejI5OE5nR1h1U3VvaFl0ZFRidDZ4VWd6MGlqZTJvb3dCazZjaFFxWW9scnpFdW4xWTQ3Z2FOYkZERUNLUEh0V2pOTkxmMGZwN1FWdVQ?oc=5",
-   "sprache": "en",
-   "typ": "amateur",
-   "feed": "Google News: Club Tennis (EN)"
-  },
-  {
-   "titel": "Australian tennis player/coach accepts 4-year doping ban",
-   "quelle": "Field Level Media",
-   "datum": "2026-12-23T19:32:21Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxONWhJR1dSNjFDUWRnaENPTzZSSVhkM3lBOElpa2syUXBqQzBJNjd2XzBxWEZFOF9nZ3J5U2d1ZHF5emQ5VURyNHlTa01oM2p1OVFyNDVuRXhTMUN4MHAzMkZkU3FZNENPV1huWFp5bVZNZk95ZHYtcmNkSEIwYkljNFdrSGhvQmFTVFFwb0Mwc0t5TkdxUFlzSk93?oc=5",
    "sprache": "en",
    "typ": "profi",
    "feed": "Google News: Tennis (EN)"
@@ -62,17 +122,7 @@
    "feed": "Google News: Tennis (EN)"
   },
   {
-   "titel": "2026 Shot of the Year: Alex Eala's crosscourt forehand winner",
-   "quelle": "WTA Tennis",
-   "datum": "2026-12-23T15:52:26Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQT21aZ1hCLWhWVG84M1VfSW9zTmhybkNIVEdORjZhTG80Wk00clJnTll2ZWo2UDBJY09qMXFyemVhRnBpOE9ZTGJIQWtpZDFTR04tX0RsbWdHcC1RY3NoUWJwYlRHVi1pa0dfaV9CUDUzUWZDVmFyOHVSV3JScUdSVXRvalpwRHU2dm12NmR5Z0lVTklEZlZBMkd1Z3B1T0tKOVE?oc=5",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "Google News: Tennis (EN)"
-  },
-  {
-   "titel": "Musetti und Ruud komplettieren das Teilnehmerfeld",
+   "titel": "Six Kings Slam: Lorenzo Musetti und Casper Ruud komplettieren das Teilnehmerfeld",
    "quelle": "tennisnet.com",
    "datum": "2026-12-23T15:50:00Z",
    "anriss": "",
@@ -92,16 +142,6 @@
    "feed": "Google News: Tennis (EN)"
   },
   {
-   "titel": "Australian tennis player and coach gets four-year ban for using and trafficking banned substances",
-   "quelle": "The New York Times",
-   "datum": "2026-12-23T15:01:31Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVjAxN3RnUnBzT3F6NzhsR2gwWVdtZFVCVG45VVBwX2FYMnFsVVZyX1dOQUI5WnNrV01xOVItYjdkT0VBcFA5YUU0Y21Tblg1OUVrOThhbHRfeUZqVU1na1Q0eEtiVzY1T29WMEViVGNqRC1EOXRSaUxFR3o5aUZWTWRPRGtfSnVDTnYwUlhPbXk?oc=5",
-   "sprache": "en",
-   "typ": "amateur",
-   "feed": "Google News: Club Tennis (EN)"
-  },
-  {
    "titel": "Spiel, Satz, Sieg über Barrieren",
    "quelle": "Fränkischer Tag",
    "datum": "2026-12-23T14:04:37Z",
@@ -110,16 +150,6 @@
    "sprache": "de",
    "typ": "amateur",
    "feed": "Google News: Tennis Breitensport"
-  },
-  {
-   "titel": "“Has To Be A Joke”; “Ragebait” – Fans Slam WTA After Alex Eala Wins Shot of the Year Award For ‘Mistimed’ Washington Moment",
-   "quelle": "Yahoo Sports",
-   "datum": "2026-12-23T13:51:00Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWFMzMVpfM1dOcWpFMGlyU3lhbUg0azhlRlNKU19vMU82MXlxejZoT05VOXUzNlJfTl9odlpkbEQxRk5YQ2hMSFM2cVZ6TnFGdDE4TllwT0MyUjZxYVBpbWx2OGNrVjhHUU9WNmN0bWhfZGYyWWRMT2JSUFdsOTQ5cE9TNFN6Smd6UHFF?oc=5",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "Google News: Tennis (EN)"
   },
   {
    "titel": "Woman's Hour",
@@ -152,16 +182,6 @@
    "feed": "Google News: Club Tennis (EN)"
   },
   {
-   "titel": "Alex Eala’s crosscourt forehand winner in Washington named WTA Shot of the Year",
-   "quelle": "Yahoo Sports",
-   "datum": "2026-12-23T09:00:07Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPYi1QNEZkUUExSVUzSXVMWjItQUJ5Q1N3ZmJFOVgtYjhpRTFEQkhaV0FIWEowNXBNVHJpYVdzdkFTWU5VRVp1M3h4R2l4a3VBOElFR0tvUEY5aVVWUlFmZnNzZUJ5VmdIdTZyUlRfVE84eV9JSXA2UmZBbUtkbVFaOWxoaFRIZUVZN29oaU1wRzYxQmQ5S3FV?oc=5",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "Google News: Tennis (EN)"
-  },
-  {
    "titel": "Santillan given record ban for doping offences",
    "quelle": "BBC Sport",
    "datum": "2026-12-23T07:40:33Z",
@@ -182,6 +202,16 @@
    "feed": "Google News: Tennis"
   },
   {
+   "titel": "Frust, Verlust, jetzt Aufbruchsstimmung: Tennisclub Greifenberg gibt nicht auf",
+   "quelle": "Augsburger Allgemeine",
+   "datum": "2026-12-23T04:57:23Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQbzB6X2RScEQwLTZYZUhPZmZUeGo3UDc3dUlkMmZCeGNoUHV0VnRpdEY0YXFJUVR6cXc3M2QxQXJsUEdoc3YwamlPODJ4NWVwVmNLQU9RZ21iVjh0SGhEUkFVNTU2eEtZa0htRTFvaThvUXZPUlF0SUsxWXVTaW0yYlN2VUNVQk9QUWJlcElrYVdNdE9icVV5b0ZYMDc5YVgwcDNkSk5CaXgwY2dPWGlpUlpZeE5RRWx2S05Cd1pCd0JMXzJDTXRPY05VNVEzZ2Z2RkRrVzln?oc=5",
+   "sprache": "de",
+   "typ": "amateur",
+   "feed": "Google News: Tennis Breitensport"
+  },
+  {
    "titel": "Campaigners consider taking fight against Wimbledon tennis expansion to Supreme Court",
    "quelle": "London Evening Standard",
    "datum": "2026-12-23T04:15:21Z",
@@ -200,16 +230,6 @@
    "sprache": "en",
    "typ": "profi",
    "feed": "The Guardian"
-  },
-  {
-   "titel": "Andy Roddick hält einen Kalender-Grand-Slam für Carlos Alcaraz für möglich",
-   "quelle": "Tennis World DE",
-   "datum": "2026-12-22T20:45:02Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQQjZwTmQ0NkU2OGJfYV9Xb2ltNklFaHBBMDFDOGpwUVYwcWJwVnczTEw5QWItRlFlMl96SXdVY3ZWVnpmNGxYNC1EMHVWQmtzV09wZVB0R3pfTU41Uk1GWXN3aF9kM3BIRHpSYWpBcGxyWTZiQ0NUZ2wzeG5DYTkwOUZYdEx4cG0zVEdmR2N4a2FPV0JyWXh2QVZhSElTRmhHYkI4N08weDBYNUJBZEFuOGYyT2VRNzg1aXBZR29wNU5zLXUxTGNpczdhUWhJRm5Ubnc?oc=5",
-   "sprache": "de",
-   "typ": "profi",
-   "feed": "Google News: Tennis"
   },
   {
    "titel": "By The Numbers: 2026 ATP Challenger season",
@@ -310,16 +330,6 @@
    "sprache": "en",
    "typ": "profi",
    "feed": "BBC Sport"
-  },
-  {
-   "titel": "Frust, Verlust, jetzt Aufbruchsstimmung: Tennisclub Greifenberg gibt nicht auf",
-   "quelle": "Augsburger Allgemeine",
-   "datum": "2026-12-22T04:57:26Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPLXhXWFdwd3plOHF5WHhwWkluS2l4SmJ3ei1jSE9BX3hHYWZOQjhvbE5SZjYtVlZIT1ZLTElpSlZiYVlfLVdNQ1hneTAzcVN1WXFmV1R3Rl9XXzNkdXdacDRWTkhYbVJRM2dhZW9PSWk0andRMDlKSTdRX2FXVTlETHVhdVpEdXQ1cjZBTzNma3Y1VVJGdUduMmhEVTZPT1pVNk9EMVV6QVA3bjdQWUhyV19KUHZwUjN2bUJPTjVFT1p2amFHbW1aeXd6Sm1OTWp2RS1sdVVR?oc=5",
-   "sprache": "de",
-   "typ": "amateur",
-   "feed": "Google News: Tennis Breitensport"
   },
   {
    "titel": "„Aktuell sind wir zahlungsunfähig“: Diesem Tennisclub droht nach einem Wasserschaden das Aus",
@@ -460,6 +470,16 @@
    "sprache": "en",
    "typ": "amateur",
    "feed": "Google News: Club Tennis (EN)"
+  },
+  {
+   "titel": "What were the best photos of 2026?",
+   "quelle": "ATP Tour",
+   "datum": "2026-12-21T01:22:14Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxS1cxYlFUQ2Y2TE1TcnZ6OWpvdVJmWnpackhESlAyd2JQVGk0dGRFd0lySlpUXzZwWnpzQ1hyeGVwX01OUVdWLXFmTUZlS2poaWVocWZTUmVSM0pWSmFHYg?oc=5",
+   "sprache": "en",
+   "typ": "profi",
+   "feed": "Google News: Tennis (EN)"
   },
   {
    "titel": "Grand-Slam-Sieger und Nummer eins: Wird Zverev „Sportler des Jahres“? Das spricht für und gegen den Tennisstar",
@@ -652,16 +672,6 @@
    "feed": "The Guardian"
   },
   {
-   "titel": "Weltverband kürt Zverev zum \"World Tennis Champion\" 2026",
-   "quelle": "NDR.de",
-   "datum": "2026-12-11T08:00:00Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNjU2SDFuVDBtdndORzJ6cjVBVjkzWEo4ZUcxSmhKMTBPUGczX1JqTmlTeHdobzdJdWp2b056WjkzUDRvT1dtbVRSYnJuYk11VnZBYnE3a1I1TnNXeGhTaFZuMXVKYktLOWphUzlydXdQUXBkRXBjbDNWak9OcEp6UTU5X3pyc2g3M0lGQ3luOHN4NWt3X3p0eExycy1Sd2NPV0tWREJteHd2QlU?oc=5",
-   "sprache": "de",
-   "typ": "amateur",
-   "feed": "Google News: Tennis Hamburg"
-  },
-  {
    "titel": "Lösung im Alkoholstreit scheitert an vier Worten: „Wir finden schon eine Lösung\"",
    "quelle": "Gießener Anzeiger",
    "datum": "2026-12-11T08:00:00Z",
@@ -680,16 +690,6 @@
    "sprache": "en",
    "typ": "profi",
    "feed": "BBC Sport"
-  },
-  {
-   "titel": "Tennis club smashes charity fundraising event",
-   "quelle": "WarwickshireWorld",
-   "datum": "2026-12-10T15:24:00Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWEdvY2R4b0JqSmxkenM0WG9BUlBoQXR0MlBrLVFjdkRzbUFpZFNqeW1vUzAtS2RoeXNEbGVEdVctWGNIdDN3U1diQjZ1UDlBUDVfT1IxMDNMY3luMExwYVZETzVqYWgza2hCd2xUdWFtLTZRcVYxNGNMdkxfazZUbThEbl9adEhUVDJVTkFDd3BtNGRURElkMXlxYUQ3UXM?oc=5",
-   "sprache": "en",
-   "typ": "amateur",
-   "feed": "Google News: Club Tennis (EN)"
   },
   {
    "titel": "Gießen: Absurdes Theater um Alkohol-Streit im Tennisclub",
@@ -720,6 +720,16 @@
    "sprache": "de",
    "typ": "profi",
    "feed": "Google News: Tennis"
+  },
+  {
+   "titel": "Future of tennis club secured after padel fears",
+   "quelle": "BBC",
+   "datum": "2026-12-09T08:00:00Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhbWZ5LXMwSzF2SUx1LURrLUhjTVA4M3prenZTMkhqNVluS1NiSGo1U2FpSDBwUzZtODVHLVRDSHZRUGM2ZGxUR29xZmR4Vm9ZbzZJbWI3Rm5WUWc?oc=5",
+   "sprache": "en",
+   "typ": "amateur",
+   "feed": "Google News: Club Tennis (EN)"
   },
   {
    "titel": "Kyrgios denies Cash claims of misogynistic abuse",
@@ -777,16 +787,6 @@
    "datum": "2026-12-02T07:25:46Z",
    "anriss": "BBC Sport explores why a rising number of British women are heading to the US to play tennis in the college system.",
    "link": "https://www.bbc.co.uk/sport/tennis/articles/cq2e8x9mlyrro?at_medium=RSS&at_campaign=rss",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "BBC Sport"
-  },
-  {
-   "titel": "Shuker 'at ease' after calling time on career",
-   "quelle": "BBC Sport",
-   "datum": "2026-12-01T14:14:18Z",
-   "anriss": "Three-time Paralympic medallist Lucy Shuker says she feels \"at ease\" over her decision to retire from wheelchair tennis.",
-   "link": "https://www.bbc.co.uk/sport/tennis/articles/c6kgdkwnwk47o?at_medium=RSS&at_campaign=rss",
    "sprache": "en",
    "typ": "profi",
    "feed": "BBC Sport"
@@ -857,16 +857,6 @@
    "datum": "2026-11-26T15:57:07Z",
    "anriss": "Two-time champion faces four months out after surgery World No 2 last played in July at Wimbledon Organisers have confirmed that two-time Australian Open champion Jannik Sinner has been ruled out of …",
    "link": "https://www.theguardian.com/sport/2026/nov/26/jannik-sinner-ruled-out-australian-open-knee-injury",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "The Guardian"
-  },
-  {
-   "titel": "Jannik Sinner’s Australian Open appearance in doubt after knee surgery",
-   "quelle": "The Guardian",
-   "datum": "2026-11-24T18:36:11Z",
-   "anriss": "Wimbledon champion sidelined since winning title ‘We’ve tried everything to treat injury without surgery’ Jannik Sinner faces further time off the court after undergoing knee surgery. The former …",
-   "link": "https://www.theguardian.com/sport/2026/nov/24/jannik-sinners-australian-open-in-great-doubt-after-he-has-to-have-knee-surgery",
    "sprache": "en",
    "typ": "profi",
    "feed": "The Guardian"
@@ -992,11 +982,11 @@
    "feed": "Google News: Tennis Hamburg"
   },
   {
-   "titel": "Schnee in Hamburg: Diverse Tennishallen knicken ein, Feuerwehr muss helfen",
-   "quelle": "Hamburger Abendblatt",
-   "datum": "2026-01-08T08:00:00Z",
+   "titel": "Nächster Lehrgang im März: Das könnte dich als Schiedsrichter erwarten",
+   "quelle": "tennis.de",
+   "datum": "2026-01-21T09:17:16Z",
    "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQc0ozNU9oYmIxempOaElrMmZBSDVtUjNhWVhtRk5jYWhFeVRlelc0c3Jrb2RJZzZ3UjcxdmYyeUpzS1ktcVZKaTJxM0xTckNPbGZNcHdWWm44RmJjck5VREtBOHN0WnhtMEhlZ2d4ZFBYeVBtMmRycXpQZTl6Y09zUEE5RTk3OW5JT3lRSDU0TUYyM0cyYnJQVzRJMjhwZGN6TGJKVHBxZ2UtWEFIUUp3MmFseER0bDQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPWFRxTXRmSHF3dkE2LXQ2anJ1a3NsbERHaTExejR1UjJqMFl4Tmx1UWJDOEVPNG1oSFNfdnRvS3pqQmNtTUJEbi1QbHppSGxDV3ljemhtSEJJTWs1ajR2UWVYQU5oOXUxWXhnWS1ZbEpTUU1WWTJvcjNfamdTUjRpSmpfbHE3M1FROXB3ZjFhYXp3TUo1c3d5aTcwVlFpcERYd1RNX3R1cTBkT0NyMnZFYXhkbVVtMUNXSWc?oc=5",
    "sprache": "de",
    "typ": "amateur",
    "feed": "Google News: Tennis Hamburg"
@@ -1037,6 +1027,16 @@
    "datum": "2025-07-27T07:00:00Z",
    "anriss": "",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB6QzNCaFY5amtoclc1Xzk2ZDdkMnlhNG1iT1VMSHFGVlR5Z3d4UkJoSE8tQ2syT3RRSmFVNGk0NURvRHAzMERVUG9HTkJURzAwcVg5YnJOZGV1U3JHU2l0eWNHSQ?oc=5",
+   "sprache": "de",
+   "typ": "amateur",
+   "feed": "Google News: Tennis Hamburg"
+  },
+  {
+   "titel": "Tennis: Wie der Club an der Alster Talente aus dem Norden fördert",
+   "quelle": "Hamburger Abendblatt",
+   "datum": "2025-06-06T07:00:00Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPNE45QkI0VEEwREZ6a2RYQkU4ZEtMWVNQdjFqY0pVZXJ5LVVUdDFfTFpJVExYUzNKVmdWbDFmUGFBRUlKVkpuOEpSZ2piUmF5TUE1cmRnVjQwUS1EckdocENiSHJMZWtGR2JhNUhrNmZEdGlfeHhfQ01uMG5HcDBJTGUyTFJhTVdLemltVzBHY21UbDRQZlNiRGtQQklBUE1POEdYUm1FTlVQWlo3V0FIMWlybTA0c1V3MTZfSG94bGgxWmJ0R1pIUjNR?oc=5",
    "sprache": "de",
    "typ": "amateur",
    "feed": "Google News: Tennis Hamburg"

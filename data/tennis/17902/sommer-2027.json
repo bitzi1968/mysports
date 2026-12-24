@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-20T20:46:43+00:00",
+ "stand": "2026-12-24T06:58:31+00:00",
  "saison": "Sommer 2027",
  "verein": {
   "id": "17902",
@@ -22,8 +22,8 @@
    "anzahlSpiele": 0
   },
   {
-   "id": "3789035",
-   "name": "Herren 55",
+   "id": "3846020",
+   "name": "Herren 60",
    "format": null,
    "ligaKurz": "",
    "anzahlSpiele": 0
@@ -114,14 +114,7 @@
   },
   {
    "id": "3846740",
-   "name": "Herren 55 II",
-   "format": null,
-   "ligaKurz": "",
-   "anzahlSpiele": 0
-  },
-  {
-   "id": "3846020",
-   "name": "Herren 60",
+   "name": "Herren 55",
    "format": null,
    "ligaKurz": "",
    "anzahlSpiele": 0

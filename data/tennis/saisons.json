@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-27T20:29:11+00:00",
+ "stand": "2026-12-27T20:29:28+00:00",
  "aktuell": "Winter 2026/2027",
  "saisons": [
   {
@@ -8,12 +8,12 @@
    "vereine": {
     "17839": {
      "datei": "data/tennis/17839/sommer-2027.json",
-     "stand": "2026-12-26T20:28:27+00:00",
+     "stand": "2026-12-27T20:29:28+00:00",
      "name": "Uhlenhorster Hockey - Club e.V."
     },
     "17902": {
      "datei": "data/tennis/17902/sommer-2027.json",
-     "stand": "2026-12-26T20:28:20+00:00",
+     "stand": "2026-12-27T20:29:20+00:00",
      "name": "Klipper THC e.V."
     }
    },

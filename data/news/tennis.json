@@ -1,10 +1,10 @@
 {
- "stand": "2026-12-26T22:27:21Z",
+ "stand": "2026-12-27T06:44:08Z",
  "eintraege": [
   {
    "titel": "Elena Rybakina vs Aryna Sabalenka · Semifinal · The Six",
    "quelle": "Tennis.com",
-   "datum": "2026-12-26T21:32:49Z",
+   "datum": "2026-12-27T06:38:04Z",
    "anriss": "",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWTUzOFltcXlZem01eEhjNllicU91elNkRkM2YUFIU2JGMmJtS1FkTmhyaC1pWWFQeW1CMXNqbFk3bXp6S3NWWF90eDQwWnUwZ2lMU3duQ2gzOHpVRVNwV3hnZGZtbGtNazhwRmtxcURpTHJ2MXBFb0VSSmpTZEE3QUlJMUtWRkNrdWF0SkVteThDeHBfQmJmOWFuVS1qcmxTbTRsSHphaXhVUQ?oc=5",
    "sprache": "en",
@@ -12,21 +12,51 @@
    "feed": "Google News: Tennis (EN)"
   },
   {
+   "titel": "Julien Benneteau benennt das fehlende Puzzleteil für Arthur Fils’ Grand-Slam-Ambitionen",
+   "quelle": "Tennis World DE",
+   "datum": "2026-12-27T05:15:01Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQdjVLVWtsakpoMDEwcU9DQ0dXTjlVUXV4dHV4dUlzeTRQWWRHbHFUbGlnc1BsSGd0aGVJSUhoRy1QNVNMZF9zS3RRZm1Cb1JBYWNxUW5GZjVZR09TSkcwNU03eXdEY3NyT3I5bjZVZG4xMzViYXVFaXJnQms5eVVGTGRyMTdVQV9ZTXBDZFdOUWtrcEZEcXFJYXV0d3BMSmhmRnp1dENKNEx0VUFmZmpBUVJxRlRzenhESFFSVlptMEVUSHF3MXVjYzhRSDFJN0djYTh4WnZPYlFVRktrSnZnNkw5QmM?oc=5",
+   "sprache": "de",
+   "typ": "profi",
+   "feed": "Google News: Tennis"
+  },
+  {
+   "titel": "Tennis players take time to learn life-saving",
+   "quelle": "LincsOnline",
+   "datum": "2026-12-27T05:00:00Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNMGY5aUFCY3ZQcEFtaThsUVFJUDhqajcyYmFKWHJnakIyV2FZcTV0OVZSUVpYOE9mZ01ybXZDNjM4VWtOSGplMXpwb25UdHlSd1lVWFV6dXhoQ1N0M3d5ZE9MU05BY2VycWMtX3lCOGs5T0swUDJwUTY2c29pVk9ZLVlreXh0MEo5M293bGJEZGJmZ2piajJWUkhtN0lIeDQ?oc=5",
+   "sprache": "en",
+   "typ": "amateur",
+   "feed": "Google News: Club Tennis (EN)"
+  },
+  {
+   "titel": "Zhang Zhizhen erfährt im Internet, dass er die Australian Open verpasst",
+   "quelle": "www.kicker.ch",
+   "datum": "2026-12-26T20:46:46Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOakZDUm5tT3pZaXliWUlkQUxsZUVscXRVZW5uZGM5RE9YMWhHaTF4cmJCRWRhY3J1Q1lvcXBMTE5yWFlaQzB3NjJHbTl3dGhtbWl6eHloQ01NMFZpYWVadG5rb1d2dXFudVlmdzVJX1M2T0xtZDd5N0hEbGVTbkVYS0ZLdWxLblN0UVNZaWE2OWdMUWxZZlVqN09Jd0VWZUMzWVBOTmplSFI2Sy1UZkE?oc=5",
+   "sprache": "de",
+   "typ": "profi",
+   "feed": "Google News: Tennis"
+  },
+  {
+   "titel": "Six Kings Slam – Medvedev und Musetti als „KI-Opfer“",
+   "quelle": "tennisnet.com",
+   "datum": "2026-12-26T19:59:00Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQcDN0VmtYSjRhdnRjZkh6RWhXUVVrM0VnMXV6UmVZZmMxUDVMVDctZEU5U2tzLVI3elcwcTV0SXBvbEVOeTB3eGpFNHVBdTdpbmh1ZzJzWW5oWFhmX2lWNHgwS3czbnBHMFdPdnFBbXFxYjBlZlpxVlZzUzd1MUhNTXdYcTZlZw?oc=5",
+   "sprache": "de",
+   "typ": "profi",
+   "feed": "Google News: Tennis"
+  },
+  {
    "titel": "The Six prize money: Mirra Andreeva & Aryna Sabalenka’s potential winnings in Seoul",
    "quelle": "Tennis365",
    "datum": "2026-12-26T18:21:38Z",
    "anriss": "",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQa0tIRXJ1aDVhdXBCRVgtRkhrR3U0ZWktd2dxZHBQUUN5N3ZnQm1RYkNCVjZxQzFtaVlZSW1OUzc0NldzT1FyWTljajhyMXhBdkh4X1RoZ2NhbzQ5dmcwSl9oeUZZT3RzTENMRkkxQjlZTHQ3WklISlRUUUFveWg0NF9NYU03aDdzUUJRN2pibmRLc0ZuX3A1VEdWSlJ5UDRQSlUzdW81YlpIdmh6YTczSEhUZGNmRWc?oc=5",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "Google News: Tennis (EN)"
-  },
-  {
-   "titel": "How ATP and WTA top 10s at the end of 2026 compare to how they looked in 2025",
-   "quelle": "Yahoo Sports",
-   "datum": "2026-12-26T18:00:00Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYXF4a3VJbjFsdGZtSURGTzNQdFg5dXdaNmo3SVhsNU5KZ3RpY2RvVnJuRUoyNmZjWW05Mkk5RUhrTG5XN3lGX1h1SXdKQTA4OEZoYUEwRVcyelhyTnFMejR5M0ZSb0Z4N0JITEFucjBIZlZZdEFQQkdmbGhXeDRNQg?oc=5",
    "sprache": "en",
    "typ": "profi",
    "feed": "Google News: Tennis (EN)"
@@ -50,26 +80,6 @@
    "sprache": "en",
    "typ": "profi",
    "feed": "Google News: Tennis (EN)"
-  },
-  {
-   "titel": "Mischa Zverev: „Haben die Ziele durch Qualitäten als Mannschaft erreicht“",
-   "quelle": "tennisnet.com",
-   "datum": "2026-12-26T15:27:00Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN1hRX3NUYUZoZVFEaEZDeFhrMHUxTTl1dXQ0WW1MdVB2Yl8xN0dRQVRiNENDTWVtaUoyU0EzQTJaaTlzaDdMX0pSTFpod3NYbzZpNDc2S0RQN2VaS1Njdm9XeHpaVmtJNzZRQzV5VnRuVlhkOHB5OHByV1JFS00zdWZqUG4wWllJZ1pmXy1ab3JIaC0tYmxxWVlJSDRQLS1xVDJoTw?oc=5",
-   "sprache": "de",
-   "typ": "profi",
-   "feed": "Google News: Tennis"
-  },
-  {
-   "titel": "Fermanagh sport in July: Tennis titles and a final spot",
-   "quelle": "The Impartial Reporter",
-   "datum": "2026-12-26T14:51:47Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUzVtaFJaTlloaUxWM0hqd19hSm5oTnpnckdlUkJ5ZVpreXY1M0pvbGIxeXg2SlprMVhrRWNvdUpkcnJVREFpY2oxZzR0SHFEZDdjZzVFd0U0LWdpanJMeXU1aFNvbTdmbkZCc29kdGJRcUNXSFVZNDNlcUNPTGtUTk0zLTlzbERoeXBzZzBKLXA4U2k0VERsNHRqaw?oc=5",
-   "sprache": "en",
-   "typ": "amateur",
-   "feed": "Google News: Club Tennis (EN)"
   },
   {
    "titel": "Australian Open: Tennisprofi Zhang Zhizhen verpasst Grand Slam wegen Anmeldepanne",
@@ -103,10 +113,10 @@
   },
   {
    "titel": "Anmeldefrist versäumt: Tennis-Profi verpasst Australian Open",
-   "quelle": "https://www.kicker.ch/",
-   "datum": "2026-12-26T13:39:49Z",
+   "quelle": "Onetz",
+   "datum": "2026-12-26T13:19:33Z",
    "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVV9xQ0RoVXZBaHQ3MURpWHRqT1BHTW9OODc0VmdrVk1kd2dZYV9lWEpNcWZkd3lSa19vWlhPMWdoVjZBelJhNU9kc1J6ajFCd0N4NjJzU3Z2d1A4akZGSmxnRllLNEhDOERDZjRsR2g0WjR6TjA2RVRwZ2VJM1hIOFgwMDU4WFVRWkxWM0otUzNaNXd1MkhKWWFGdmk4em8?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNU1yM1pxRjh5R21RSk9rS2xMQmRHNldfZDgtdjBjM3J4QWlzMWVVMFFqM0Z2MEVFZmh6R0NfZG1GeFpKTllwNGFNUGsybnhZRGhQY3BMWWxwVTE1SkdUTjFTUV9BZy1Kck1HMF9oQjVXYUdIN2oyZl9XZ1VpQnp3S2pVQTRyY3BuVDBmTnJRMDZ3bFo5QXl1ZWI2aERZMVN6aXBneQ?oc=5",
    "sprache": "de",
    "typ": "profi",
    "feed": "Google News: Tennis"
@@ -142,16 +152,6 @@
    "feed": "Google News: Tennis (EN)"
   },
   {
-   "titel": "Aryna Sabalenka vs Mirra Andreeva · Final · The Six",
-   "quelle": "Tennis.com",
-   "datum": "2026-12-26T11:37:52Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZzFyeDdnTDJ0VUJiemNLSGYwMHFKTmM0UDRxdkdWUVczRmwzRGQzNU8xSlJRV1lCeU9rbmFxaE01Y0wtTmlIOEtYSFA2VjVQbllhbnpULTFoNHhoTDZJTlNiWmk3QzZFUHdMc3I5clBPMTRNNXlFd1Jkb01rNGUwREhDOEFfMEEtSFhsZ2I2bDBvbHhmTDRBeFY5U253RXhhcThadDRid0ZPUQ?oc=5",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "Google News: Tennis (EN)"
-  },
-  {
    "titel": "Der Vollendete mit dem Image-Problem - Zverevs besonderes Jahr 2026",
    "quelle": "NDR.de",
    "datum": "2026-12-26T11:07:00Z",
@@ -182,16 +182,6 @@
    "feed": "Google News: Tennis"
   },
   {
-   "titel": "How the ATP rankings would look if only Grand Slams counted with Novak Djokovic and British player in the top 10",
-   "quelle": "Yahoo Sports",
-   "datum": "2026-12-26T08:00:00Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSkNGRmpCa3NIbU9jWU4xTjRla3ljcDdERVRKaUdSbDMxSHFtSnlETmliT3lnNUR0MUVhWFVaWVJwVjVtUTY4M0ZOWDNzMnYxZld0bVlEcUdEWEZNRUdiUjJ0czdPQnRMZXlkYkN5UDFqaGtldXhnR3FPR1RXTmRtQjhvbkEtVjlGZUIyaw?oc=5",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "Google News: Tennis (EN)"
-  },
-  {
    "titel": "Alexander Zverev: Luxus-Turnier statt Weihnachten",
    "quelle": "SPORT1",
    "datum": "2026-12-26T07:17:00Z",
@@ -212,16 +202,6 @@
    "feed": "Google News: Tennis"
   },
   {
-   "titel": "Alex Eala raises bar for Philippine tennis with historic 2026 season",
-   "quelle": "ESPN",
-   "datum": "2026-12-25T22:04:57Z",
-   "anriss": "The past year has seen Alex Eala earn her place among the world's best tennis players. What will 2027 hold?",
-   "link": "https://www.espn.com/espn/story/_/id/50815859/philippine-sports-year-review-alex-eala-2026",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "ESPN"
-  },
-  {
    "titel": "“That’s Actually Ridiculous… Massive Fumble”: Tennis Fans Shocked After ATP Star’s Agent Reportedly Misses Australian Open Entry Deadline",
    "quelle": "Yahoo Sports",
    "datum": "2026-12-25T21:06:54Z",
@@ -230,6 +210,16 @@
    "sprache": "en",
    "typ": "profi",
    "feed": "Google News: Tennis (EN)"
+  },
+  {
+   "titel": "Spiel, Satz, Sieg über Barrieren",
+   "quelle": "Fränkischer Tag",
+   "datum": "2026-12-25T20:03:37Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPY2wtMllELWtQWnFlank5U3JrZHdkazNBWjc0a1c5VHdCemFyWldGZTBUZ052anA3ZmNoakhhaVZjQzAwR25NNHVjSC1jbkJSNXQtdmZWQlZEcUNrUjBxYVMzd25LeTZUOGZVLVdQaG5CaWZybzRJUEJfc0ZLRmdYbEJjQ1hFLUg5ekJOakZHeXZCZHhCUDM4LTFQQzRZc1VURTdxemVsUHVwRXJJZlZ6OEtPcEFmblM1M0ZvY1pKYlR4MjZZLVBEbDRjQWJ5VTZrZXZNWHBNZDE?oc=5",
+   "sprache": "de",
+   "typ": "amateur",
+   "feed": "Google News: Tennis Breitensport"
   },
   {
    "titel": "Penzance Tennis Club’s Christmas foodbank drive fills a court",
@@ -252,26 +242,6 @@
    "feed": "Google News: Club Tennis (EN)"
   },
   {
-   "titel": "Andy Roddick erklärt, warum Carlos Alcaraz den Grand Slam im Kalenderjahr gewinnen könnte",
-   "quelle": "Tennis World DE",
-   "datum": "2026-12-25T14:15:01Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNZmpKNkpyNGxFXzFOOHBKQkFBWXFjWXpGaUgzcDQ3QThNcGxyanlFZ3cxTDFvOVVYNi12RmlaUkM0SmMtcHF6VURHOFlGbC1wTzhVTS1adWxaazM3N3VPQzJwVV9VZmpFbHJfbFBaRzAzM3FvVTY0YVZzSC1NVGw2SUdSZmRrZmF1UEhGQ0JfdndWa3QxT0xKSHhWaFQxYUMtWlZZU2ZMUnhYWmFDREREcjBERDZ1al9TYVRiWktVa1d3MDBGVmNZU3NOUEl2TVRUcjlDdGl4ZzRmT3cxXzAwblNrUEhWOFV5Vmc?oc=5",
-   "sprache": "de",
-   "typ": "profi",
-   "feed": "Google News: Tennis"
-  },
-  {
-   "titel": "Six Kings Slam: Sorgen und Geld: Zverev beendet Tennis-Jahr mit Showevent",
-   "quelle": "STERN.de",
-   "datum": "2026-12-25T12:11:16Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM3A1LWZvMHVFdGtRemltRnBSMUw0ak8tUmRQb0xQVV83UjhPQjFNcmJnem9DY1R1a2hobFd6ZEdFaTRPSDVKV2xBQTNCeVduU3MyaDRwSHE1RWRRRVNpUkJXUk9FcmdqV25jRHJKS2NWc29uaTlXM0JLNDBpclJ6LXdwU0dMWFh3eGRmQTViU3NyRC02UzdzR2ZTTk1JOU1hX0ZhSXRPZG1LUVRmblp6YXNHQk0?oc=5",
-   "sprache": "de",
-   "typ": "profi",
-   "feed": "Google News: Tennis"
-  },
-  {
    "titel": "Alexander Zverev bei Six Kings Slam in Saudi-Arabien: Tennis-Jahr endet",
    "quelle": "FAZ",
    "datum": "2026-12-25T11:39:05Z",
@@ -292,6 +262,16 @@
    "feed": "Google News: Club Tennis (EN)"
   },
   {
+   "titel": "The Six in Incheon: Rybakina, Sabalenka and Swiatek Headline South Korea’s Christmas Exhibition- Schedule and How to Watch",
+   "quelle": "Yahoo Sports",
+   "datum": "2026-12-24T22:56:27Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNWEdQOWJ0aUo0bUl4aXhxWUdLUUt5eEpmTkJkbkNqdWpJQ1F0Qzk5T2xHWVBxWGY5bU8tNHhLNWh0S3RiZ2pwUlFJVGQycmNiLXF0d19FZ2UwNXZJbF9DRzJrak12cUV0UzYySXByamxWUTBmVFRVNTlaLWZ4d29KaUNNUUpJTE83cU5vSHExamRFTkZqTjNzMXFR?oc=5",
+   "sprache": "en",
+   "typ": "profi",
+   "feed": "Google News: Tennis (EN)"
+  },
+  {
    "titel": "Jack Draper to miss Australian Open as he continues recovery from arm injury",
    "quelle": "The Guardian",
    "datum": "2026-12-24T20:45:53Z",
@@ -300,16 +280,6 @@
    "sprache": "en",
    "typ": "profi",
    "feed": "The Guardian"
-  },
-  {
-   "titel": "Draper out of Australian Open, to miss fifth grand slam in a row",
-   "quelle": "ESPN",
-   "datum": "2026-12-24T18:44:48Z",
-   "anriss": "Jack Draper will miss a fifth grand slam tournament in a row after deciding not to compete in the Australian Open.",
-   "link": "https://www.espn.com/tennis/story/_/id/50874497/jack-draper-australian-open-injury-grand-slam",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "ESPN"
   },
   {
    "titel": "Draper will not make injury comeback in Australia",
@@ -382,16 +352,6 @@
    "feed": "The Guardian"
   },
   {
-   "titel": "Paris Olympics doubles gold medalist Peers to retire after Aussie Open",
-   "quelle": "ESPN",
-   "datum": "2026-12-24T01:41:07Z",
-   "anriss": "Olympic doubles gold medalist John Peers said he plans to retire following the Australian Open after making one last attempt to add to his four Grand Slam doubles tennis titles.",
-   "link": "https://www.espn.com/tennis/story/_/id/50870172/john-peers-paris-olympics-doubles-gold-medalist-retire",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "ESPN"
-  },
-  {
    "titel": "Ballymena Lawn Tennis Club have a ball at celebration night!",
    "quelle": "www.ballymenanow.co.uk",
    "datum": "2026-12-23T22:50:00Z",
@@ -400,6 +360,16 @@
    "sprache": "en",
    "typ": "amateur",
    "feed": "Google News: Club Tennis (EN)"
+  },
+  {
+   "titel": "Fonseca withdraws from Brisbane, provides update on recovery",
+   "quelle": "ATP Tour",
+   "datum": "2026-12-23T21:33:29Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NMXJoOG5fOHRST0NQZ3Y3ZG5QR0Q2Y0p6NTUxbWhrYWNDMmFBYjdSYTV6bkxvZDI0amdaUEUwVjZiVWc5dlRRSlVDYV9DbTFvdUNiX2tuS0FJNW1yWXBtaVZ3eHZXOElFcUE?oc=5",
+   "sprache": "en",
+   "typ": "profi",
+   "feed": "Google News: Tennis (EN)"
   },
   {
    "titel": "Wawrinka, Goffin hang up racquets: Best of 2026 Retirements",
@@ -430,16 +400,6 @@
    "sprache": "en",
    "typ": "profi",
    "feed": "Google News: Tennis (EN)"
-  },
-  {
-   "titel": "Spiel, Satz, Sieg über Barrieren",
-   "quelle": "Fränkischer Tag",
-   "datum": "2026-12-23T14:04:37Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPY2wtMllELWtQWnFlank5U3JrZHdkazNBWjc0a1c5VHdCemFyWldGZTBUZ052anA3ZmNoakhhaVZjQzAwR25NNHVjSC1jbkJSNXQtdmZWQlZEcUNrUjBxYVMzd25LeTZUOGZVLVdQaG5CaWZybzRJUEJfc0ZLRmdYbEJjQ1hFLUg5ekJOakZHeXZCZHhCUDM4LTFQQzRZc1VURTdxemVsUHVwRXJJZlZ6OEtPcEFmblM1M0ZvY1pKYlR4MjZZLVBEbDRjQWJ5VTZrZXZNWHBNZDE?oc=5",
-   "sprache": "de",
-   "typ": "amateur",
-   "feed": "Google News: Tennis Breitensport"
   },
   {
    "titel": "Woman's Hour",
@@ -490,16 +450,6 @@
    "sprache": "en",
    "typ": "profi",
    "feed": "The Guardian"
-  },
-  {
-   "titel": "Santillan banned 7 years for doping, providing false medical evidence",
-   "quelle": "ESPN",
-   "datum": "2026-12-22T15:57:51Z",
-   "anriss": "Japanese tennis player Akira Santillan has been banned for seven years after admitting to using a banned substance and providing false medical evidence.",
-   "link": "https://www.espn.com/tennis/story/_/id/50858547/santillan-banned-7-years-doping-false-medical-evidence",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "ESPN"
   },
   {
    "titel": "Trotman succeeds Smith as GB's Davis Cup captain",
@@ -572,16 +522,6 @@
    "feed": "BBC Sport"
   },
   {
-   "titel": "U.S. to host Billie Jean King Cup final 8 starting in 2027",
-   "quelle": "ESPN",
-   "datum": "2026-12-21T13:56:49Z",
-   "anriss": "Under a new multiyear deal, the U.S. has been selected to host the Billie Jean King Cup final eight tournament starting in 2027. A host city will be announced early next year.",
-   "link": "https://www.espn.com/tennis/story/_/id/50848146/us-host-billie-jean-king-cup-final-8-starting-2027",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "ESPN"
-  },
-  {
    "titel": "Wimbledon expansion plans survive legal challenge",
    "quelle": "BBC Sport",
    "datum": "2026-12-21T13:16:04Z",
@@ -590,6 +530,16 @@
    "sprache": "en",
    "typ": "profi",
    "feed": "BBC Sport"
+  },
+  {
+   "titel": "Wimbledon tennis site expansion: Plans to go ahead despite appeal",
+   "quelle": "BBC",
+   "datum": "2026-12-21T13:16:04Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5SNGFKZ3FZVlZ2NXJoZGhPQm90Q1RxM1FXT2JKNDg1WFI3NDRqZndoV2E2VWt1dmV4LV9uYlpFMzItZXNtOWVPaV9qU3BlTU5RSmZ3c2RGdGduTFU?oc=5",
+   "sprache": "en",
+   "typ": "amateur",
+   "feed": "Google News: Club Tennis (EN)"
   },
   {
    "titel": "The Protect College Sports Act protects just about everyone except the athletes",
@@ -622,16 +572,6 @@
    "feed": "The Guardian"
   },
   {
-   "titel": "Federer reunites with retiring Wawrinka for winning send-off in Geneva",
-   "quelle": "ESPN",
-   "datum": "2026-12-19T23:29:15Z",
-   "anriss": "Roger Federer and Stan Wawrinka, who won Olympic gold together in 2008, beat Andy Murray and Gael Monfils 6-3, 6-2 in Wawrinka's farewell exhibition in Geneva.",
-   "link": "https://www.espn.com/tennis/story/_/id/50831531/roger-federer-stan-wawrinka-team-one-last-doubles-win",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "ESPN"
-  },
-  {
    "titel": "Wimbledon champion Marketa Vondrousova barred from Australian Open as a fan",
    "quelle": "The Guardian",
    "datum": "2026-12-17T23:15:41Z",
@@ -660,16 +600,6 @@
    "sprache": "de",
    "typ": "amateur",
    "feed": "Google News: Tennis Breitensport"
-  },
-  {
-   "titel": "Former Croatian tennis CEO banned 18 years for giving corrupt wild cards",
-   "quelle": "ESPN",
-   "datum": "2026-12-16T12:06:24Z",
-   "anriss": "A former chief executive of the Croatian tennis association has been banned for 18 years for allocating wild cards that facilitated corruption at a tournament, the sport's investigators said …",
-   "link": "https://www.espn.com/tennis/story/_/id/50797679/ex-croatian-tennis-ceo-banned-18-years-corrupt-wild-cards",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "ESPN"
   },
   {
    "titel": "Former tennis chief banned for 18 years for match-fixing",
@@ -732,16 +662,6 @@
    "feed": "The Guardian"
   },
   {
-   "titel": "Cruz Hewitt, son of Lleyton, gets Australian Open wild card",
-   "quelle": "ESPN",
-   "datum": "2026-12-14T21:35:31Z",
-   "anriss": "Cruz Hewitt, the 18-year-old son of former Australian tennis star Lleyton Hewitt, has been granted a wild card entry in January's Australian Open.",
-   "link": "https://www.espn.com/tennis/story/_/id/50783107/cruz-hewitt-son-lleyton-gets-australian-open-wild-card",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "ESPN"
-  },
-  {
    "titel": "US sports leagues are pushing gambling addiction on the public and their own athletes | Howard Bryant",
    "quelle": "The Guardian",
    "datum": "2026-12-14T10:00:30Z",
@@ -760,6 +680,16 @@
    "sprache": "de",
    "typ": "amateur",
    "feed": "Google News: Tennis Breitensport"
+  },
+  {
+   "titel": "World Tennis honors Rybakina, Siniakova and Townsend, Sun for 2026 success",
+   "quelle": "WTA Tennis",
+   "datum": "2026-12-13T08:00:00Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcWRhekNvR0VIRThaZFpjR2ptYXN6ZDBqNjM3djgzLW1VWV8wdHAwejMtajVNdjZfdXJnVW1YS0Z4cGZTUUQ5OFFpRmJGMEFrSzJ2b3FmYmVoWkxHUnAzRS1ZSHVVdEFmRmdpdm9XcVZkcWdIaE5Kd3lNYjkzWHVWUnVWbnpRRjkzdVhwMEpyeXlhMFhwYWVUU1NKMEphQ2hEbk5nLTU4U2M2UUtFRC1VNg?oc=5",
+   "sprache": "en",
+   "typ": "profi",
+   "feed": "Google News: Tennis (EN)"
   },
   {
    "titel": "LGBT Pride, Participation and Tennis: Building Belonging in Caerphilly",
@@ -782,16 +712,6 @@
    "feed": "The Guardian"
   },
   {
-   "titel": "Top-ranked players Zverev, Rybakina named World Tennis champions of the year",
-   "quelle": "ESPN",
-   "datum": "2026-12-11T11:10:31Z",
-   "anriss": "Top-ranked Alexander Zverev and fellow No. 1 Elena Rybakina were named World Tennis champions of the year on Friday.",
-   "link": "https://www.espn.com/tennis/story/_/id/50750844/zverev-rybakina-named-world-tennis-champions-year",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "ESPN"
-  },
-  {
    "titel": "Lösung im Alkoholstreit scheitert an vier Worten: „Wir finden schon eine Lösung\"",
    "quelle": "Gießener Anzeiger",
    "datum": "2026-12-11T08:00:00Z",
@@ -800,16 +720,6 @@
    "sprache": "de",
    "typ": "amateur",
    "feed": "Google News: Tennis Breitensport"
-  },
-  {
-   "titel": "Frances Tiafoe to face Tommy Paul in California pickleball tournament",
-   "quelle": "ESPN",
-   "datum": "2026-12-10T16:54:35Z",
-   "anriss": "Frances Tiafoe will take on tennis rival Tommy Paul in a pickleball tournament March 1 in Southern California.",
-   "link": "https://www.espn.com/tennis/story/_/id/50741636/frances-tiafoe-face-tommy-paul-pickleball-tournament",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "ESPN"
   },
   {
    "titel": "'Sad day for tennis' - GB's Patten on men's doubles cuts",
@@ -832,26 +742,6 @@
    "feed": "Google News: Tennis Breitensport"
   },
   {
-   "titel": "Keys, amid break from tennis, opts to sit out Australian Open",
-   "quelle": "ESPN",
-   "datum": "2026-12-10T00:04:34Z",
-   "anriss": "Madison Keys, amid a break from tennis, confirmed that she won't be competing in the 2027 Australian Open.",
-   "link": "https://www.espn.com/tennis/story/_/id/50736050/madison-keys-confirms-play-australian-open",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "ESPN"
-  },
-  {
-   "titel": "ATP Tour cuts doubles prize money, reduces field sizes at tournaments",
-   "quelle": "ESPN",
-   "datum": "2026-12-09T21:38:25Z",
-   "anriss": "Long-feared cuts in prize money and tournament sizes for doubles players were made official by the men's tennis tour on Wednesday.",
-   "link": "https://www.espn.com/tennis/story/_/id/50734863/atp-tour-cuts-doubles-prize-money-reduces-field-sizes-masters-1000-events",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "ESPN"
-  },
-  {
    "titel": "400 Mitglieder, aber Asbest im Dach – Eutiner Tennisclub wirbt für Sanierung seiner Halle",
    "quelle": "Lübecker Nachrichten",
    "datum": "2026-12-09T16:32:48Z",
@@ -872,24 +762,14 @@
    "feed": "BBC Sport"
   },
   {
-   "titel": "Future of tennis club secured after padel fears",
-   "quelle": "BBC",
-   "datum": "2026-12-09T08:00:00Z",
+   "titel": "Mixed results For Melton Mowbray Tennis Club Juniors",
+   "quelle": "Melton Times",
+   "datum": "2026-12-08T12:10:00Z",
    "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBhbWZ5LXMwSzF2SUx1LURrLUhjTVA4M3prenZTMkhqNVluS1NiSGo1U2FpSDBwUzZtODVHLVRDSHZRUGM2ZGxUR29xZmR4Vm9ZbzZJbWI3Rm5WUWc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTVZZN2RfUUFBZjNKc013Q3ZwMzZHTW5VdF84MUx4ZWdaQS1NcXBUWEhCQ3ZOd2JxOHIxVFVxZnhGRVBfcXpjTm1HWkVVMEdVcTV5bS14MjVydW1QbzJ1c0FYdkpVSWVhMmVqSWVPVGozeXhJZGsyUzRwcjNiUERxSi1xR0FpWVoxY3FUc0tKSDVRa0I3M1hiSlNQZG41SnU4MTdr?oc=5",
    "sprache": "en",
    "typ": "amateur",
    "feed": "Google News: Club Tennis (EN)"
-  },
-  {
-   "titel": "Zverev, Alcaraz, Djokovic among Australian Open entries; no Sinner",
-   "quelle": "ESPN",
-   "datum": "2026-12-09T01:41:10Z",
-   "anriss": "Tennis Australia said Wednesday that 99 of the world's top 100 men and 97 of the top 100 women are set to compete at the Australian Open at Melbourne Park in January.",
-   "link": "https://www.espn.com/tennis/story/_/id/50726685/australian-open-releases-entry-list-men-women-singles",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "ESPN"
   },
   {
    "titel": "Kyrgios denies Cash claims of misogynistic abuse",
@@ -962,16 +842,6 @@
    "feed": "BBC Sport"
   },
   {
-   "titel": "Ali Named Tayside’s Most Promising Tennis Junior for 2026",
-   "quelle": "Strathallan School",
-   "datum": "2026-11-30T08:00:00Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQY2pJRmdWLUtibmlSb3hhcDl3UXdSOEpIWXBqNXRGaHd2NjNYTG5MSmlQeWVyMnNaT19kc0l3X2JJMzZFRGJKUVNJb21iekRMQWtXUEIydE0xM1ZacVR0V0piSDdwTGgzcXhNclVnU2xsMXl0MmpPLVctWU5teFNwemlkY21yZDZ4cHdYdnNLaXluZURzRjJjTkZSUXVPUzJEdzJSOQ?oc=5",
-   "sprache": "en",
-   "typ": "amateur",
-   "feed": "Google News: Club Tennis (EN)"
-  },
-  {
    "titel": "'For my nation and my friends' - Musetti leads Italy to fourth straight Davis Cup",
    "quelle": "BBC Sport",
    "datum": "2026-11-29T23:53:23Z",
@@ -990,26 +860,6 @@
    "sprache": "en",
    "typ": "profi",
    "feed": "The Guardian"
-  },
-  {
-   "titel": "The best tennis players of 2026: Zverev, Rybakina and many more",
-   "quelle": "ESPN",
-   "datum": "2026-11-23T22:53:18Z",
-   "anriss": "As the 2026 tennis season comes to a close, we name the top players and moments of the year.",
-   "link": "https://www.espn.com/tennis/story/_/id/50574609/zverev-rybakina-alcaraz-andreeva-top-tennis-players-2026",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "ESPN"
-  },
-  {
-   "titel": "FAQ: Why Zverev's rise to world No. 1 provokes mixed feelings",
-   "quelle": "ESPN",
-   "datum": "2026-11-18T18:11:18Z",
-   "anriss": "Alexander Zverev's climb to No. 1 presents a complicated scenario for fans, sponsors and media due to his history of domestic violence allegations.",
-   "link": "https://www.espn.com/tennis/story/_/id/50354131/alexander-sasha-zverev-world-no-1-ranking-domestic-abuse-charges",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "ESPN"
   },
   {
    "titel": "Großbrand in Wedel: Tennisclub sagt Saison ab, Baumarkt bleibt zu",
@@ -1067,6 +917,16 @@
    "datum": "2026-07-30T07:00:00Z",
    "anriss": "",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTmI0aUk2Z3JVSFhxWGVwTW5Ec0M0aVlFQUlfTnRsNHVzSEdWWldock02YnZhSUJtcFI3em1uaUlKSzFGUGJ4TS1WX1F0NTdsVEltZG8wNzhlVUV0bVpENUxUeVE2WGVwNmc1bk03cjhSVko2Vk53aTQ2VjJzb3RZV0NhX0VaVVpDQW9DdkJXY2syLUJ5OFVnbFZPVTdmY3pZcC0wOEJFNVJnb2dlZHFZWA?oc=5",
+   "sprache": "de",
+   "typ": "amateur",
+   "feed": "Google News: Tennis Hamburg"
+  },
+  {
+   "titel": "UHC-Vorstand über Zverev: „Er wurde quasi auf dem Tennisplatz geboren“",
+   "quelle": "Hamburger Abendblatt",
+   "datum": "2026-06-17T07:00:00Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOc2ZZNXpoZkVHTV93czc3YzhoUmphSjN3UDI2cEVNMnRlc3kxc2R0cVBWdUF6cFdCeXlGeS1nOVBTd3M3Q2hBVC1RbGFvSWJJNHRXQzB0RERDazNtbWRCazZfM0hxeFZERnNpV01pbFRsSkNycGNSbHQzSkxsZUlObWlESQ?oc=5",
    "sprache": "de",
    "typ": "amateur",
    "feed": "Google News: Tennis Hamburg"
@@ -1167,16 +1027,6 @@
    "datum": "2025-11-06T08:00:00Z",
    "anriss": "",
    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNS1Q1aTRiY0EzaUljLXZMaWl1eE5TSU0wN3BUOGdNN1pmUGtVWGJBa25oTDZBUlFzcXliNXJtaVY2M3ZPZWo1azlUWkk3QkY1SnBybTlCd0hERTYzUzZCZzJLT2ctekNrRjdZQjBDelItT2pXeDJUM29RNjh5LVM0VGJYRUlOZVZSUG5naGJuX2hELVNmQi1fbzdIUWthckJBQXR1aExhVmlWUGV6REcyUEpmV2t2NW5FcmZsMDktOGpyUE1qSjV6Rkl6Qk1heG9zaFZDLXBUVjNTTEdYSlN5M0hQUUp3aXZxNXB2aXhRTmRsRV9uSXhlV0lfOEEwUQ?oc=5",
-   "sprache": "de",
-   "typ": "amateur",
-   "feed": "Google News: Tennis Hamburg"
-  },
-  {
-   "titel": "Hamburg-Veranstalter Björn Kroll: \"Es ist hier einiges im Umbruch\"",
-   "quelle": "tennisnet.com",
-   "datum": "2025-10-26T07:00:00Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQcloxNHNHUkF2ckxkUlV4elpzNHR1WWxockEtRklWTWR5aGFpR0x4ZzR6N1lGNUZ6bDJiVGhXVllONkFXcEdIV3BRczVHazQyODVRMzA1WDRJVjJJMDdUTk1LLXJxRVBLYXotSThrTFFhbFgtSmhTdGlIV3JYRk5fVGNOMV9RZHVWaWxBNzZaeVJaU3JLcU9mMFp3aw?oc=5",
    "sprache": "de",
    "typ": "amateur",
    "feed": "Google News: Tennis Hamburg"

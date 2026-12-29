@@ -1,0 +1,11 @@
+{
+  "hinweis": "Daten der Club-Seite (dabei Club). vereinId = nuLiga-Vereins-ID, Spiele kommen aus data/tennis. 'beispiel': true markiert erfundene Meldungen. website leer = Link erscheint als 'to come'.",
+  "name": "Klipper THC",
+  "vereinId": "17902",
+  "sportarten": ["Tennis", "Hockey", "Padel"],
+  "website": "",
+  "aktuelles": [
+    { "titel": "Sommerfest am 20. Juni", "text": "Alle Sparten, Familie und Freunde sind eingeladen.", "beispiel": true },
+    { "titel": "Platzöffnung im April", "text": "Die Außenplätze sind ab dem ersten Wochenende bespielbar.", "beispiel": true }
+  ]
+}

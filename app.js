@@ -9,7 +9,7 @@ const REPO = (() => {
   return { owner: "bitzi1968", name: "mysports" };
 })();
 const WORKFLOW = "abruf.yml";
-const VERSION = "29.12.2026 19:30";   // bei jeder Änderung zusammen mit version.json erhöhen
+const VERSION = "29.12.2026 20:30";   // bei jeder Änderung zusammen mit version.json erhöhen
 
 // Passt die (evtl. zwischengespeicherte) Startseite nicht zu diesem Programmstand, frische Startseite laden.
 if (!document.getElementById("einst") && !sessionStorage.getItem("dabei.html-" + VERSION)) {
@@ -25,7 +25,9 @@ fetch(`version.json?t=${Date.now()}`, { cache: "no-store" }).then((r) => r.json(
     location.replace(`${location.pathname}?v=${encodeURIComponent(v.version)}${location.hash}`);
   }
 }).catch(() => {});
-const SPEICHER = { auswahl: "dabei.auswahl3", token: "dabei.token", sportarten: "dabei.sportarten" };
+const SPEICHER = { auswahl: "dabei.auswahl3", token: "dabei.token", sportarten: "dabei.sportarten", modus: "dabei.modus" };
+const modus = () => (localStorage.getItem(SPEICHER.modus) === "club" ? "club" : "sport");
+const heimSeite = () => (modus() === "club" ? "club" : "start");
 
 // ------------------------------------------------------------ Sportarten
 
@@ -43,14 +45,14 @@ const SPORTARTEN = [
 // ------------------------------------------------------------ Zustand
 
 const zustand = {
-  seite: "start",           // start | tennis
+  seite: "start",           // start | club | tennis | einstellungen
   tab: "uebersicht",        // uebersicht | ergebnisse | spiele | teams | spieler
   saison: null,
   verzeichnis: null,        // data/tennis/saisons.json
   vereine: null,            // data/tennis/vereine.json (lazy)
   cache: {},                // zusammengeführte Saisondaten
   auswahl: null,            // {tennis: {vereine: [], mannschaften: {saison: [ids]}}}
-  mehr: {}, news: null, newsTyp: "alle",
+  mehr: {}, club: null, news: null, newsTyp: "alle",
   suche: "", spieler: null, spielerIndex: null, vereinSuche: "",
 };
 const $ = (s) => document.querySelector(s);
@@ -333,6 +335,78 @@ function startseite() {
   const letzte = alle.filter((x) => (gespielt(x.s) || x.s.status) && x.s.datum < h).reverse();
   if (letzte.length) html += `<h2 class="abschnitt">Letzte Ergebnisse</h2>` + liste("start-letzte", letzte, 3, { icon: true });
   return html + newsStart();
+}
+
+
+// ------------------------------------------------------------ Club-Seite (dabei Club)
+
+const CLUB_LOGO = `<svg class="club-logo" viewBox="0 0 200 200" aria-hidden="true"><defs><linearGradient id="cl-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc4f2"/><stop offset="1" stop-color="#3a95d6"/></linearGradient></defs>
+  <path d="M100 8 L180 30 V100 C180 146 146 176 100 194 C54 176 20 146 20 100 V30 Z" fill="url(#cl-g)" stroke="#fff" stroke-width="7" stroke-linejoin="round"/>
+  <g transform="rotate(-38 100 104)"><path d="M100 100V152" stroke="#0d4a7c" stroke-width="12" stroke-linecap="round"/><path d="M100 100V152" stroke="#fff" stroke-width="8" stroke-linecap="round"/><path d="M100 128V152" stroke="#0d4a7c" stroke-width="8" stroke-linecap="round"/>
+    <ellipse cx="100" cy="68" rx="24" ry="32" fill="#7cc4f2" fill-opacity=".35" stroke="#0d4a7c" stroke-width="10"/><ellipse cx="100" cy="68" rx="24" ry="32" fill="none" stroke="#fff" stroke-width="6"/>
+    <g stroke="#fff" stroke-width="1.6" opacity=".9"><path d="M100 37V99M84 46V90M116 46V90M77 68H123M82 55H118M82 81H118"/></g></g>
+  <g transform="rotate(38 100 104)"><path d="M100 38V136Q100 154 82 154H66" fill="none" stroke="#0d4a7c" stroke-width="16" stroke-linecap="round" stroke-linejoin="round"/><path d="M100 38V136Q100 154 82 154H66" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path d="M100 46V80" stroke="#0d4a7c" stroke-width="10" stroke-linecap="round"/></g></svg>`;
+
+// Vereinsdaten (config/club.json) und die aktuelle Saison des Vereins laden, unabhängig von der Teamauswahl
+async function clubLaden() {
+  if (zustand.club) return;
+  zustand.club = "laedt";
+  let cfg = null, f = null;
+  try {
+    cfg = await json("config/club.json");
+    const e = zustand.verzeichnis?.saisons.find((x) => x.aktuell);
+    if (e?.vereine[cfg.vereinId]) f = await json(e.vereine[cfg.vereinId].datei);
+  } catch {}
+  zustand.club = { cfg, f };
+  if (zustand.seite === "club") zeigen();
+}
+
+function clubZeile(s, f) {
+  const id = s.mannschaften[0], team = f.mannschaften.find((m) => m.id === id)?.name || s.liga;
+  return { id, team };
+}
+
+function clubSeite() {
+  clubLaden();
+  const c = zustand.club;
+  if (!c || c === "laedt") return leer("Lade …");
+  const { cfg, f } = c;
+  if (!cfg) return leer("Noch keine Vereinsdaten", "Die Datei config/club.json fehlt.");
+  const h = isoTag(heute());
+  let html = `<div class="club-kopf">${CLUB_LOGO}<div><h2>${esc(cfg.name)}</h2><p>${esc((cfg.sportarten || []).join(" · "))}</p></div></div>`;
+
+  if ((cfg.aktuelles || []).length) {
+    html += `<h2 class="abschnitt">Aktuelles</h2><div class="karte">${cfg.aktuelles.map((n) => `<div class="club-news">
+      ${n.beispiel ? `<span class="club-tag">BEISPIEL</span>` : ""}<div class="club-news-titel">${esc(n.titel)}</div>
+      ${n.text ? `<div class="meta">${esc(n.text)}</div>` : ""}</div>`).join("")}</div>`;
+  }
+
+  if (f) {
+    const alle = f.spiele.filter((s) => s.mannschaften.length);
+    const heim = alle.filter((s) => s.heim.eigen && s.datum >= h && !s.matchpunkte && !s.status)
+      .sort((a, b) => (a.datum + a.zeit).localeCompare(b.datum + b.zeit));
+    const nH = 3 + 5 * (zustand.mehr["club-heim"] || 0);
+    html += `<h2 class="abschnitt">Nächste Heimspiele</h2><div class="karte">` + (heim.length
+      ? heim.slice(0, nH).map((s) => { const z = clubZeile(s, f);
+          return `<div class="paar"><div class="wann"><div class="dat">${esc(kurzDatum(s.datum))}</div><div class="zeit">${esc(s.zeit)}</div></div>
+          <div class="links"><div class="team">${esc(z.team)}</div><div class="teams">gegen ${esc(s.gast.name)}</div></div></div>`; }).join("") + mehrKnoepfe("club-heim", heim.length, nH)
+      : `<div class="paar"><div class="meta">Keine Heimspiele angesetzt.</div></div>`) + `</div>`;
+
+    const erg = alle.filter((s) => s.matchpunkte && s.datum < h).sort((a, b) => (b.datum + b.zeit).localeCompare(a.datum + a.zeit));
+    const nE = 3 + 5 * (zustand.mehr["club-erg"] || 0);
+    if (erg.length) html += `<h2 class="abschnitt">Letzte Ergebnisse</h2><div class="karte">` + erg.slice(0, nE).map((s) => {
+      const z = clubZeile(s, f), v = sicht(s, z.id);
+      return `<div class="paar"><div class="wann"><div class="dat">${esc(kurzDatum(s.datum))}</div></div>
+        <div class="links"><div class="team">${esc(z.team)}</div><div class="teams"><span class="${s.heim.eigen ? "eigen" : ""}">${esc(s.heim.name)}</span> – <span class="${s.gast.eigen ? "eigen" : ""}">${esc(s.gast.name)}</span></div></div>
+        <div class="rechts"><div class="mp ${v.klasse}">${esc(s.matchpunkte)}</div></div></div>`; }).join("") + mehrKnoepfe("club-erg", erg.length, nE) + `</div>`;
+  } else {
+    html += leer("Keine Spieldaten", "Für diesen Verein liegen in der aktuellen Saison noch keine Daten vor.");
+  }
+
+  html += `<h2 class="abschnitt">Verein</h2>` + (cfg.website
+    ? `<a class="club-link" href="${esc(cfg.website)}" target="_blank" rel="noopener"><span>Vereins-Website und Kontakte</span><span class="kachel-pfeil"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></span></a>`
+    : `<div class="club-link aus"><span>Vereins-Website und Kontakte</span><span class="club-tag">to come</span></div>`);
+  return html + `<p class="club-fuss">Spiele und Ergebnisse aus nuLiga</p>`;
 }
 
 
@@ -791,18 +865,22 @@ function teilenOeffnen(e, ergebnis = false) {
 
 function zeigen() {
   teilbar = [];
-  const inTennis = zustand.seite === "tennis", inEinst = zustand.seite === "einstellungen";
+  const inTennis = zustand.seite === "tennis", inEinst = zustand.seite === "einstellungen", inClub = zustand.seite === "club";
   document.body.classList.toggle("start", !inTennis);
   $("#zurueck").hidden = !inTennis && !inEinst;
+  $("#modus").hidden = inTennis || inEinst;
+  document.querySelectorAll("#modus button").forEach((b) => b.setAttribute("aria-pressed", (b.dataset.modus === "club") === inClub));
   $("#bereich").innerHTML = inTennis ? `${ICON.tennis}<span>Tennis</span>` : inEinst ? "<span>Einstellungen</span>" : "";
   const sel = $("#saison");
   sel.hidden = !inTennis || !zustand.verzeichnis;
   if (!sel.hidden) sel.innerHTML = zustand.verzeichnis.saisons.map((x) => `<option value="${esc(x.name)}" ${x.name === zustand.saison ? "selected" : ""}>${esc(x.name)}${x.aktuell ? " (aktuell)" : ""}</option>`).join("");
   const d = inTennis ? daten() : aktuelleDaten();
-  $("#stand").textContent = d?.stand ? `Stand ${new Date(d.stand).toLocaleDateString("de-DE", { day: "numeric", month: "numeric" })}, ${new Date(d.stand).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })} Uhr` : "";
+  const stand = inClub && zustand.club?.f ? { stand: zustand.club.f.stand } : d;
+  $("#stand").textContent = stand?.stand ? `Stand ${new Date(stand.stand).toLocaleDateString("de-DE", { day: "numeric", month: "numeric" })}, ${new Date(stand.stand).toLocaleTimeString("de-DE", { hour: "2-digit", minute: "2-digit" })} Uhr` : "";
 
   if (!zustand.verzeichnis) $("#inhalt").innerHTML = leer("Noch keine Daten", "Der erste Abruf ist noch nicht gelaufen.");
   else if (inEinst) $("#inhalt").innerHTML = einstellungen();
+  else if (inClub) $("#inhalt").innerHTML = clubSeite();
   else if (!inTennis) $("#inhalt").innerHTML = startseite();
   else if (!d) { $("#inhalt").innerHTML = leer("Lade …"); saisonLaden(zustand.saison).then(zeigen); }
   else $("#inhalt").innerHTML = (TABS[zustand.tab] || TABS.uebersicht)();
@@ -835,6 +913,7 @@ function melden(text, ms = 3500) {
 function gehe(seite, tab = zustand.tab, verlauf = true) {
   if (!TABS[tab]) tab = "uebersicht";
   zustand.seite = seite; zustand.tab = tab; zustand.mehr = {};
+  if (seite === "start" || seite === "club") localStorage.setItem(SPEICHER.modus, seite === "club" ? "club" : "sport");
   if (tab !== "spieler") zustand.spieler = null;
   if (verlauf) history.pushState({ seite, tab }, "", seite === "tennis" ? `#tennis-${tab}` : `#${seite}`);
   zeigen(); window.scrollTo(0, 0);
@@ -843,6 +922,7 @@ function ausHash() {
   const h = location.hash.slice(1);
   if (h.startsWith("tennis-") && TABS[h.slice(7)]) return { seite: "tennis", tab: h.slice(7) };
   if (h === "einstellungen") return { seite: "einstellungen", tab: "uebersicht" };
+  if (h === "club" || (!h && modus() === "club")) return { seite: "club", tab: "uebersicht" };
   return { seite: "start", tab: "uebersicht" };
 }
 window.addEventListener("popstate", (e) => { const z = e.state || ausHash(); gehe(z.seite, z.tab, false); });
@@ -908,8 +988,9 @@ async function vereineNeuLaden() {
 $(".leiste")?.addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) gehe("tennis", b.dataset.tab); });
 $("#neu")?.addEventListener("click", aktualisieren);
 $("#einst")?.addEventListener("click", () => gehe("einstellungen", "uebersicht"));
-$("#zurueck")?.addEventListener("click", () => (zustand.seite === "tennis" && zustand.tab === "teams" ? gehe("einstellungen", "uebersicht") : gehe("start")));
-$("#home")?.addEventListener("click", (e) => { e.preventDefault(); gehe("start"); });
+$("#zurueck")?.addEventListener("click", () => (zustand.seite === "tennis" && zustand.tab === "teams" ? gehe("einstellungen", "uebersicht") : gehe(zustand.seite === "einstellungen" ? heimSeite() : "start")));
+$("#home")?.addEventListener("click", (e) => { e.preventDefault(); gehe(heimSeite()); });
+$("#modus")?.addEventListener("click", (e) => { const b = e.target.closest("button"); if (b) gehe(b.dataset.modus === "club" ? "club" : "start"); });
 $("#saison")?.addEventListener("change", async (e) => {
   zustand.saison = e.target.value; zustand.mehr = {}; zustand.spieler = null; zustand.analyseWoche = null;
   await saisonLaden(zustand.saison); zeigen(); window.scrollTo(0, 0);

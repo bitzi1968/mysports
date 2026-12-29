@@ -9,10 +9,10 @@ const REPO = (() => {
   return { owner: "bitzi1968", name: "mysports" };
 })();
 const WORKFLOW = "abruf.yml";
-const VERSION = "29.12.2026 20:30";   // bei jeder Änderung zusammen mit version.json erhöhen
+const VERSION = "29.12.2026 21:00";   // bei jeder Änderung zusammen mit version.json erhöhen
 
 // Passt die (evtl. zwischengespeicherte) Startseite nicht zu diesem Programmstand, frische Startseite laden.
-if (!document.getElementById("einst") && !sessionStorage.getItem("dabei.html-" + VERSION)) {
+if (!document.getElementById("modus") && !sessionStorage.getItem("dabei.html-" + VERSION)) {
   sessionStorage.setItem("dabei.html-" + VERSION, "1");
   location.replace(`${location.pathname}?v=${encodeURIComponent(VERSION)}-${Date.now()}${location.hash}`);
   throw new Error("Startseite veraltet, lade neu");
@@ -868,7 +868,7 @@ function zeigen() {
   const inTennis = zustand.seite === "tennis", inEinst = zustand.seite === "einstellungen", inClub = zustand.seite === "club";
   document.body.classList.toggle("start", !inTennis);
   $("#zurueck").hidden = !inTennis && !inEinst;
-  $("#modus").hidden = inTennis || inEinst;
+  const mo = $("#modus"); if (mo) mo.hidden = inTennis || inEinst;
   document.querySelectorAll("#modus button").forEach((b) => b.setAttribute("aria-pressed", (b.dataset.modus === "club") === inClub));
   $("#bereich").innerHTML = inTennis ? `${ICON.tennis}<span>Tennis</span>` : inEinst ? "<span>Einstellungen</span>" : "";
   const sel = $("#saison");

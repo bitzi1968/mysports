@@ -9,7 +9,7 @@ const REPO = (() => {
   return { owner: "bitzi1968", name: "mysports" };
 })();
 const WORKFLOW = "abruf.yml";
-const VERSION = "17.12.2026 22:00";   // bei jeder Änderung zusammen mit version.json erhöhen
+const VERSION = "29.12.2026 19:30";   // bei jeder Änderung zusammen mit version.json erhöhen
 
 // Passt die (evtl. zwischengespeicherte) Startseite nicht zu diesem Programmstand, frische Startseite laden.
 if (!document.getElementById("einst") && !sessionStorage.getItem("dabei.html-" + VERSION)) {
@@ -270,6 +270,15 @@ function liste(schluessel, eintr, anfang, opt) {
   return `<div class="karte">${eintr.slice(0, n).map((e) => paarung(e, opt)).join("")}${mehrKnoepfe(schluessel, eintr.length, n)}</div>`;
 }
 
+// Kommende Spiele: nur die nächsten n (Standard 3), dann "Weitere anzeigen" / "Weniger anzeigen"
+function naechsteDrei(alle, schluessel, icon) {
+  const h = isoTag(heute());
+  const offen = alle.filter((x) => x.s.datum >= h && !gespielt(x.s));
+  if (!offen.length) return `<div class="karte"><div class="paar"><div class="meta">Keine weiteren Spiele.</div></div></div>`;
+  const n = 3 + 5 * (zustand.mehr[schluessel] || 0);
+  return `<div class="karte">${offen.slice(0, n).map((e) => paarung(e, { icon })).join("")}${mehrKnoepfe(schluessel, offen.length, n)}</div>`;
+}
+
 // Kommende Spiele: beide Wochenendtage (sonst "spielfrei"), danach weitere Spiele
 function naechsteSpiele(alle, schluessel, anfang, icon, ohneFrei = false) {
   const [sa, so] = wochenende(), h = isoTag(heute());
@@ -319,10 +328,10 @@ function startseite() {
       `<br><button class="knopf" data-oeffne="tennis" data-tab="teams">Teams wählen</button>`);
   }
   const alle = meine(d);
-  html += `<h2 class="abschnitt">Nächste Spiele deiner Teams</h2>` + naechsteSpiele(alle, "start-naechste", 3, true, true);
+  html += `<h2 class="abschnitt">Nächste Spiele deiner Teams</h2>` + naechsteDrei(alle, "start-naechste", true);
   const h = isoTag(heute());
   const letzte = alle.filter((x) => (gespielt(x.s) || x.s.status) && x.s.datum < h).reverse();
-  if (letzte.length) html += `<h2 class="abschnitt">Letzte Ergebnisse</h2>` + liste("start-letzte", letzte, 5, { icon: true });
+  if (letzte.length) html += `<h2 class="abschnitt">Letzte Ergebnisse</h2>` + liste("start-letzte", letzte, 3, { icon: true });
   return html + newsStart();
 }
 
@@ -333,7 +342,7 @@ async function newsLaden() {
   if (zustand.news) return;
   zustand.news = "laedt";
   try { zustand.news = (await json("data/news/tennis.json")).eintraege || []; } catch { zustand.news = []; }
-  if (zustand.seite === "start" || (zustand.seite === "tennis" && zustand.tab === "news")) zeigen();
+  if (zustand.seite === "start" || (zustand.seite === "tennis" && ["news", "uebersicht"].includes(zustand.tab))) zeigen();
 }
 function newsDatum(iso) {
   const d = new Date(iso), jetzt = new Date(), h = (jetzt - d) / 36e5;
@@ -354,8 +363,9 @@ function newsSortiert(typ) {
 function newsStart() {
   newsLaden();
   if (!Array.isArray(zustand.news) || !zustand.news.length) return "";
-  const de = newsSortiert("alle").slice(0, 3);
-  return `<h2 class="abschnitt">Tennis-News</h2><div class="karte">${de.map((n) => newsZeile(n, false)).join("")}</div>
+  const de = newsSortiert("profi").filter((n) => n.sprache === "de").slice(0, 3);
+  if (!de.length) return "";
+  return `<h2 class="abschnitt">Profi-Tennis News</h2><div class="karte">${de.map((n) => newsZeile(n, false)).join("")}</div>
     <div class="mehr-zeile"><button class="mehr" data-oeffne="tennis" data-tab="news">Mehr anzeigen</button></div>`;
 }
 function newsTab() {
@@ -384,16 +394,16 @@ const TABS = {
     const alle = meine(d);
     let html = "";
     if (d.aktuell) {
-      html += `<h2 class="abschnitt">Nächste Spiele</h2>` + naechsteSpiele(alle, "naechste", zustand.anfang || 8, false, true);
+      html += `<h2 class="abschnitt">Nächste Spiele</h2>` + naechsteDrei(alle, "naechste", false);
       const h = isoTag(heute());
       const letzte = alle.filter((x) => (gespielt(x.s) || x.s.status) && x.s.datum < h).reverse();
-      if (letzte.length) html += `<h2 class="abschnitt">Letzte Ergebnisse</h2>` + liste("letzte", letzte, 8);
+      if (letzte.length) html += `<h2 class="abschnitt">Letzte Ergebnisse</h2>` + liste("letzte", letzte, 3);
     } else {
       const letzte = alle.filter((x) => gespielt(x.s) || x.s.status).reverse();
       html += `<h2 class="abschnitt">Ergebnisse ${esc(d.saison)}</h2>`;
       html += letzte.length ? liste("letzte", letzte, 25) : leer("Keine Spiele", "Deine Mannschaften haben in dieser Saison nicht gespielt.");
     }
-    return html;
+    return html + newsStart();
   },
 
   ergebnisse() {
@@ -797,7 +807,6 @@ function zeigen() {
   else if (!d) { $("#inhalt").innerHTML = leer("Lade …"); saisonLaden(zustand.saison).then(zeigen); }
   else $("#inhalt").innerHTML = (TABS[zustand.tab] || TABS.uebersicht)();
   document.querySelectorAll(".leiste button").forEach((b) => b.setAttribute("aria-selected", inTennis && b.dataset.tab === zustand.tab));
-  if (inTennis && zustand.tab === "uebersicht" && !zustand.mehr.naechste && !zeigen.passt) passendMachen();
 }
 
 // Erste Ansicht der Tennis-Übersicht: so viele Spiele, dass "weitere anzeigen" unten noch zu sehen ist

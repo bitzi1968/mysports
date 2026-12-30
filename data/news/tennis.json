@@ -1,20 +1,70 @@
 {
- "stand": "2026-12-30T17:38:50Z",
+ "stand": "2026-12-30T22:34:41Z",
  "eintraege": [
   {
-   "titel": "Novak Djokovic treating $6 million match 'like a Grand Slam final' will pay off at the Australian Open",
-   "quelle": "Tennishead",
-   "datum": "2026-12-30T17:30:00Z",
+   "titel": "Zverev verliert gegen Alcaraz und setzt Negativserie fort",
+   "quelle": "Kicker",
+   "datum": "2026-12-30T21:35:25Z",
    "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVEVPTzBjNUc3dnNhR3VZVUFFN280ZFVEdlZDdDFLSXlCQ0t2bEpieGdKVVl4VVpreVNQMHRBOVp0NmtYcjlmTVFHQ1JOSTdvaTVyRk1mM0FYaXNwRGs2c0FMbUIzZEs1a1lGUE1pNV9jWjJDRFo3NlFidTY4VURXOHUxQk0zbkk5MW5mQzBVUXlZYjZ0alI5MS16a3QyWFFxOUNrYTE0R2NMWm5Mc25lbjZ1V1pKR3FoN1JWeUkxSW4?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQSkJlZ3BIcUljd3hhcHZBSTRYRHUyd1NJMGJHT3BHY1pYWmNRTXMxMUlFLTgwU3M0RGFwZko0cTBkMjY3UEpFMU5CNUhzU2dsNEJQdlcwTnd6OUlRSzRLV01zTl85UXJLbWhzZnZlSUNMUDltREoyZWdHUXlnV2Jic05tSVRmVUxlcmQ4Yk9XNi1NS1RrckhZSkFfNA?oc=5",
+   "sprache": "de",
+   "typ": "profi",
+   "feed": "Google News: Tennis"
+  },
+  {
+   "titel": "Six Kings Slam: Lorenzo Musetti gewinnt Finale gegen Djokovic",
+   "quelle": "tennisnet.com",
+   "datum": "2026-12-30T21:17:00Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQYUpORTVoZ3gzUEo3NFNhOGE2V0ZNN3NhUkRuYi1OdktKektqUE9vUGdQRzdLdWJPbHlXWVBkYkxnQWdGMVdwdVdRWm1pLTVtUkhPSk5oLTRnZ2NkazRUQXhNM2J3Vk5rdXBaZmN6alNBQkV3emIxY0VvTXZYSEF6TmlwZXBSczVZTHc5d1E0bTBlbmtlMnc?oc=5",
+   "sprache": "de",
+   "typ": "profi",
+   "feed": "Google News: Tennis"
+  },
+  {
+   "titel": "Jordan Lee, Marcel Latak, Guto and Cruz Hewitt Among Top Juniors who Earned Challenger Opportunities in 2027",
+   "quelle": "Tennis Now",
+   "datum": "2026-12-30T18:51:33Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWnJZLWNlWU1aQzFObjdUSlZCQ3U2aHdOelRXWFNwaFJxci1iNkNhZEFEUXh6QW54QldxLUE0cWxVTW1yWEN0UzFQSHNvWDJpaGV6Mzl3RDUyMXlhbEk5eFJlcm4xUUQtNGtJSWxzdC1Hd29lczFsT2JGMnhrR2U4NFRPakU1X0VPMXpvOE1zaFdyVW95bzNsem5lZkx5YjdadGFINi1mczZidWxWT3pWODhTS0U4NWtLWEFienNmcEEyVk5aRDE3TA?oc=5",
    "sprache": "en",
    "typ": "profi",
    "feed": "Google News: Tennis (EN)"
   },
   {
+   "titel": "Zverev verliert gegen Alcaraz - Dämpfer mit wenig Aussagekraft",
+   "quelle": "NDR.de",
+   "datum": "2026-12-30T18:25:50Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTXFlWlBMaUVWYURkWEM5WDh1aUdHbWJaNmthS0pMRlpxdmpOY0s3MHJ3NTVma0o5enpKOE11d3lMcEcyUTRUb0RwRjZDdnlOTXd6RHphcDhxQTJDQVNIbXpiQ29jR1NVVVk3MDgtQ1duYUI0N2FWYUxVNzIzUkhVdVJRWTdzR21McWtQTzVGMDRwa2F6MTlqLUVlVmY2c1dBM240Z28tczl4QnBSRXNabVRhX1Z3cHc?oc=5",
+   "sprache": "de",
+   "typ": "profi",
+   "feed": "Google News: Tennis"
+  },
+  {
+   "titel": "Alexander Zverev beendet Tennis-Jahr mit weiterer Niederlage",
+   "quelle": "FAZ",
+   "datum": "2026-12-30T18:18:03Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPak1JUzZ3Z19EV1NvTzFkOTdMX1VvclI1S000cklMbUVJc0pLOU1YMEc1cWFmNWxoVUtQajVraWZFX0U2Qkpib1NnV3I5WG5aandBVWZ0MjctUTU1ZVVOaURwQnMyTEhjUndGd1JCblpoWTVIZW9CTWE0eGxqZWxrRHY4SWpLVUc0cTAxaWhVTWdVUjM2SnJpQlViUDVzeDV1ZUtHc3dVaTNEZ3ludU84SG9LYXhCMFRsblZZQw?oc=5",
+   "sprache": "de",
+   "typ": "profi",
+   "feed": "Google News: Tennis"
+  },
+  {
+   "titel": "Alcaraz wieder zu stark: Zverev vergeigt kleines Finale beim umstrittenen \"Six Kings Slam\"",
+   "quelle": "n-tv.de",
+   "datum": "2026-12-30T18:01:28Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS0JwcHNUckRTSmFINTZNMUNJTktPeHlaNkgxUy1tdVo1VVlWZ2RRLUJBdmw1UXNyZEpNdFVnQWRVRWlGYzhMaTdyNm5LMFcwdllBNVN2eWFXTWozNWNIRkw0T0NWU3JxRDljeFJlQ2NlYVhJaTZldHRpd3duRzNzWHhUQll1SmQtTWRyRnUwUnlBbFNPTzJaQjVQZnF1amM3ejNFV0ZteDlUd19iSWstY1pB?oc=5",
+   "sprache": "de",
+   "typ": "profi",
+   "feed": "Google News: Tennis"
+  },
+  {
    "titel": "Son of tennis club chairwoman in court charged with his mother's murder",
    "quelle": "Sky News",
-   "datum": "2026-12-30T17:15:00Z",
+   "datum": "2026-12-30T17:19:04Z",
    "anriss": "",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYWVvWEROUGlBQkIzTENxRFhBTzdJeXVJc2cyczljZ2Q0d2hveUNSb1ZfSmdVUnBWYUtsajVoeDQwcWJFYlN2S0tPSHdraWgyOFptaDItV2dKWnVJd1o2Z3FjT3hmU0lXdHlDR29YUTNUNzl4SVZTRm9EWFNTeDhCWnVYSmNIVzQ?oc=5",
    "sprache": "en",
@@ -22,11 +72,21 @@
    "feed": "Google News: Club Tennis (EN)"
   },
   {
-   "titel": "Son charged with murdering tennis club chairwoman in Dulwich Village",
-   "quelle": "The Times",
-   "datum": "2026-12-30T16:40:00Z",
+   "titel": "The tennis players most likely to win their first Grand Slam title in 2027",
+   "quelle": "Punto de Break",
+   "datum": "2026-12-30T16:55:55Z",
    "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGhXYzBldmJYdlUxd1RRZ0UyWlpVY1VYQmIxOVgxTWxtZkxNaVUtR2Uwb0J3ZXg4WkFXUTdyNUF5YzJPcXFETElYY1h6SzZaajF3Nl9MOGZHbUhkNW9yYklPNTVVem1ZdzVtSy0xcEtXeGNGZWg5bHY1RXFHU1NIVTNkVUN2SzVZYmMteHpBdEx6c1VWV243RERRQzlJQUR4TlJZTzhkMA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOeFpBeThERVl3RjU3MGhCQkw2SGJUS2o2R0JaNTRnU05SdmJzSHZOSkR4WGRzSVF0Xzg2U04ydTFPczhFbjRDaTdka011NHh5WlZOb0hVZm9PaGlZZ042SFU5WmcwZjIxQk1ob2NNRlVRYTBmSE15a3B4aERlblNQLXpwWHNQWUFOdXFEOEdZUTNvaTJaSzJ3NlFIOGh2aGtJbTRxa1p1azctNXRlcjFaemNlRnZ1WC1Y?oc=5",
+   "sprache": "en",
+   "typ": "profi",
+   "feed": "Google News: Tennis (EN)"
+  },
+  {
+   "titel": "Son charged with murder of tennis club chair",
+   "quelle": "ITVX",
+   "datum": "2026-12-30T16:03:27Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRGo5d3ltbWZvZ3BzSFpYQnB5VE1DVWxNRUstN082T0hVMWpDLW4yMGxzalpJckRpX2N3VU9qMUlLRmo5bG5pNkV5TXBwWHZDeWpoM1l3ZWpNZHY5eDZuazBtZVlhZ1dMOWNSZ1doZlRvOVdvdmI4S245SW9zNkVwZEFNN2FxbHE3VG5tVnFYMzBhdnlqMVpmNHNxZUdwSFN5NE1IeWdFTQ?oc=5",
    "sprache": "en",
    "typ": "amateur",
    "feed": "Google News: Club Tennis (EN)"
@@ -42,31 +102,11 @@
    "feed": "Google News: Club Tennis (EN)"
   },
   {
-   "titel": "Son of tennis club chair in court charged with mother’s murder",
-   "quelle": "East Renfrewshire News",
-   "datum": "2026-12-30T15:42:03Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd1NWWWp3VUUtbHE1RVNjSjN6NHk3Z2xsRVMwa3V1WFJ2d194VVZjVE1SbWxnSXVyRldrMjlqUzM3Z3V0Q0ZJQVpoOEp0b1BNMmd6TlQyZm9RTlFud000dll0UUVSZEh6YWcyNVFmVVVNYnFBRzM1VkRvSzByVElWeFhIZkpmZHB3WThDTFEyQ1EyUHRZdGtSajRjVzRlQlI3SWZRRFV6bw?oc=5",
-   "sprache": "en",
-   "typ": "amateur",
-   "feed": "Google News: Club Tennis (EN)"
-  },
-  {
    "titel": "Man in court over murder of his mother in Dulwich",
    "quelle": "BBC",
    "datum": "2026-12-30T15:34:27Z",
    "anriss": "",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zZGdsNnF0WERkRm5NanRyQjlYTlVpZVZONmx3TUlCVkRyLVNVbzNZdVZiM0tCUUJ1SHRlc2NrZWZQWXZwaWNrY0Q3OUdvaWlQLW5uVk9PQVc4T2s?oc=5",
-   "sprache": "en",
-   "typ": "amateur",
-   "feed": "Google News: Club Tennis (EN)"
-  },
-  {
-   "titel": "Son charged with murdering mother in Dulwich",
-   "quelle": "The Telegraph",
-   "datum": "2026-12-30T15:23:00Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQektnSUt0N2JHYzBNU1EwbmJYbDEyZjh6TEFZZmZMRnlTZWxoaEN4SGRFdDkyZ0tNd0w2anp6RWU3cUdPU29HV2hfUC1KN2lfcE01b3BFNW9iVkIwVUF3WmtFRWRDSkRvUmNjZXd2eGNvcTE5R210TmpZdUVkOHlHSHFYS1Q1dXJmN3U0UktQMU05N19LRV9v?oc=5",
    "sprache": "en",
    "typ": "amateur",
    "feed": "Google News: Club Tennis (EN)"
@@ -92,14 +132,24 @@
    "feed": "Google News: Tennis"
   },
   {
-   "titel": "Emma Raducanu should be applauded for her recent comments ahead of the 2027 WTA season",
-   "quelle": "Tennishead",
+   "titel": "Ben Shelton suggests Coco Gauff is the best WTA player ‘in the world’ ahead of the United Cup",
+   "quelle": "Yahoo Sports",
    "datum": "2026-12-30T14:00:00Z",
    "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOU3MzMVRVMHdzUjE2djBxWXNKcnhOWHRpa0JjLTc0SV94RVZ2VEdUMUJ4Rks1ZGJxUmR0Rkh5M2poOFBFakJ0bTExTkZoNDJScVdmbmQ3YU90Z01ac3lCaDNCaE5mOEpQT2lQdzNyZTRZejNydGpPT1ZwcTRDM2hOLUhfVWRrdUtHeFlXdFBxdzg4azVBRXVLRk9IUGtCc0gxZDRYQi01OWxFRGNyNXJZ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPWEJVdXgxa0lRUnVLcWZ4aW50Ty1wTnNEeFdhQV9NbkZqdjRDb2ZXcG1md0k2NHpaMGxJMlJ0TXVJTEoybnRnY0VyRkZWdk8zeXVnNmJGSWEtSEd4azB4VDBOdGFycC1Vc0xCWV9sWGdKRkpwVm4xcFJ6bWNCQV9kNXR4RjRvdkQ2QkNsWUJpU3I?oc=5",
    "sprache": "en",
    "typ": "profi",
    "feed": "Google News: Tennis (EN)"
+  },
+  {
+   "titel": "Son charged with murder of tennis club chairwoman in Dulwich Village",
+   "quelle": "London Evening Standard",
+   "datum": "2026-12-30T13:59:33Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPN1laU3ZoaF9qOUlYMG9lVF9NSXgwNlpDTFBLR2hzQTI1bDlMYm1meVk4cGhLZXNUNWhkT0ozRFd3NHpYSU9fRUNKVHJwcEYybTJDWFVvV1htLU1EeS14RVFUZ0M5dFpLN3ZBczVaZnZSemRhS0NEaTRTUF8waU9NWGhNcHNpelBDREliVy1mdUZtVGd5b2U5X1JzZWd0QVkwNnd5c1oxYWQtUFds?oc=5",
+   "sprache": "en",
+   "typ": "amateur",
+   "feed": "Google News: Club Tennis (EN)"
   },
   {
    "titel": "Predicting the 2027 ATP Tour Year-End Top 10",
@@ -110,26 +160,6 @@
    "sprache": "en",
    "typ": "profi",
    "feed": "Google News: Tennis (EN)"
-  },
-  {
-   "titel": "Dulwich Village ‘murder’: Son of tennis club chairwoman charged over her death in south London",
-   "quelle": "Yahoo News UK",
-   "datum": "2026-12-30T12:15:10Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1sMGVWYldjMm1YV0s1Z2RBWDdYZHFHTVhvdlZXbVZQUExtcFdJRkdOSTIxWDgxeXVFcE5MbHZrNGNwbW5SeXk0aWQ1VVNtb0pCSkFPbFV3NlpvdFpob2NQOHNKOVA2WmJfMlp5cktNcVhtUVZ1MFVCZEs4TQ?oc=5",
-   "sprache": "en",
-   "typ": "amateur",
-   "feed": "Google News: Club Tennis (EN)"
-  },
-  {
-   "titel": "Son charged with murder of tennis club chair",
-   "quelle": "The Irish News",
-   "datum": "2026-12-30T11:54:18Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbTZXMDJSeHlPODZlMDU0Zi1XUzJYcFN4b2o2MVZMd3p5QklhN2NFUGZkMnFWZ01ZdWRIdTBobzljbjVLcTRVUTI3dlhldjNReTBSTW01ZnZ2QTh5cmRwZEdhWVJEU3NLSjRObENBTEJ0RXFfbkdRcFBscy1YU3JFeUhxb0JUQ0FpWmswSjlQNVBIQVFrV08xamtwdF9MNnA2Y0FXUUJEQV8zQQ?oc=5",
-   "sprache": "en",
-   "typ": "amateur",
-   "feed": "Google News: Club Tennis (EN)"
   },
   {
    "titel": "WTA increases prize money for tennis players and will take over media production in 2027",
@@ -152,11 +182,41 @@
    "feed": "Google News: Club Tennis (EN)"
   },
   {
+   "titel": "Man arrested for murder after ‘lovely’ lawn tennis club chair found dead | The Independent - newspaper",
+   "quelle": "Magzter",
+   "datum": "2026-12-30T10:39:48Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTU1rMEk2Uk0zWTlxMkluaUtQWVVJNlM0WUY3S0VFZ1pjZEVZUzVsUGZuek01WkhWSWYtbERjVV9pRXJxUGh3WnFUc2FPN0VEUjY1NkIxWmFRY3Y4THBnRzlLdG9OdE9XMjdOcVRoZEMyV1YtX2F1dmRZQmJxelJNWFVETUdkeGU4OWN5b1ZwSHRVelFBeHRYT2lIUWxmQVUyUElJSWI2R3pyUmVDMHR4aDlXTE1Ka0I2ZkpzUTdBZTF0dzd6RTJZ?oc=5",
+   "sprache": "en",
+   "typ": "amateur",
+   "feed": "Google News: Club Tennis (EN)"
+  },
+  {
+   "titel": "Man charged with tennis club chair’s murder",
+   "quelle": "East Renfrewshire News",
+   "datum": "2026-12-30T10:01:53Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT1p1OEpMRkYyM0FZXzFuMnNPRHptWnhmakFlME5Cc3NPei1SWF9WSlA3NjVNSS1WdjZ3bDJoeDU4bkJET2tRR0MxcXYxQWRqQXBrTER0dkZBR2Y5My1vLXBYMEF1NEFPNXhnNk1IelZLNVhFNjZnLW1yYzNNa25QNWltMmEtaDg3dkZiNFY4NndzdjJGV1E?oc=5",
+   "sprache": "en",
+   "typ": "amateur",
+   "feed": "Google News: Club Tennis (EN)"
+  },
+  {
    "titel": "Alexander Zverev vs. Carlos Alcaraz: Wo läuft Spiel um Platz 3 beim Six Kings Slam heute live?",
    "quelle": "DAZN",
    "datum": "2026-12-30T10:00:34Z",
    "anriss": "",
    "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPOEY5cTNDTlNjVXAwUUVmSEE4RFdPQUdLcFk3OHBFT1EtRFN4RTdPSnZ3dFQ0R3R3elJ0S0pQbTAyWElmX2JIR0E3NmxMYkpFeW1oQnRCWFBPaWJJT3JXUEkxTkUxQUJfbmVPN2pYdUhmZ3ItbDFVZVVUY1BPXzNiOUtKb1FJN0RkNUlwN3d6V3ZDTXRrR0wwMWJjaVBMdXJnQ1FBeldnZ0JGWUtwd19WNko4NWtJSmZ0SVY2S1d3N0I0RnB6bm9MazFBSEdlNW84eU1yVU9fMA?oc=5",
+   "sprache": "de",
+   "typ": "profi",
+   "feed": "Google News: Tennis"
+  },
+  {
+   "titel": "Six Kings Slam live: Novak Djokovic vs Lorenzo Musetti im TV, Livestream, Liveticker",
+   "quelle": "tennisnet.com",
+   "datum": "2026-12-30T10:00:00Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaWpxdWZ1dWxQLThKNGVsMVZFQ21fUzB1cEdVX0c0dVhlN2R2NlNhSm5ubjFYZE1hTXdPc1hSWFRmV3drdHAyOU9FSXcwSFM3eVhDT2ZFUmt3bktELXBuQVp0U1p5LUMxSDh4WXFBSGRuR1ZXdk9kd1dIekxqajRFQkYxOTlmTk9uLWZjX0tfd3hGUi1fTk5xdldwQWZxbGdBWE9IN3pVV3BfT2k4S0tOdDJ3?oc=5",
    "sprache": "de",
    "typ": "profi",
    "feed": "Google News: Tennis"
@@ -172,16 +232,6 @@
    "feed": "Google News: Club Tennis (EN)"
   },
   {
-   "titel": "Man charged with tennis club chair’s murder",
-   "quelle": "Craven Herald",
-   "datum": "2026-12-30T09:41:59Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORk01dnN5S0dFWUNyeVBmeUYyRG0wLTl2N0xYWDM0U3h0UHFaWllCZzAtTnluN0JLa1hQZlNUUmJEZUhtTXBNb1RadWFrZlRLeEU3ME5wQVdBYkg4bXRZdVE0NkZGbGF6cDJmUHNUNDVBemM2eC0yZ3MtYmdiaXF2eU1mREhTRU5XeWVQbHhJX2Q4bG84QjhZ?oc=5",
-   "sprache": "en",
-   "typ": "amateur",
-   "feed": "Google News: Club Tennis (EN)"
-  },
-  {
    "titel": "Returning Raducanu 'confident' but expects 'hiccups'",
    "quelle": "BBC Sport",
    "datum": "2026-12-30T09:34:42Z",
@@ -190,6 +240,16 @@
    "sprache": "en",
    "typ": "profi",
    "feed": "BBC Sport"
+  },
+  {
+   "titel": "Son of tennis club chairwoman appears in court charged with his mother's murder",
+   "quelle": "The Mirror",
+   "datum": "2026-12-30T09:31:00Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOeF9hWXZWTWVDWi1OOHpjdXJ5a3pDMmgwWGdSNDJwMDVYN2VBYlBsbHNwRFB1RmNreS1pSVYzb1FjMU96M18tR1YtLWVxeDN0OEExT2pPN0NkQ2Q4QkJEUEFrQk95V25HaHh2SmtDU3RCeC1XSmJBNU1rZWNaX2ZtRENXU1VJekNyTXfSAY8BQVVfeXFMUF9EXzVCVXlNdE12cWw0bFJLaHNaYWZVOGw0Wm0yeXp1VzA5VFp5Sm1aX3JVZjZpdmVqYjBPZ2c5X05SNWRpLVFaZmVST0VNVnJHZG52a1RaNWdUMm1xemhtVVlvTXRqZmNNaGtBRnFEX0l1WV9fbjlhT1Vvb29NMGo0UEhfVjBkLUE1Nlh1VVU?oc=5",
+   "sprache": "en",
+   "typ": "amateur",
+   "feed": "Google News: Club Tennis (EN)"
   },
   {
    "titel": "Djokovic: «Grund, warum ich immer noch spiele»",
@@ -205,21 +265,11 @@
    "titel": "Emma Raducanu confident in body before latest comeback at United Cup",
    "quelle": "The Guardian",
    "datum": "2026-12-30T08:45:05Z",
-   "anriss": "Briton scheduled to play for GB in Sydney World No 107 returning after more than six months out Emma Raducanu says she is “confident in her body” as she prepares to make her long-awaited return from …",
+   "anriss": "Briton scheduled to play for GB in Sydney World No 107 returning after lengthy absence Emma Raducanu says she is “confident in my body” as she prepares to make her long-awaited return from injury at …",
    "link": "https://www.theguardian.com/sport/2026/dec/30/emma-raducanu-tennis-fitness-comeback",
    "sprache": "en",
    "typ": "profi",
    "feed": "The Guardian"
-  },
-  {
-   "titel": "Six Kings Slam live: Alexander Zverev vs Carlos Alcaraz im TV, Livestream, Liveticker",
-   "quelle": "tennisnet.com",
-   "datum": "2026-12-30T08:37:22Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMFFPeXA5VmhkekJPWG9xNW1GUldWTDN0NDhJOFhGSGZpcU5kcTc1UDFGdkxiMko0V05iLUxmaDEwblo5RUdkMUplWTFKcHNTa3M1b3NlSVYxOGt2ZTlFVVNoZVdVeWE5dUROd1VZQXAtcXZfZlItU0l5NklmcHM5NU12WVpRMklFVU9iN2J5LU5tQ1JKTFJnclowWnNWWHZyUlFTbktNNHlSX2lzSE1iSzMxOA?oc=5",
-   "sprache": "de",
-   "typ": "profi",
-   "feed": "Google News: Tennis"
   },
   {
    "titel": "Andreeva wins in South Korea as tennis stars balance burnout and big money",
@@ -240,16 +290,6 @@
    "sprache": "en",
    "typ": "profi",
    "feed": "The Guardian"
-  },
-  {
-   "titel": "Kamil Majchrzak issues statement confirming his withdrawal from the Australian Open",
-   "quelle": "Yahoo Sports",
-   "datum": "2026-12-30T08:00:00Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNY1lIR2MwcE5Nd1hKQnZsZjAwbXNOVlQtQU83RVFvUTV1QVBsRXRCODc0N1lvUzZZMzVYMVpYUUZ4TjVMWjdUZkkyN3NQemtwSzV5eW9DUERoWk1MVDBJT2cxMTBMbmRrNml0ZFFkNHRUbVVCbG5wbTYzc1pVa0pEYzUwSnowYkFtNGxfMXpkTDdobDJRTUIzYTVqdktPOS1F?oc=5",
-   "sprache": "en",
-   "typ": "profi",
-   "feed": "Google News: Tennis (EN)"
   },
   {
    "titel": "Tennis club chairwoman found dead in Dulwich Village as police make arrest",
@@ -282,11 +322,11 @@
    "feed": "Google News: Club Tennis (EN)"
   },
   {
-   "titel": "Pictured: 'Lovely' tennis club chairwoman found dead in Dulwich Village - as 'murder' suspect arrested",
-   "quelle": "LBC",
-   "datum": "2026-12-29T15:59:22Z",
+   "titel": "Woman found dead at home was 'lovely' and 'cheerful' tennis club chair, say locals",
+   "quelle": "Sky News",
+   "datum": "2026-12-29T17:46:32Z",
    "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM2NpWnlWNUFrN1ZyeXhqN2ZYQ0xselZ6X0VZLS1hU1ZqZ1lNaGdjT0doMWVsUXJpTk43eGtpRmhIUDJtdVlPdHVjdkVlWFVvNVN1UUpnOXlTWF9KWlVZWE0welBHU3NTam1RYVFpcWgxQ1RZT2FRTF80NTRxcUljeTVrZzVlU1E?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMVlzVkNKVFhSeXpQQ0NqZjBidWJEWllTa0Y1WlozbFZQVlZOclBicURFblFvbUlBTkhaVmZHd0pqRlp4b2s3b1ZkVHd6bnBpTldKbmdjNUZKTE54a3VOX3huS0V2V0NfNTNXVGlZTm9pd3VYSllrQ3p6d1VwVHl0MkNfWHlRalhvbTBVN0s2Qzk5b1ZRY2hCeUNB?oc=5",
    "sprache": "en",
    "typ": "amateur",
    "feed": "Google News: Club Tennis (EN)"
@@ -312,6 +352,16 @@
    "feed": "Google News: Tennis (EN)"
   },
   {
+   "titel": "Pictured: Tennis club chairman found dead in Dulwich Village home",
+   "quelle": "The Telegraph",
+   "datum": "2026-12-29T10:13:00Z",
+   "anriss": "",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNFVCVjB6dGNna1FfSmdfVDB4cXNmSWJ5a0RmTUNaZW56bmx1YmVPdFVoYjZNWDdHeUlpNlNTS2ZRT09sSFRnUl9FMlNuT2hJLXBHZHlGT2JsU25IUlZ0LUp4aGpJTC1MM1E4ZW9PMUdQa291OFVBSkJJUFNDVEcxQ3lnMDk1Q2RNQW13RXRCM1hXNXROZFhBUF9YVk41UFp5RkE?oc=5",
+   "sprache": "en",
+   "typ": "amateur",
+   "feed": "Google News: Club Tennis (EN)"
+  },
+  {
    "titel": "Tom Jenkins’s best sport photographs of 2026",
    "quelle": "The Guardian",
    "datum": "2026-12-29T08:00:43Z",
@@ -322,31 +372,11 @@
    "feed": "The Guardian"
   },
   {
-   "titel": "Six Kings Slam 2026: Spielplan, Ergebnisse, Übertragung im TV und Stream",
-   "quelle": "swp.de",
-   "datum": "2026-12-29T07:04:39Z",
+   "titel": "Angeschlagener Zverev verpasst Finale beim \"Six Kings Slam\"",
+   "quelle": "Kicker",
+   "datum": "2026-12-28T20:53:00Z",
    "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZDlLRUloTEtoc0dMblFoYnVxTncyOEsxbXBHSnpfZnZEdXRYd0NMVENuUkNnbG1GUmNwcHNYbkVuVUY5ZXl2YnVJRFlHWVY0MF82ZmtQZ3hFdnB6UW1KamlNaDVTSXFZQW0ybE82X2JhREVqaFJjYjAzVmQ2eHNaaGVmREFtNjZqbEJTYXFiREFPakg3TGROSDJiS1MyZm1Gek43eE1zR0lTdzNVN18zT04wdXY2V1lpU0lZMlpDM0NwV3M?oc=5",
-   "sprache": "de",
-   "typ": "profi",
-   "feed": "Google News: Tennis"
-  },
-  {
-   "titel": "Six Kings Slam: Niederlage im Halbfinale: Zverev verliert gegen Djokovic",
-   "quelle": "DIE ZEIT",
-   "datum": "2026-12-28T20:35:00Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNHZCVFN1RzFCUEdBRF9Wa0V0TlctTXdFRU1IZDFKeTBxcHNFdU5VaV93bWo2VmlmRVRWX2NGNjQ0WkRtX0Y3NVIzRHlTQ2tJNlczSUxRVG5DNk1CQnpQRVRJRHN6M1ZyUjNEZFpVa1lKdzdpZFUyXzNqOTlacUI2dUdSS1l5TlFlYlhzRWdkUzZ3S3Jpb0E?oc=5",
-   "sprache": "de",
-   "typ": "profi",
-   "feed": "Google News: Tennis"
-  },
-  {
-   "titel": "Glatter Sieg für Djokovic: Rückenprobleme: Zverev verpasst Finale beim Six Kings Slam",
-   "quelle": "n-tv.de",
-   "datum": "2026-12-28T20:30:10Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVXk0SHNVWnRta092OFc0YmIycnRlUmZDX1NiOUtDSWd6MDZ2NzFNd1UzMkc5bU93aUVDMDVsQXhkc2pGNENIdWk0N2E1UGFzbUwtdy1wbnhydjM2RzhXQ2RtSlBSUk05Q013bWxZb0xNOUR4R2JPRFZqUmJ6c0FEbWZ3WFpNNWREcmYyT0lCYU5zMmRrQU84TGU0VFNCNGw0VG1uLTI2UHM0eXM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaFlfUVEyLThCclBWR1YtU1hLTVI1WVh1ZTdhUlZjbmxOcFBiQjFEY1lxZGpfTjF5Z3NpUEVvdE4yOXRoVjFjd3ZfWkIwMHR0ZWpHd1BnWjcyQm9pUEotb29PNUJ6TmRndHhPaGJyOVhXZ09JQnNoT3pUVE4yQlZhbWtDNTdlODFEVjJQUmI0R0F2UFNjOWxsUXlBMA?oc=5",
    "sprache": "de",
    "typ": "profi",
    "feed": "Google News: Tennis"
@@ -382,16 +412,6 @@
    "feed": "Google News: Tennis (EN)"
   },
   {
-   "titel": "Patrick McEnroe erklärt, warum Tennisstars vor einem Boykott der Grand-Slam-Turniere zurückschrecken könnten.",
-   "quelle": "Tennis World DE",
-   "datum": "2026-12-28T18:15:02Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOUjhqVkVaZGpoUVM3SHBWbWFXYXY1ZGYyV0ZFNlEtRXh3R1Fqc014b1l0TDZsSmdKRHgzSnozZk8xYWFYQVVaQ2Z2SFMwQnJua0R6dU9QZGs0d1VyTnNVdWVZaF9vNlY1N281SXAzT3dNcVFMMC10al9iS2lSRXJubzdid3NqZGRpSkJNRms1M2p6NGFObkZ1RDJ3NFBJb3hxa2F2X0labTNEeE1zd1RUdFB5cjJiT1ZqVEdiWldKb0tyX2cxN20xX2IteXpjSmRnM2U1ZU5xdmZLY2UzWUJVT09ManJVUFMzeHpDeWVKQkE1RExnRTVLMXhVUlZKelVH?oc=5",
-   "sprache": "de",
-   "typ": "profi",
-   "feed": "Google News: Tennis"
-  },
-  {
    "titel": "10 storylines to watch in 2027: Part 1",
    "quelle": "ATP Tour",
    "datum": "2026-12-28T16:29:55Z",
@@ -422,16 +442,6 @@
    "feed": "Google News: Tennis"
   },
   {
-   "titel": "Halbfinale gegen Djokovic: Zverev erspielt sich Duell mit \"bestem Tennisspieler aller Zeiten\"",
-   "quelle": "n-tv.de",
-   "datum": "2026-12-28T06:49:26Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQzVBa00ybTQzVTRWT3Jsckd4UVZGTkgzSjhfN0dmVHVZRWFIb1VLMm1HOWtsMlItN21BRlZ4OHo2TXZpYnFCX3ZsN0RBSjhEdzdDVF94U0lhakR2NjRPMmNvTkFlZF9Xb0d5dWk5S0N2RVAwNUQ4ZlRuZFZrZVhBMUg0N2NQQ1lrQW1kWW5YcHhBRmZPSjNkTkdhZDRtM0o3U1JZekZjZ1NxMUdMTW9nS2N0UQ?oc=5",
-   "sprache": "de",
-   "typ": "profi",
-   "feed": "Google News: Tennis"
-  },
-  {
    "titel": "United Cup 2027: Groups, Dates, History & All You Need To Know",
    "quelle": "ATP Tour",
    "datum": "2026-12-28T03:48:01Z",
@@ -440,16 +450,6 @@
    "sprache": "en",
    "typ": "profi",
    "feed": "Google News: Tennis (EN)"
-  },
-  {
-   "titel": "\"Six King Slam\" in Riad: Zverev erspielt sich Halbfinal-Duell mit Djoković",
-   "quelle": "T-Online",
-   "datum": "2026-12-27T21:15:20Z",
-   "anriss": "",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSWp0dzF6TWhOMWdWQ2JXNm9yVjBpVTQ3LVlQdFYxQUk1bTBWcGNjX2ZNc1liU21sQUt6bWl6bVZZN0tCa1M2TEdvSjhXVWF3bEN0bTZRS0FKSGh1Wk84a0UzUVVNSkgySmdScXdjZ3RIdVhFaFJJNkYzUDZfQUhCdjlqRURpOHhNblhpckdnNk01Ui1zSllpVVdiNVpRSFhMVlRGZmdzbUdScnR6Nmw2SGxxdkNrRzQ3NjgwQ0h1bzBYQ1FsV3ZUX2I2RkF5clh1VC1jcA?oc=5",
-   "sprache": "de",
-   "typ": "profi",
-   "feed": "Google News: Tennis"
   },
   {
    "titel": "Spiel, Satz, Sieg über Barrieren",
@@ -493,7 +493,7 @@
   },
   {
    "titel": "Deshalb gewinnt Zverev (k)einen weiteren Grand Slam",
-   "quelle": "Sport.de",
+   "quelle": "sport.de",
    "datum": "2026-12-26T10:16:00Z",
    "anriss": "",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOQ29FN19pMmRRYVc0NE5xRERHcXZxalBlYVdCcGJYUmFXVzI5dUc2WVZESzVzV2Nma1hhSHAyN2ZKRl9scTRhMmRRT0lQMlctVkpxeGtlaUhnbEdNcldUU0RFMS1qT2dLalpyWWhUSGV2bDJreUJDWmRsU1h1dWJwOHVxRzVsLW04enBOYWpWd2dhbmRjYXhvbF9HaTFWWjdqSzFTdWQ4WQ?oc=5",
